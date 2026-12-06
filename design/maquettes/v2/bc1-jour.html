@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<title>B+C · Anio</title>
+<link href="common.css" rel="stylesheet">
+<style>
+  .phone{background:var(--bg)}
+  .stack{position:absolute;left:14px;right:14px;top:66px;height:668px}
+  .sheet{position:absolute;inset:0;background:#fff;border-radius:6px 6px 18px 18px}
+  .sheet.b1{transform:translate(3px,6px);background:#F7F8FB}
+  .sheet.front{box-shadow:0 1px 2px rgba(22,33,59,.08),0 14px 30px -16px rgba(22,33,59,.4);overflow:hidden}
+  .perf{border-top:2px dashed #CBD1DE}
+  .dhead{display:flex;align-items:center;gap:16px;padding:22px 22px 0}
+  .num{font:500 134px/0.85 "Literata";color:var(--plum);letter-spacing:-.05em;margin:0}
+  .meta p{margin:0}
+  .dow{font:600 13px "Familjen Grotesk";letter-spacing:.18em;text-transform:uppercase;color:var(--plum)}
+  .month{font:700 24px/1.1 "Familjen Grotesk";color:var(--navy);margin-top:2px!important}
+  .theme{font-size:13px;line-height:1.35;color:var(--muted);margin-top:6px!important}
+  .verse{padding:24px 22px 22px}
+  .title{font:600 14px "Familjen Grotesk";color:var(--plum);margin:0 0 8px}
+  .vtext{font:italic 400 24px/1.42 "Literata";margin:0;color:var(--ink)}
+  .ref{display:inline-block;margin-top:12px;font:700 14px "Familjen Grotesk";color:var(--navy);border-bottom:2px solid var(--plum);padding-bottom:2px}
+  .step{display:flex;gap:14px;align-items:center;padding:16px 20px;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+  .mark{width:32px;height:32px;flex:none;border-radius:9px;display:grid;place-items:center;font:700 15px "Familjen Grotesk";color:#fff;background:var(--navy)}
+  .mark.p{background:var(--plum)}
+  .mark.o{background:#fff;border:1.5px dashed #AEB6CA}
+  .st{flex:1}
+  .st b{display:block;font:700 16px "Familjen Grotesk";color:var(--navy)}
+  .st span{font-size:13.5px;color:var(--ink2)}
+  .ib2{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--navy);border:1.5px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="top">
+    <div class="brand">
+      <svg viewBox="40 12 176 224" width="18" height="23" aria-hidden="true"><path fill="#1F2A63" d="M98 22H122V100H98ZM98 134H122V226H98ZM134 22H158V66H134ZM134 100H158V226H134Z"/><path fill="#9C3D74" d="M50 72H92V94H50ZM128 72H206V94H128ZM50 106H128V128H50ZM164 106H206V128H164Z"/></svg>
+      Teny iray
+    </div>
+    <div class="icons">
+      <button class="ib lang">MG</button>
+      <button class="ib" aria-label="Tetiandro"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></button>
+      <button class="ib" aria-label="Fikirakirana"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+    </div>
+  </div>
+
+  <div class="stack">
+    <div class="sheet b1"></div>
+    <div class="sheet front">
+      <!-- reliure tressée -->
+      <svg width="362" height="24" aria-hidden="true" style="display:block"><defs><pattern id="w" width="32" height="24" patternUnits="userSpaceOnUse"><rect width="32" height="24" fill="#1F2A63"/><rect x="2" y="7" width="13" height="4" fill="#F2A7C3"/><rect x="2" y="13" width="13" height="4" fill="#F2A7C3"/><rect x="19" y="6" width="4" height="12" fill="#FFFFFF"/><rect x="26" y="6" width="4" height="12" fill="#FFFFFF"/></pattern></defs><rect width="362" height="24" fill="url(#w)"/></svg>
+      <div class="perf"></div>
+
+      <div class="dhead">
+        <p class="num">6</p>
+        <div class="meta">
+          <p class="dow">Alahady</p>
+          <p class="month">Desambra</p>
+          <p class="theme">Ny fanantenana sy ny fiavian'ny Mpamonjy</p>
+        </div>
+      </div>
+
+      <figure class="verse" style="margin:0">
+        <p class="title">Solofo eo amin'ny fototra taloha</p>
+        <blockquote class="vtext" style="margin:0">« Ary hisy Solofo mitsimoka eo amin' ny fototr' i Jese, ary hisy mitrebona avy eo amin' ny fakany »</blockquote>
+        <span class="ref">Isaia 11:1</span>
+      </figure>
+
+      <a class="step"><span class="mark">1</span><div class="st"><b>Toriteny</b><span>Kininina antitra notapahina · 2 min</span></div><svg class="i" viewBox="0 0 24 24" style="color:#7A8599"><path d="M9 6l6 6-6 6"/></svg></a>
+      <a class="step"><span class="mark p">2</span><div class="st"><b>Vavaka</b><span>Tompo ô, eo amin'izay tsy ahitako…</span></div><svg class="i" viewBox="0 0 24 24" style="color:#7A8599"><path d="M9 6l6 6-6 6"/></svg></a>
+      <div class="step"><span class="mark o"><svg viewBox="40 12 176 224" width="13" height="17" aria-hidden="true"><path fill="#AEB6CA" d="M98 22H122V100H98ZM98 134H122V226H98ZM134 22H158V66H134ZM134 100H158V226H134Z"/><path fill="#AEB6CA" d="M50 72H92V94H50ZM128 72H206V94H128ZM50 106H128V128H50ZM164 106H206V128H164Z"/></svg></span><div class="st"><b>Vita, novakiako</b></div><span class="ib2" aria-label="Zarao"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></span></div>
+    </div>
+  </div>
+
+  <nav class="week" aria-label="Herinandro">
+    <a class="d read"><span>Alk</span><b>3</b><i></i></a>
+    <a class="d read"><span>Zom</span><b>4</b><i></i></a>
+    <a class="d read"><span>Sab</span><b>5</b><i></i></a>
+    <a class="d today" aria-current="date"><span>Alh</span><b>6</b><i></i></a>
+    <a class="d next"><span>Alt</span><b>7</b><i></i></a>
+    <a class="d next"><span>Tal</span><b>8</b><i></i></a>
+    <a class="d next"><span>Alr</span><b>9</b><i></i></a>
+  </nav>
+</div>
+</body>
+</html>

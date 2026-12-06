@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<title>C2 · Tetiandro rovitra</title>
+<link href="common.css" rel="stylesheet">
+<style>
+  .phone{background:var(--bg)}
+  .stack{position:absolute;left:16px;right:16px;top:68px;height:650px}
+  .sheet{position:absolute;inset:0;background:#fff;border-radius:6px 6px 16px 16px}
+  .sheet.b2{transform:translate(5px,9px);background:#F5F6FA}
+  .sheet.b1{transform:translate(2.5px,4.5px);background:#FAFBFC}
+  .sheet.front{box-shadow:0 1px 2px rgba(22,33,59,.08),0 14px 30px -16px rgba(22,33,59,.4)}
+  .binding{height:28px;background:var(--navy);border-radius:6px 6px 0 0;display:flex;justify-content:center;gap:130px;align-items:center}
+  .ring{width:11px;height:11px;border-radius:50%;background:var(--bg)}
+  .perf{border-top:2px dashed #CBD1DE}
+  .inner{padding:22px 26px 0;text-align:center}
+  .dow{font:600 14px "Familjen Grotesk";letter-spacing:.18em;text-transform:uppercase;color:var(--plum);margin:0}
+  .num{font:600 160px/0.9 "Brygada 1918";color:var(--plum);margin:6px 0 0;letter-spacing:-.04em}
+  .month{font:700 15px "Familjen Grotesk";letter-spacing:.32em;text-transform:uppercase;color:var(--navy);margin:8px 0 0}
+  .theme{font-size:13px;color:var(--muted);margin:6px 0 0}
+  .rule{width:44px;height:2px;background:var(--navy);margin:20px auto}
+  .title{font:600 14px "Familjen Grotesk";color:var(--ink2);margin:0 0 10px}
+  .vtext{font:400 22px/1.45 "Brygada 1918";margin:0;color:var(--ink)}
+  .ref{display:block;margin-top:12px;font:700 13px "Familjen Grotesk";letter-spacing:.06em;color:var(--navy)}
+  .row{position:absolute;left:0;right:0;bottom:20px;display:flex;gap:10px;padding:0 20px}
+  .pill{flex:1;height:48px;border-radius:12px;border:1.5px solid var(--navy);display:flex;align-items:center;justify-content:center;gap:8px;font:600 15px "Familjen Grotesk";color:var(--navy);background:#fff}
+  .pill.main{background:var(--navy);color:#fff}
+  .pill.sq{flex:none;width:48px}
+  .nav{position:absolute;left:16px;right:16px;bottom:22px;display:flex;align-items:center;justify-content:space-between}
+  .round{width:52px;height:52px;border-radius:50%;background:#fff;border:1px solid #D6DBE7;display:grid;place-items:center;color:var(--navy);box-shadow:0 6px 16px -10px rgba(22,33,59,.5)}
+  .mid{text-align:center;font:600 13px "Familjen Grotesk";color:var(--ink2)}
+  .mid b{display:block;font:700 15px "Familjen Grotesk";color:var(--navy)}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="top">
+    <div class="brand">
+      <svg viewBox="40 12 176 224" width="18" height="23" aria-hidden="true"><path fill="#1F2A63" d="M98 22H122V100H98ZM98 134H122V226H98ZM134 22H158V66H134ZM134 100H158V226H134Z"/><path fill="#9C3D74" d="M50 72H92V94H50ZM128 72H206V94H128ZM50 106H128V128H50ZM164 106H206V128H164Z"/></svg>
+      Teny iray
+    </div>
+    <div class="icons">
+      <button class="ib lang">MG</button>
+      <button class="ib" aria-label="Tetiandro"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></button>
+      <button class="ib" aria-label="Fikirakirana"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+    </div>
+  </div>
+
+  <div class="stack">
+    <div class="sheet b2"></div>
+    <div class="sheet b1"></div>
+    <div class="sheet front">
+      <div class="binding"><span class="ring"></span><span class="ring"></span></div>
+      <div class="perf"></div>
+      <div class="inner">
+        <p class="dow">Alahady</p>
+        <p class="num">6</p>
+        <p class="month">Desambra</p>
+        <p class="theme">Ny fanantenana sy ny fiavian'ny Mpamonjy</p>
+        <div class="rule"></div>
+        <p class="title">Solofo eo amin'ny fototra taloha</p>
+        <blockquote class="vtext">« Ary hisy Solofo mitsimoka eo amin' ny fototr' i Jese, ary hisy mitrebona avy eo amin' ny fakany »</blockquote>
+        <span class="ref">ISAIA 11:1</span>
+      </div>
+      <div class="row">
+        <button class="pill main">Toriteny</button>
+        <button class="pill">Vavaka</button>
+        <button class="pill sq" aria-label="Zarao"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Andro">
+    <a class="round" aria-label="Omaly"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a>
+    <div class="mid"><b>Anio</b>Omaly · Rahampitso</div>
+    <a class="round" aria-label="Rahampitso"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a>
+  </nav>
+</div>
+</body>
+</html>

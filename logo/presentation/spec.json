@@ -1,0 +1,53 @@
+{
+  "brand": "Teny iray avy amin'ny Tompo",
+  "tagline": "Une parole du Seigneur",
+  "brief": "Une appli de méditation quotidienne en malagasy et en français : un verset et un petit toriteny chaque jour, reçus à minuit heure de Madagascar. Elle doit être paisible, chaleureuse, fidèle au quotidien, et clairement malgache.",
+  "adjectives": [
+    "paisible",
+    "chaleureux",
+    "fidèle",
+    "malgache"
+  ],
+  "criteria": "Réussi si : reconnaissable comme une croix à 16 px, différent des icônes « Bible ouverte » habituelles, fonctionne en une couleur et sur le ciel du mois.",
+  "industry": "consumer-app",
+  "mockups": [
+    "app-icon",
+    "favicon-tab",
+    "social",
+    "website",
+    "tshirt",
+    "sticker"
+  ],
+  "nav": [
+    "Anio",
+    "Kalandrie",
+    "Fikirakirana"
+  ],
+  "brand_color": "#1F2A63",
+  "tile_color": "#1F2A63",
+  "greyscale": false,
+  "designer": "Claude",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Tsihy — la croix tressée",
+      "symbol": "../kit/tsihy-symbol.svg",
+      "lockup": "../kit/tsihy-horizontal.svg",
+      "symbol_on_tile": "../kit/tsihy-symbol-reverse.svg",
+      "lockup_on_dark": "../kit/tsihy-horizontal-reverse.svg",
+      "idea": "Une croix tressée dessus-dessous comme une natte malgache : la foi tissée au quotidien, deux langues entrelacées.",
+      "rationale": [
+        "Tressage des tsihy et sobika : un geste malgache, pas une Bible générique",
+        "Deux couleurs, deux lanières : le malagasy et le français tissés ensemble",
+        "Silhouette de croix nette jusqu'à 16 px, avec une coupe dédiée aux petites tailles"
+      ]
+    }
+  ],
+  "recommendation": "Tsihy, en bleu nuit et prune — les couleurs du ciel de l'appli.",
+  "next_steps": [
+    "Relire le nom malagasy dans le logo avec un locuteur natif",
+    "Icônes de l'appli déjà mises à jour (public/icons)",
+    "Faire une recherche de marque avant tout usage commercial"
+  ],
+  "label": "Logo retenu"
+}

@@ -1,0 +1,665 @@
+{
+  "month": 10,
+  "theme": {
+    "fr": "Servir avec joie",
+    "mg": "Manompo amin’ny fifaliana"
+  },
+  "days": [
+    {
+      "date": "10-01",
+      "ref": {
+        "book": "PSA",
+        "chapter": 100,
+        "verseStart": 2,
+        "verseEnd": 2
+      },
+      "title": {
+        "fr": "Servir le Seigneur avec joie",
+        "mg": "Manompoa amin’ny fifaliana"
+      },
+      "toriteny": {
+        "fr": "Un dimanche matin, à l’entrée du temple, une vieille dame accueille chaque personne avec un large sourire. Elle n’a ni micro ni titre, mais tout le monde repart réchauffé par sa joie. Le psalmiste nous invite justement à servir l’Éternel avec joie et à venir en sa présence avec allégresse. Le service n’est pas une corvée imposée par un maître sévère ; c’est la réponse joyeuse d’un cœur qui a été aimé le premier. Ce mois-ci, nous allons apprendre à servir comme Jésus, avec nos dons, dans l’Église et dans la société. Commence aujourd’hui par une question simple : avec quel visage est-ce que je sers ? Un même geste, fait en grognant ou fait avec joie, n’a pas le même parfum. Offre ta journée au Seigneur, et laisse sa joie colorer chacun de tes services.",
+        "mg": "Alahady maraina, eo am-bavahadin’ny trano fiangonana, misy renibe iray mandray ny tsirairay amin’ny tsiky malalaka. Tsy manana mikrô na anaram-boninahitra izy, nefa samy miala mafana fo noho ny fifaliany ny rehetra. Izany indrindra no antson’ny mpanao salamo: manompoa an’i Jehovah amin’ny fifaliana, ary mankanesa eo anatrehany amin’ny fihobiana. Tsy adidy mavesatra apetraky ny tompo masiaka ny fanompoana, fa valin’ny fo faly satria efa tiana voalohany. Amin’ity volana ity, hianatra hanompo tahaka an’i Jesoa isika, amin’ny fanomezana nomena antsika, ao am-piangonana sy eo amin’ny fiaraha-monina. Manomboha anio amin’ity fanontaniana tsotra ity: tarehy manao ahoana no hanompoako? Asa iray ihany, raha atao amin’ny fimonomonona na atao amin’ny fifaliana, dia tsy mitovy hanitra. Atolory ny Tompo ny andro anio, ary avelao ny fifaliany handravaka ny fanompoanao rehetra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je te remercie de m’appeler à te servir ; remplis mon cœur de ta joie afin que chacun de mes gestes aujourd’hui soit une louange pour toi. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho fa niantso ahy hanompo Anao; fenoy ny fifalianao ny foko mba ho fiderana Anao ny asa rehetra ataoko anio. Amena."
+      }
+    },
+    {
+      "date": "10-02",
+      "ref": {
+        "book": "MAT",
+        "chapter": 20,
+        "verseStart": 28,
+        "verseEnd": 28
+      },
+      "title": {
+        "fr": "Venu pour servir",
+        "mg": "Tonga mba hanompo"
+      },
+      "toriteny": {
+        "fr": "À Madagascar, quand un grand personnage arrive dans un village, on prépare la meilleure natte, le meilleur repas, et tout le monde s’empresse autour de lui. C’est normal : les grands sont servis. Jésus, lui, renverse cet ordre. Le Fils de l’homme, le Roi des rois, n’est pas venu pour être servi, mais pour servir et donner sa vie comme la rançon de plusieurs. Sa grandeur ne se mesure pas au nombre de serviteurs qui l’entourent, mais à l’amour qui le conduit jusqu’à la croix. Si notre Maître a choisi ce chemin, nous ne pouvons pas chercher d’abord les honneurs. Aujourd’hui, à la maison, au travail ou à l’école, cherche une occasion de servir sans attendre de retour : préparer le café, aider un collègue, écouter quelqu’un. Tu marcheras alors sur les traces mêmes de Jésus.",
+        "mg": "Eto Madagasikara, rehefa misy olo-manan-kaja tonga any an-tanàna, dia omanina ny tsihy tsara indrindra sy ny sakafo matsiro indrindra, ary samy mihazakazaka manodidina azy ny olona. Fahita izany: ny lehibe no tompoina. Jesoa kosa mamadika izany fomba izany. Ny Zanak’olona, Mpanjakan’ny mpanjaka, dia tsy tonga mba hotompoina, fa mba hanompo sy hanolotra ny ainy ho avotra hisolo ny maro. Tsy ny hamaroan’ny mpanompo manodidina Azy no maha-lehibe Azy, fa ny fitiavana nitondra Azy hatrany amin’ny hazo fijaliana. Raha izany lalana izany no nofidin’ny Tompontsika, dia tsy tokony hitady voninahitra aloha isika. Anio, ao an-trano, any am-piasana na any am-pianarana, mitadiava fotoana hanompoana tsy miandry valiny: manomana kafe, manampy mpiara-miasa, mihaino olona iray. Amin’izay ianao dia manaraka ny dian’i Jesoa mihitsy."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, toi qui es venu pour servir et non pour être servi, apprends-moi à renoncer aux premières places et à aimer comme tu as aimé. Amen.",
+        "mg": "Jesoa ô, Ianao izay tonga mba hanompo fa tsy hotompoina, ampianaro aho handao ny fitadiavana toerana voalohany ka ho tia tahaka ny nitiavanao. Amena."
+      }
+    },
+    {
+      "date": "10-03",
+      "ref": {
+        "book": "JOH",
+        "chapter": 13,
+        "verseStart": 14,
+        "verseEnd": 15
+      },
+      "title": {
+        "fr": "Le Maître à genoux",
+        "mg": "Ilay Mpampianatra nandohalika"
+      },
+      "toriteny": {
+        "fr": "Après une longue marche sur les chemins de terre rouge, les pieds sont couverts de poussière. Laver les pieds des invités était la tâche du plus petit serviteur de la maison. Pourtant, ce soir-là, c’est Jésus, le Seigneur et le Maître, qui prend le linge et s’agenouille devant ses disciples. Puis il dit : « Je vous ai donné un exemple, afin que vous fassiez comme je vous ai fait. » Le service chrétien n’est pas une théorie : c’est se baisser concrètement vers les besoins de l’autre, même pour les tâches que personne ne veut faire. Aujourd’hui, quelle est cette « bassine » que tu évites ? La vaisselle après la fête, le nettoyage de l’église, la visite à un malade difficile ? Prends-la avec humilité. En te baissant ainsi, tu ressembles à ton Maître.",
+        "mg": "Rehefa avy nandeha lavitra teny amin’ny lalana tany mena, dia feno vovoka ny tongotra. Ny fanasana ny tongotry ny vahiny dia asan’ny mpanompo ambany indrindra tao an-trano. Nefa tamin’io hariva io, Jesoa, Tompo sy Mpampianatra, no nandray ny lamba famaohana ary nandohalika teo anatrehan’ny mpianany. Avy eo Izy nanao hoe: « Fianarana no nomeko anareo, mba hanaovanareo araka izay nataoko taminareo. » Tsy teoria ny fanompoana kristiana: fiondrihana tokoa izy mba hikarakara ny filan’ny hafa, na dia ireo asa tsy tian’olona atao aza. Anio, inona ilay « kovetabe » ialanao? Ny fanasana vilia aorian’ny fety, ny fanadiovana ny fiangonana, ny famangiana marary sarotra karakaraina? Raiso amim-panetren-tena izany. Rehefa miondrika toy izany ianao, dia mitovy amin’ny Mpampianatrao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, toi qui t’es agenouillé pour laver les pieds de tes disciples, donne-moi un cœur humble, prêt à accomplir les petites tâches que personne ne voit. Amen.",
+        "mg": "Jesoa ô, Ianao izay nandohalika nanasa ny tongotry ny mpianatrao, omeo fo manetry tena aho, vonona hanao ireo asa madinika tsy hitan’olona. Amena."
+      }
+    },
+    {
+      "date": "10-04",
+      "ref": {
+        "book": "PHI",
+        "chapter": 2,
+        "verseStart": 6,
+        "verseEnd": 7,
+        "cut": {
+          "fr": {
+            "to": "semblable aux hommes"
+          }
+        }
+      },
+      "title": {
+        "fr": "Il s’est dépouillé",
+        "mg": "Nofoanany ny tenany"
+      },
+      "toriteny": {
+        "fr": "Imagine un médecin réputé de la capitale qui quitte sa belle clinique pour aller vivre dans un village isolé, sans électricité, afin de soigner ceux que personne ne soigne. On dirait qu’il perd tout. Paul décrit quelque chose d’infiniment plus grand : le Fils de Dieu s’est dépouillé lui-même, il a pris une forme de serviteur et il est devenu semblable aux hommes. Il n’a pas servi de loin, en donnant des ordres depuis le ciel ; il est venu partager notre vie, nos fatigues et nos larmes. Servir comme lui, c’est accepter de lâcher un peu de notre confort, de notre temps, de notre image, pour rejoindre l’autre là où il est. Aujourd’hui, de quoi peux-tu te dépouiller pour servir quelqu’un ? Ce que tu donnes par amour n’est jamais perdu.",
+        "mg": "Alaivo sary an-tsaina dokotera malaza any an-drenivohitra iray, nandao ny toeram-pitsaboany tsara mba hipetraka any amin’ny tanàna lavitra tsy misy jiro, hitsabo ireo tsy misy mitsabo. Toa very ny zavatra rehetra. Zavatra lehibe lavitra noho izany no lazain’i Paoly: ny Zanak’Andriamanitra nanafoana ny tenany, naka ny endriky ny mpanompo, ary tonga nitovy tamin’ny olona. Tsy nanompo avy lavitra Izy, nandidy avy any an-danitra fotsiny; fa tonga niara-niaina tamintsika, nizara ny harerahantsika sy ny ranomasontsika. Ny hanompo tahaka Azy dia ny manaiky hamela kely ny fiadanantsika, ny fotoanantsika, ny lazantsika, mba hanatona ny hafa ao amin’izay misy azy. Anio, inona no azonao afoy mba hanompoana olona iray? Izay omenao noho ny fitiavana dia tsy ho very mihitsy."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, toi qui as quitté ta gloire pour prendre la forme d’un serviteur, aide-moi à lâcher mon confort pour aller vers ceux qui ont besoin de moi. Amen.",
+        "mg": "Jesoa ô, Ianao izay nandao ny voninahitrao ka naka ny endriky ny mpanompo, ampio aho hahafoy ny fiadanako mba hanatona izay mila ahy. Amena."
+      }
+    },
+    {
+      "date": "10-05",
+      "ref": {
+        "book": "LUK",
+        "chapter": 22,
+        "verseStart": 27,
+        "verseEnd": 27
+      },
+      "title": {
+        "fr": "Celui qui sert à table",
+        "mg": "Ilay manompo eo amin’ny latabatra"
+      },
+      "toriteny": {
+        "fr": "Lors d’un grand mariage, les invités d’honneur sont assis devant, bien servis, pendant que des jeunes courent en coulisse pour porter les plats de riz et de viande. Qui est le plus important ? Spontanément, nous répondons : ceux qui sont à table. Jésus le reconnaît, puis il ajoute une phrase étonnante : « Et moi, cependant, je suis au milieu de vous comme celui qui sert. » Le Seigneur se range du côté de ceux qui portent les plats ! Dans le Royaume de Dieu, la vraie place d’honneur est souvent en cuisine, derrière, là où l’on se fatigue pour que les autres soient bien. Aujourd’hui, si tu te retrouves dans un rôle discret, ne te sens pas diminué : Jésus est là, à tes côtés, lui aussi en tablier. Sers avec joie et douceur.",
+        "mg": "Amin’ny fampakaram-bady lehibe, mipetraka eo aloha ireo vahiny manan-kaja ary voakarakara tsara, raha mihazakazaka ao aoriana kosa ireo tanora mitondra ny vilia vary sy hena. Iza no lehibe kokoa? Avy hatrany dia valintsika hoe: ireo mipetraka mihinana. Manaiky izany i Jesoa, nefa nanampy teny mahagaga Izy: « Fa Izaho dia eo aminareo toy izay manompo. » Eo anilan’ireo mitondra vilia no itoeran’ny Tompo! Ao amin’ny Fanjakan’Andriamanitra, matetika any an-dakozia, any aoriana, no tena toerana manan-kaja, any amin’izay misasatra mba hahatsara ny hafa. Anio, raha amin’ny andraikitra tsy hita maso ianao, aza mahatsapa ho latsa: eo anilanao Jesoa, manao tabilie koa. Manompoa amim-pifaliana sy amim-pahalemem-panahy."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci d’être au milieu de nous comme celui qui sert ; quand je suis dans l’ombre, rappelle-moi que tu es là avec moi et que mon service a du prix à tes yeux. Amen.",
+        "mg": "Tompo ô, misaotra Anao fa eo aminay toy izay manompo Ianao; rehefa tsy hita maso aho, ampahatsiahivo fa miaraka amiko Ianao ary sarobidy aminao ny fanompoako. Amena."
+      }
+    },
+    {
+      "date": "10-06",
+      "ref": {
+        "book": "ISA",
+        "chapter": 50,
+        "verseStart": 4,
+        "verseEnd": 4
+      },
+      "title": {
+        "fr": "Une parole pour celui qui est las",
+        "mg": "Teny ho an’ny reraka"
+      },
+      "toriteny": {
+        "fr": "Dans le taxi-be bondé du soir, une femme fatiguée soupire après une journée trop longue. Une simple parole bienveillante de sa voisine suffit parfois à lui rendre courage. Le prophète Ésaïe décrit le Serviteur de l’Éternel, que les chrétiens reconnaissent en Jésus : Dieu lui a donné une langue exercée pour soutenir par la parole celui qui est abattu, et chaque matin il éveille son oreille pour qu’il écoute comme un disciple. Avant de parler, le Serviteur écoute son Père. Nous aussi, nous pouvons servir avec nos mots : un encouragement, une bénédiction, un merci sincère. Mais pour trouver la bonne parole, il faut d’abord prendre ce temps du matin avec Dieu. Commence ta journée à l’écoute, puis offre à quelqu’un de fatigué une parole qui relève.",
+        "mg": "Ao anaty taxi-be feno hipoka amin’ny hariva, misy vehivavy reraka misento rehefa avy niasa andro lava loatra. Indraindray, teny malefaka iray avy amin’ilay mpiara-dia aminy dia ampy hamerenana ny herim-pony. Ny mpaminany Isaia dia mamaritra ny Mpanompon’i Jehovah, izay fantatry ny kristiana fa Jesoa: nomen’Andriamanitra lelan’ny efa mahay Izy, mba hahaizany manao teny hampahatanjaka izay reraka, ary isa-maraina dia ampandrenesiny ny sofiny mba hihaino. Mihaino ny Rainy aloha ilay Mpanompo vao miteny. Isika koa dia afaka manompo amin’ny tenintsika: teny fampaherezana, tso-drano, fisaorana avy amin’ny fo. Nefa mba hananana ny teny mety, dia ilaina aloha ny fotoana maraina miaraka amin’Andriamanitra. Atombohy amin’ny fihainoana ny andronao, dia omeo teny manarina ny olona reraka iray."
+      },
+      "vavaka": {
+        "fr": "Seigneur, éveille mon oreille chaque matin pour que j’écoute ta voix, et mets sur mes lèvres des paroles qui relèvent ceux qui sont fatigués. Amen.",
+        "mg": "Tompo ô, ampandrenesio ny sofiko isa-maraina mba hihainoako ny feonao, ary apetraho eo amin’ny molotro ny teny manarina izay reraka. Amena."
+      }
+    },
+    {
+      "date": "10-07",
+      "ref": {
+        "book": "ISA",
+        "chapter": 42,
+        "verseStart": 3,
+        "verseEnd": 3
+      },
+      "title": {
+        "fr": "Le roseau qu’il ne brise pas",
+        "mg": "Ny volotara torotoro"
+      },
+      "toriteny": {
+        "fr": "Au bord des rizières, on voit parfois une tige de roseau pliée par le vent. Le geste facile serait de la casser et de la jeter. Mais Ésaïe annonce que le Serviteur de Dieu ne brisera point le roseau cassé et n’éteindra point la mèche qui brûle encore. Jésus a servi les fragiles avec une infinie douceur : la femme pécheresse, le lépreux, Pierre après son reniement. Il voyait encore une petite flamme là où d’autres ne voyaient que de la fumée. Servir comme lui, c’est traiter avec délicatesse ceux qui sont blessés, découragés ou tombés, au lieu de les juger ou de les écraser. Aujourd’hui, pense à une personne « cassée » autour de toi : un ami qui a échoué, un jeune qui s’est éloigné. Souffle doucement sur sa flamme : Dieu la rallumera.",
+        "mg": "Eo amoron’ny tanimbary, indraindray misy volotara iray voaforitry ny rivotra. Ny mora atao dia ny manapaka azy ka manary azy. Nefa milaza Isaia fa ny Mpanompon’Andriamanitra dia tsy hanapaka ny volotara torotoro, ary tsy hamono ny lahin-jiro manetona. Nanompo ireo malemy tamin’ny halemem-panahy tsy hita fetra i Jesoa: ilay vehivavy mpanota, ilay boka, i Petera taorian’ny nandavany Azy. Mbola nahita lelafo kely Izy tany amin’izay tsy nahitan’ny hafa afa-tsy setroka. Ny hanompo tahaka Azy dia ny mitondra amim-pitandremana ireo naratra, kivy na lavo, fa tsy hitsara na hanorotoro azy. Anio, eritrereto olona iray « torotoro » manodidina anao: namana tsy nahomby, tanora lasa lavitra. Tsofy moramora ny lelafony: hampirehitra azy indray Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, donne-moi ta douceur envers ceux qui sont blessés et découragés, afin que je ne brise jamais un roseau cassé mais que j’aide à rallumer leur flamme. Amen.",
+        "mg": "Tompo ô, omeo ahy ny halemem-panahinao amin’ireo naratra sy kivy, mba tsy hanapaka volotara torotoro mihitsy aho, fa hanampy hampirehitra indray ny lelafony. Amena."
+      }
+    },
+    {
+      "date": "10-08",
+      "ref": {
+        "book": "JOH",
+        "chapter": 12,
+        "verseStart": 26,
+        "verseEnd": 26
+      },
+      "title": {
+        "fr": "Servir, c’est suivre",
+        "mg": "Ny manompo dia ny manaraka"
+      },
+      "toriteny": {
+        "fr": "Un apprenti menuisier n’apprend pas seulement en écoutant son maître ; il le suit à l’atelier, regarde ses mains, reste à ses côtés jour après jour. Jésus dit : « Si quelqu’un me sert, qu’il me suive ; et là où je suis, là aussi sera mon serviteur. » Servir le Seigneur n’est pas d’abord une liste d’activités, c’est une relation : rester près de lui, aller là où il va, vers les pauvres, les malades, les oubliés. Et quelle promesse : « Si quelqu’un me sert, le Père l’honorera. » Le monde ne remarque peut-être pas ton service, mais le Père, lui, le voit et l’honore. Aujourd’hui, avant de te lancer dans tes tâches, demande à Jésus : « Où vas-tu aujourd’hui ? » Puis suis-le. C’est là que ton service prendra tout son sens.",
+        "mg": "Ny mpianatra mpandrafitra dia tsy mianatra amin’ny fihainoana ny mpampianatra azy fotsiny; manaraka azy ho any amin’ny toeram-piasana izy, mijery ny tanany, ary mijanona eo anilany isan’andro. Hoy Jesoa: « Raha misy olona manompo Ahy, dia aoka izy hanaraka Ahy, ary izay itoerako, dia ao koa no hitoeran’ny mpanompoko. » Ny fanompoana ny Tompo dia tsy lisitry ny asa aloha, fa fifandraisana: mijanona akaiky Azy, mandeha any amin’izay alehany, any amin’ny mahantra, ny marary, ny hadino. Ary indro ny teny fikasana: « Raha misy olona manompo Ahy, dia hankalaza azy ny Ray. » Mety tsy ho hitan’izao tontolo izao ny fanompoanao, fa ny Ray kosa mahita sy manome voninahitra azy. Anio, alohan’ny hanombohanao ny asanao, anontanio Jesoa hoe: « Ho aiza Ianao anio? » Dia araho Izy. Eo no hahazoan’ny fanompoanao ny heviny feno."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, je veux te servir en te suivant de près ; conduis mes pas aujourd’hui vers ceux que tu veux visiter, et garde-moi toujours là où tu es. Amen.",
+        "mg": "Jesoa ô, te hanompo Anao amin’ny fanarahana Anao akaiky aho; tariho anio ny diako ho any amin’izay tianao hovangiana, ary tazomy ho ao amin’izay itoeranao foana aho. Amena."
+      }
+    },
+    {
+      "date": "10-09",
+      "ref": {
+        "book": "1PE",
+        "chapter": 4,
+        "verseStart": 10,
+        "verseEnd": 10
+      },
+      "title": {
+        "fr": "Un don pour les autres",
+        "mg": "Fanomezana ho an’ny hafa"
+      },
+      "toriteny": {
+        "fr": "Dans une famille malgache, quand on cuisine pour une fête, chacun apporte quelque chose : l’un sait faire le romazava, l’autre les mofo gasy, un troisième étend les nattes. Personne ne garde son savoir-faire pour soi. Pierre nous dit la même chose : que chacun de vous mette au service des autres le don qu’il a reçu, comme de bons dispensateurs des diverses grâces de Dieu. Ton don n’est pas ta propriété privée ; Dieu te l’a confié pour le bien des autres. Tu es un gérant, pas un propriétaire. Ta voix, ta patience, ton habileté manuelle, ta connaissance de l’informatique, ton sourire : tout cela peut devenir service. Aujourd’hui, nomme un don que Dieu t’a fait, puis utilise-le concrètement pour quelqu’un. La grâce de Dieu passe par des mains ouvertes.",
+        "mg": "Ao amin’ny fianakaviana malagasy, rehefa mahandro ho an’ny fety, samy mitondra zavatra avy ny tsirairay: ny iray mahay manao romazava, ny iray mofo gasy, ny fahatelo mamelatra tsihy. Tsy misy mitahiry ho azy irery ny fahaizany. Izany koa no lazain’i Petera: samia mifanompo araka ny fanomezam-pahasoavana noraisinareo, tahaka ny mpitandrina tsara ny fahasoavana maro samy hafa avy amin’Andriamanitra. Tsy fanananao manokana ny fanomezana anananao; nankinin’Andriamanitra taminao izany ho soa ho an’ny hafa. Mpitandrina ianao fa tsy tompony. Ny feonao, ny faharetanao, ny fahaizan’ny tananao, ny fahalalanao informatika, ny tsikinao: mety ho fanompoana avokoa ireo. Anio, tonony ny fanomezana iray nomen’Andriamanitra anao, dia ampiasao mivantana ho an’olona iray. Mandalo amin’ny tanana misokatra ny fahasoavan’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci pour les dons que tu m’as confiés ; fais de moi un bon gérant de ta grâce, afin que mes capacités servent à la joie et au bien des autres. Amen.",
+        "mg": "Tompo ô, misaotra Anao noho ny fanomezana nankininao tamiko; ataovy mpitandrina tsara ny fahasoavanao aho, mba hampiasaina ho fifaliana sy soa ho an’ny hafa ny fahaizako. Amena."
+      }
+    },
+    {
+      "date": "10-10",
+      "ref": {
+        "book": "ROM",
+        "chapter": 12,
+        "verseStart": 6,
+        "verseEnd": 6
+      },
+      "title": {
+        "fr": "Des dons différents",
+        "mg": "Fanomezana samy hafa"
+      },
+      "toriteny": {
+        "fr": "Dans une chorale, si tout le monde chantait la même voix, le chant serait pauvre. La beauté vient des sopranos, des altos, des ténors et des basses qui chantent ensemble des notes différentes. Paul écrit : « Nous avons des dons différents, selon la grâce qui nous a été accordée. » Dieu ne fabrique pas des chrétiens en série. Il a donné à l’un la parole, à l’autre l’accueil, à un troisième l’enseignement ou la générosité. Le danger, c’est de comparer : envier le don des autres ou mépriser le sien. Mais chaque don vient de la même grâce et a sa place dans l’harmonie de Dieu. Aujourd’hui, remercie le Seigneur pour ton don, sans le comparer, et exerce-le avec fidélité. Ta note est unique : l’Église a besoin de l’entendre.",
+        "mg": "Ao amin’ny antoko mpihira, raha mihira feo iray ihany ny rehetra, dia ho mahantra ny hira. Avy amin’ny soprano, alto, tenor ary basy miara-mihira feo samy hafa no ahatsara azy. Hoy Paoly: « Samy manana fanomezam-pahasoavana samy hafa isika, araka ny fahasoavana izay nomena antsika. » Tsy manamboatra kristiana mitovy tarehy avokoa Andriamanitra. Nomeny ny iray ny fahaizana miteny, ny iray ny fandraisana vahiny, ny iray hafa ny fampianarana na ny fahalalahan-tanana. Ny loza dia ny fampitahana: ny fitsiriritana ny fanomezan’ny hafa na ny fanamavoana ny an’ny tena. Nefa avy amin’ny fahasoavana iray ihany ny fanomezana rehetra, ary samy manana ny toerany ao amin’ny firindran’Andriamanitra. Anio, misaora ny Tompo noho ny fanomezanao, aza ampitahainao amin’ny an’ny hafa, ary ampiasao amim-pahatokiana. Tsy manam-paharoa ny feonao: mila mandre azy ny fiangonana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je te remercie pour le don particulier que tu m’as fait ; délivre-moi de la jalousie et de la comparaison, et aide-moi à l’exercer fidèlement pour ta gloire. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho noho ny fanomezana manokana nomenao ahy; afaho amin’ny fialonana sy ny fampitahana aho, ary ampio aho hampiasa azy amim-pahatokiana ho voninahitrao. Amena."
+      }
+    },
+    {
+      "date": "10-11",
+      "ref": {
+        "book": "1CO",
+        "chapter": 12,
+        "verseStart": 4,
+        "verseEnd": 5
+      },
+      "title": {
+        "fr": "Un seul Esprit, mille services",
+        "mg": "Fanahy iray, fanompoana maro"
+      },
+      "toriteny": {
+        "fr": "Dans une paroisse, il y a celui qui prêche, celle qui balaie, le trésorier, les jeunes qui installent la sono, les mamans qui préparent le repas du synode. Des tâches très différentes, et parfois des tensions : « Mon service est plus important que le tien ! » Paul remet les choses en place : il y a diversité de dons, mais le même Esprit ; diversité de ministères, mais le même Seigneur. Tous les services viennent de la même source et vont vers le même Maître. Celui qui balaie et celui qui prêche servent le même Seigneur. Cela nous libère de l’orgueil comme de la honte. Aujourd’hui, regarde les autres serviteurs autour de toi avec respect, et remercie Dieu pour leur travail. Ensemble, unis par le même Esprit, nous formons un beau témoignage.",
+        "mg": "Ao amin’ny fiangonana iray, misy ilay mitory teny, ilay mamafa, ny mpitahiry vola, ireo tanora mametraka ny fanamafisam-peo, ireo reny manomana ny sakafon’ny synoda. Asa samy hafa be, ary indraindray misy fifandirana: « Lehibe kokoa noho ny anao ny fanompoako! » Mamerina ny zavatra amin’ny laoniny i Paoly: zarazaraina ho samy hafa ny fanomezam-pahasoavana, nefa ny Fanahy dia iray ihany; samy hafa ny fanompoana, nefa ny Tompo dia iray ihany. Loharano iray ihany no niavian’ny fanompoana rehetra, ary Tompo iray ihany no tanjony. Ilay mamafa sy ilay mitory teny dia samy manompo ny Tompo iray. Manafaka antsika amin’ny avonavona sy ny henatra izany. Anio, jereo amim-panajana ireo mpiara-manompo aminao, ary misaora an’Andriamanitra noho ny asan’izy ireo. Miaraka, ampiraisin’ny Fanahy iray ihany, dia vavolombelona tsara isika."
+      },
+      "vavaka": {
+        "fr": "Seigneur, par ton Esprit unique qui distribue les dons, garde-moi uni à mes frères et sœurs dans le service, sans orgueil ni rivalité. Amen.",
+        "mg": "Tompo ô, amin’ny Fanahinao iray izay mizara ny fanomezana, tazomy ho iray amin’ny rahalahy sy ny anabavy aho eo amin’ny fanompoana, tsy misy avonavona na fifanandrinana. Amena."
+      }
+    },
+    {
+      "date": "10-12",
+      "ref": {
+        "book": "EXO",
+        "chapter": 31,
+        "verseStart": 3,
+        "verseEnd": 3
+      },
+      "title": {
+        "fr": "Des mains remplies de l’Esprit",
+        "mg": "Tanana feno ny Fanahy"
+      },
+      "toriteny": {
+        "fr": "Un menuisier d’Ambositra sculpte le bois avec une patience incroyable ; une couturière transforme un simple tissu en robe de fête. On pense parfois que ces talents n’ont rien de spirituel. Pourtant, pour construire le tabernacle, Dieu dit de Betsaleel : « Je l’ai rempli de l’Esprit de Dieu, de sagesse, d’intelligence, et de savoir pour toutes sortes d’ouvrages. » L’un des premiers hommes dont la Bible dit qu’il est rempli de l’Esprit… est un artisan ! Ton métier, ton savoir-faire, tes mains habiles peuvent être des dons de l’Esprit pour servir Dieu et les autres. Aujourd’hui, fais ton travail, quel qu’il soit, avec soin et beauté, comme une offrande. Le Seigneur aime le travail bien fait accompli pour lui.",
+        "mg": "Mpandrafitra iray any Ambositra no manao sokitra amin’ny hazo amin’ny faharetana mahagaga; mpanjaitra iray manova lamba tsotra ho akanjo fety. Indraindray isika mihevitra fa tsy misy ifandraisany amin’ny zavatra ara-panahy ireny talenta ireny. Nefa tamin’ny fanorenana ny tabernakely, hoy Andriamanitra ny amin’i Bezalila: « Efa nofenoiko fanahin’Andriamanitra izy, dia fahendrena sy fahiratan-tsaina sy fahalalana ny amin’ny tao-zavatra samy hafa. » Anisan’ny olona voalohany lazain’ny Baiboly fa feno ny Fanahin’Andriamanitra… ny mpanao asa-tanana! Ny asanao, ny fahaizanao, ny tananao mahay, dia mety ho fanomezan’ny Fanahy hanompoana an’Andriamanitra sy ny hafa. Anio, ataovy amim-pitandremana sy hatsarana ny asanao, na inona na inona izany, ho fanatitra. Tian’ny Tompo ny asa vita tsara natao ho Azy."
+      },
+      "vavaka": {
+        "fr": "Seigneur, remplis mes mains et mon intelligence de ton Esprit, afin que mon travail de chaque jour devienne une belle offrande et un service pour les autres. Amen.",
+        "mg": "Tompo ô, fenoy ny Fanahinao ny tanako sy ny saiko, mba ho fanatitra tsara sy fanompoana ho an’ny hafa ny asako andavanandro. Amena."
+      }
+    },
+    {
+      "date": "10-13",
+      "ref": {
+        "book": "EXO",
+        "chapter": 4,
+        "verseStart": 2,
+        "verseEnd": 2
+      },
+      "title": {
+        "fr": "Qu’as-tu dans ta main ?",
+        "mg": "Inona no eny an-tananao?"
+      },
+      "toriteny": {
+        "fr": "Moïse se sentait incapable : « Ils ne me croiront pas, je ne sais pas parler. » Alors Dieu lui pose une question toute simple : « Qu’y a-t-il dans ta main ? » Une verge, un bâton de berger. Rien d’extraordinaire. Pourtant, ce bâton allait devenir l’instrument des merveilles de Dieu devant Pharaon et à la mer Rouge. Souvent, nous attendons d’avoir plus d’argent, plus de diplômes, plus de temps pour servir. Dieu, lui, commence avec ce que nous avons déjà : une marmite, un vélo, un téléphone, une heure libre le samedi. Ce qui compte, ce n’est pas la grandeur de l’objet, mais la main qui le remet à Dieu. Aujourd’hui, regarde ce qu’il y a dans ta main et offre-le au Seigneur. Entre ses mains, le peu devient beaucoup.",
+        "mg": "Nahatsapa ho tsy mahavita i Mosesy: « Tsy hino ahy izy ireo, tsy mahay miteny aho. » Dia nametraka fanontaniana tsotra taminy Andriamanitra: « Inona moa iny an-tananao? » Tehina, tehin’ny mpiandry ondry fotsiny. Tsy misy hafakely. Nefa io tehina io no ho fitaovan’ny fahagagana nataon’Andriamanitra teo anatrehan’i Farao sy teo amin’ny Ranomasina Mena. Matetika isika miandry hanana vola betsaka kokoa, diplaoma bebe kokoa, fotoana malalaka kokoa vao hanompo. Andriamanitra kosa manomboka amin’izay efa ananantsika: vilany, bisikileta, telefaonina, ora iray malalaka amin’ny Asabotsy. Tsy ny halehiben’ny zavatra no zava-dehibe, fa ny tanana manolotra azy ho an’Andriamanitra. Anio, jereo izay eny an-tananao ary atolory ny Tompo. Eo an-tanany, ny kely dia lasa be."
+      },
+      "vavaka": {
+        "fr": "Seigneur, voici ce qu’il y a dans ma main, mes capacités et mes biens, si modestes soient-ils ; prends-les et utilise-les pour ton œuvre. Amen.",
+        "mg": "Tompo ô, indro izay eto an-tanako, ny fahaizako sy ny fananako, na dia kely aza; raiso ary ampiasao ho amin’ny asanao. Amena."
+      }
+    },
+    {
+      "date": "10-14",
+      "ref": {
+        "book": "2TI",
+        "chapter": 1,
+        "verseStart": 6,
+        "verseEnd": 6
+      },
+      "title": {
+        "fr": "Ranimer le feu du don",
+        "mg": "Velomy ny afon’ny fanomezana"
+      },
+      "toriteny": {
+        "fr": "Le matin, dans la cuisine au charbon, la braise de la veille dort sous la cendre. Il suffit de souffler un peu et d’ajouter du bois pour que le feu reparte. Paul écrit à Timothée : « Je t’exhorte à ranimer le don de Dieu que tu as reçu. » Timothée était jeune, peut-être timide et découragé. Son don n’avait pas disparu, mais il risquait de s’éteindre sous la cendre de la peur et de la routine. Toi aussi, tu as peut-être un service que tu as abandonné : la chorale, l’école du dimanche, la visite des malades. Le don est encore là. Aujourd’hui, souffle sur la braise : prie, reprends contact, propose ton aide. Le Saint-Esprit est prêt à raviver la flamme pour que tu serves à nouveau avec joie.",
+        "mg": "Amin’ny maraina, ao an-dakozia mampiasa arina, mbola miafina ao ambanin’ny lavenona ny vainafo omaly. Ampy ny mitsoka kely sy manampy kitay dia mirehitra indray ny afo. Hoy Paoly tamin’i Timoty: « Mampahatsiahy anao aho mba hamelomanao ny fanomezam-pahasoavana avy amin’Andriamanitra izay ao anatinao. » Mbola tanora i Timoty, angamba saro-kenatra sy kivy. Tsy nanjavona ny fanomezana nomena azy, fa mety ho faty tao ambanin’ny lavenon’ny tahotra sy ny fahazarana. Mety hisy fanompoana efa nilaozanao koa: ny antoko mpihira, ny Sekoly Alahady, ny famangiana marary. Mbola ao ihany ilay fanomezana. Anio, tsofy ny vainafo: mivavaha, mifandraisa indray, atolory ny fanampianao. Vonona hamelona ny lelafo ny Fanahy Masina mba hanompoanao amim-pifaliana indray."
+      },
+      "vavaka": {
+        "fr": "Seigneur, ranime en moi le don que tu m’as confié ; chasse la peur et la paresse, et rallume dans mon cœur le désir de te servir avec joie. Amen.",
+        "mg": "Tompo ô, velomy indray ato anatiko ny fanomezana nankininao tamiko; roahy ny tahotra sy ny hakamoana, ary arehety indray ato am-poko ny faniriana hanompo Anao amim-pifaliana. Amena."
+      }
+    },
+    {
+      "date": "10-15",
+      "ref": {
+        "book": "1CO",
+        "chapter": 12,
+        "verseStart": 21,
+        "verseEnd": 21
+      },
+      "title": {
+        "fr": "J’ai besoin de toi",
+        "mg": "Mila anao aho"
+      },
+      "toriteny": {
+        "fr": "Essaie de marcher pieds nus sur un chemin caillouteux avec un orteil blessé : tout le corps en souffre. On ne pense jamais à ce petit orteil… jusqu’au jour où il fait mal ! Paul utilise cette image : l’œil ne peut pas dire à la main « Je n’ai pas besoin de toi », ni la tête aux pieds « Je n’ai pas besoin de vous ». Dans l’Église, personne n’est inutile, et personne ne se suffit à lui-même. Le pasteur a besoin du gardien, le chef de chœur a besoin de celui qui distribue les cantiques. Servir, c’est aussi accepter d’être servi et reconnaître que nous dépendons les uns des autres. Aujourd’hui, dis à quelqu’un dont on parle peu : « Merci, nous avons besoin de toi. » Tu fortifieras tout le corps.",
+        "mg": "Andramo mandeha tsy mikiraro amin’ny lalana feno vato raha misy rantsan-tongotra iray maratra: mijaly ny vatana manontolo. Tsy mba eritreretintsika mihitsy io rantsan-tongotra kely io… mandra-pahatongan’ny andro anaintainany! Io sary io no ampiasain’i Paoly: ny maso tsy mahazo manao amin’ny tanana hoe: « Tsy mila anao aho », ary ny loha tsy mahazo manao amin’ny tongotra hoe: « Tsy mila anareo aho. » Ao amin’ny fiangonana, tsy misy olona tsy ilaina, ary tsy misy afaka miaina irery. Mila ny mpiambina ny mpitandrina, mila ilay mizara ny bokin-kira ny mpitarika ny antoko mpihira. Ny manompo dia manaiky ho tompoina koa sy manaiky fa mifampiankina isika. Anio, lazao amin’olona iray tsy dia resahina hoe: « Misaotra, mila anao izahay. » Hampatanjaka ny vatana manontolo ianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci pour chaque membre de ton Église ; apprends-moi à reconnaître la valeur de chacun et à servir humblement aux côtés de mes frères et sœurs. Amen.",
+        "mg": "Tompo ô, misaotra Anao noho ny mpikambana tsirairay ao amin’ny fiangonanao; ampianaro aho hahalala ny hasarobidin’ny tsirairay sy hanompo amim-panetren-tena miaraka amin’ny rahalahy sy anabavy. Amena."
+      }
+    },
+    {
+      "date": "10-16",
+      "ref": {
+        "book": "GAL",
+        "chapter": 5,
+        "verseStart": 13,
+        "verseEnd": 13
+      },
+      "title": {
+        "fr": "Libres pour servir",
+        "mg": "Afaka mba hanompo"
+      },
+      "toriteny": {
+        "fr": "Un jeune qui reçoit enfin son premier salaire se sent libre : il peut acheter ce qu’il veut, sortir quand il veut. La liberté est belle, mais elle peut vite devenir égoïsme. Paul rappelle aux Galates qu’ils ont été appelés à la liberté, mais il ajoute : « Rendez-vous, par la charité, serviteurs les uns des autres. » Christ nous a libérés du péché, non pour que nous vivions repliés sur nous-mêmes, mais pour que nous aimions librement. Le vrai chrétien n’est pas esclave de la peur ou de la loi ; il choisit de servir par amour. Quel paradoxe : la plus grande liberté, c’est de se donner ! Aujourd’hui, utilise un peu de ta liberté, de ton temps ou de ton argent, pour servir quelqu’un par amour. Tu découvriras une joie que l’égoïsme ne donne jamais.",
+        "mg": "Tanora iray mahazo ny karamany voalohany dia mahatsapa ho afaka: afaka mividy izay tiany, mivoaka amin’izay fotoana tiany. Tsara ny fahafahana, nefa mety ho lasa fitiavan-tena haingana. Mampahatsiahy ny Galatiana i Paoly fa efa nantsoina ho amin’ny fahafahana izy ireo, nefa manampy hoe: « Mifampanompoa amin’ny fitiavana. » Nanafaka antsika tamin’ny ota i Kristy, tsy mba hiainantsika mihidy ho an’ny tena, fa mba hitiavantsika malalaka. Ny tena kristiana dia tsy andevon’ny tahotra na ny lalàna; mifidy hanompo noho ny fitiavana izy. Mahagaga: ny fahafahana lehibe indrindra dia ny manolotra ny tena! Anio, ampiasao ny ampahany kely amin’ny fahafahanao, ny fotoananao na ny volanao, hanompoana olona iray noho ny fitiavana. Hahita fifaliana tsy omen’ny fitiavan-tena mihitsy ianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci de m’avoir rendu libre ; garde-moi d’utiliser cette liberté pour moi seul, et apprends-moi à servir les autres par amour. Amen.",
+        "mg": "Tompo ô, misaotra Anao fa nanafaka ahy Ianao; arovy aho tsy hampiasa izany fahafahana izany ho ahy irery, fa ampianaro hanompo ny hafa amin’ny fitiavana. Amena."
+      }
+    },
+    {
+      "date": "10-17",
+      "ref": {
+        "book": "ACT",
+        "chapter": 6,
+        "verseStart": 3,
+        "verseEnd": 3
+      },
+      "title": {
+        "fr": "Servir aux tables",
+        "mg": "Fanompoana eo amin’ny latabatra"
+      },
+      "toriteny": {
+        "fr": "Dans la première Église, un problème concret éclate : des veuves sont oubliées lors de la distribution quotidienne de nourriture. Les apôtres ne disent pas : « Ce n’est pas spirituel. » Ils demandent de choisir sept hommes de bonne réputation, pleins d’Esprit-Saint et de sagesse, pour s’occuper de ce service. Distribuer des repas exige donc d’être rempli de l’Esprit ! Dans nos églises aussi, il y a des services pratiques : la caisse, l’entretien, l’aide aux familles en deuil, l’accueil des nouveaux. Ces tâches ne sont pas secondaires ; elles rendent visible l’amour de Dieu. Aujourd’hui, demande-toi : quel besoin concret est négligé dans ma communauté ? Peut-être es-tu l’une de ces personnes que Dieu veut envoyer. Un service humble, rempli de l’Esprit, fait grandir l’Église.",
+        "mg": "Tao amin’ny fiangonana voalohany, nisy olana nipoitra: nisy mpitondratena hadino tamin’ny fizarana ny hanina isan’andro. Tsy nilaza ny apostoly hoe: « Tsy zavatra ara-panahy izany. » Fa nangataka izy ireo mba hifidianana fito lahy tsara laza sady feno ny Fanahy sy fahendrena, hitandrina izany raharaha izany. Ny fizarana sakafo àry dia mila olona feno ny Fanahy! Ao amin’ny fiangonantsika koa dia misy fanompoana azo tsapain-tanana: ny fitantanana ny vola, ny fikojakojana, ny fanampiana ny fianakaviana misaona, ny fandraisana ireo vao tonga. Tsy asa faharoa ireo; mampiseho mazava ny fitiavan’Andriamanitra izy ireo. Anio, anontanio ny tenanao: inona no filana hita maso tsy voakarakara ao amin’ny fiangonanay? Angamba ianao no iray amin’ireo tian’Andriamanitra hirahina. Ny fanompoana manetry tena sy feno ny Fanahy dia mampitombo ny fiangonana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, ouvre mes yeux sur les besoins concrets de mon Église, et remplis-moi de ton Esprit et de sagesse pour y répondre avec fidélité et amour. Amen.",
+        "mg": "Tompo ô, sokafy ny masoko hahita ny filana mivaingana ao amin’ny fiangonako, ary fenoy ny Fanahinao sy fahendrena aho mba hamaly izany amim-pahatokiana sy fitiavana. Amena."
+      }
+    },
+    {
+      "date": "10-18",
+      "ref": {
+        "book": "ROM",
+        "chapter": 12,
+        "verseStart": 11,
+        "verseEnd": 11
+      },
+      "title": {
+        "fr": "Réchauffé par l’Esprit",
+        "mg": "Nohafanain’ny Fanahy"
+      },
+      "toriteny": {
+        "fr": "Sur les Hautes Terres, les matins sont frais. Les anciens s’assoient au soleil, le dos contre le mur, et peu à peu la chaleur entre dans leurs membres. Personne ne se réchauffe en serrant les dents : il suffit de rester au soleil. Paul écrit : « Ayez du zèle, et non de la paresse. Soyez fervents d’esprit. Servez le Seigneur. » Être « fervent d’esprit », c’est avoir un cœur brûlant. Cette chaleur ne se fabrique pas à force de volonté ; c’est le Saint-Esprit qui la donne quand nous restons près de Dieu. Le zèle vient alors tout naturellement, comme la vigueur après le soleil du matin. Avant de commencer ton travail ou ton service, prends deux minutes au soleil de Dieu : un verset, un cantique, une prière. Puis sers avec ce cœur réchauffé.",
+        "mg": "Any amin’ny Faritra Afovoany, mangatsiaka ny maraina. Mitanina ny zokiolona, miankina amin’ny rindrina, ary tsikelikely dia miditra ao amin’ny vatany ny hafanana. Tsy misy olona mafana amin’ny fikirizana: ampy ny mijanona eo amin’ny masoandro. Hoy Paoly: « Mazotoa, fa aza malaina, ary aoka hafana fo amin’ ny fanompoana ny Tompo. » Ny hoe « hafana fo » dia fo mirehitra. Tsy vokatry ny fikirizantsika io hafanana io; ny Fanahy Masina no manome azy rehefa mijanona akaiky an’Andriamanitra isika. Avy eo dia tonga ho azy ny fahazotoana, tahaka ny tanjaka aorian’ny masoandro maraina. Alohan’ny hanombohanao ny asanao na ny fanompoanao, makà roa minitra hitanina amin’ny masoandron’Andriamanitra: andinin-teny iray, fihirana iray, vavaka iray. Avy eo, manompoa amin’io fo nohafanainy io."
+      },
+      "vavaka": {
+        "fr": "Seigneur, par ton Esprit, réchauffe mon cœur ce matin comme le soleil réchauffe la terre, et donne-moi de te servir aujourd’hui avec ferveur et avec joie. Amen.",
+        "mg": "Tompo ô, amin’ny Fanahinao, hafanao ny foko anio maraina tahaka ny masoandro manafana ny tany, ary omeo ahy ny hanompo Anao amin’ny hafanam-po sy fifaliana anio. Amena."
+      }
+    },
+    {
+      "date": "10-19",
+      "ref": {
+        "book": "COL",
+        "chapter": 3,
+        "verseStart": 23,
+        "verseEnd": 23
+      },
+      "title": {
+        "fr": "Comme pour le Seigneur",
+        "mg": "Tahaka ny ho an’ny Tompo"
+      },
+      "toriteny": {
+        "fr": "Une secrétaire, un agent de nettoyage, un chauffeur de taxi-be : beaucoup ont un travail que personne ne remarque, sous les ordres d’un patron parfois injuste. Il est tentant de faire le minimum quand personne ne regarde. Paul écrit pourtant : « Tout ce que vous faites, faites-le de bon cœur, comme pour le Seigneur et non pour des hommes. » Ce verset transforme le lundi matin ! Ton bureau, ton étal au marché, ta salle de classe deviennent un lieu de service pour Dieu. Tu ne travailles pas seulement pour un salaire ou pour un chef, mais pour le Seigneur qui voit tout. Aujourd’hui, fais ton travail avec soin, honnêteté et bonne humeur, même les tâches ingrates. Ton travail bien fait est un témoignage silencieux et une louange agréable à Dieu.",
+        "mg": "Mpitan-tsoratra, mpanadio, mpamily taxi-be: maro ireo manana asa tsy hitan’olona, eo ambany fitarihan’ny lehibe indraindray tsy marina. Mora ho voasarika hanao ny kely indrindra isika rehefa tsy misy mijery. Nefa hoy Paoly: « Na inona na inona no ataonareo, dia ataovy amin’ny fo, tahaka ny ho an’ny Tompo, fa tsy ho an’olona. » Manova ny alatsinainy maraina io andininy io! Ny biraonao, ny toeram-pivarotanao eny an-tsena, ny efitra fianaranao dia lasa toerana hanompoana an’Andriamanitra. Tsy miasa ho an’ny karama na ho an’ny lehibenao fotsiny ianao, fa ho an’ny Tompo izay mahita ny zavatra rehetra. Anio, ataovy amim-pitandremana, amim-pahamarinana ary amin’ny fo falifaly ny asanao, na ireo asa tsy mahafinaritra aza. Vavolombelona mangina sy fiderana ankasitrahan’Andriamanitra ny asanao vita tsara."
+      },
+      "vavaka": {
+        "fr": "Seigneur, aide-moi à faire mon travail de bon cœur, comme pour toi et non pour les hommes, afin que chaque heure de ma journée te soit agréable. Amen.",
+        "mg": "Tompo ô, ampio aho hanao ny asako amin’ny fo, tahaka ny ho Anao fa tsy ho an’olona, mba ho sitrakao ny ora tsirairay amin’ny androko. Amena."
+      }
+    },
+    {
+      "date": "10-20",
+      "ref": {
+        "book": "JER",
+        "chapter": 29,
+        "verseStart": 7,
+        "verseEnd": 7
+      },
+      "title": {
+        "fr": "Chercher le bien de la ville",
+        "mg": "Katsaho ny hiadanan’ny tanàna"
+      },
+      "toriteny": {
+        "fr": "Les exilés à Babylone auraient pu se dire : « Ce pays n’est pas le nôtre, ses problèmes ne nous concernent pas. » Mais Dieu leur demande de rechercher le bien de la ville et de prier pour elle, car leur bonheur dépend du sien. Le chrétien n’est pas appelé à vivre enfermé dans l’église, loin des soucis de son quartier. Les ordures dans la rue, les enfants non scolarisés, la sécurité du fokontany, les personnes âgées isolées : tout cela nous concerne. Servir Dieu, c’est aussi servir notre ville, notre commune, notre pays, avec honnêteté et engagement. Aujourd’hui, prie nommément pour ton quartier et ses responsables, puis pose un geste concret : participer à un nettoyage, aider un voisin, respecter le bien commun. Ta prière et ton action peuvent apporter la paix là où tu vis.",
+        "mg": "Afaka nilaza tamin’ny tenany ireo babo tany Babylona hoe: « Tsy antsika ity tany ity, tsy mahakasika antsika ny olany. » Nefa nasain’Andriamanitra hikatsaka izay hiadanan’ny tanàna izy ireo sy hivavaka ho azy, fa raha miadana ny tanàna dia hiadana koa izy ireo. Tsy antsoina hiaina mihidy ao am-piangonana, lavitra ny olan’ny manodidina azy, ny kristiana. Ny fako eny an-dalana, ny ankizy tsy mianatra, ny filaminan’ny fokontany, ny zokiolona irery: mahakasika antsika avokoa ireo. Ny fanompoana an’Andriamanitra dia fanompoana ny tanànantsika, ny kaominintsika, ny firenentsika koa, amim-pahamarinana sy fanoloran-tena. Anio, mivavaha manokana ho an’ny faritra onenanao sy ny mpitondra azy, dia manaova zavatra mivaingana: mandray anjara amin’ny fanadiovana, manampy mpifanolo-bodirindrina, manaja ny fananam-bahoaka. Afaka mitondra fiadanana eo amin’izay onenanao ny vavakao sy ny asanao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je te confie mon quartier et ma ville ; donne-leur la paix, et fais de moi un serviteur engagé pour le bien de ceux qui vivent autour de moi. Amen.",
+        "mg": "Tompo ô, ankiniko aminao ny faritra onenako sy ny tanànako; omeo fiadanana izy ireo, ary ataovy mpanompo vonona hiasa ho an’ny soan’ireo manodidina ahy aho. Amena."
+      }
+    },
+    {
+      "date": "10-21",
+      "ref": {
+        "book": "MAT",
+        "chapter": 25,
+        "verseStart": 40,
+        "verseEnd": 40
+      },
+      "title": {
+        "fr": "C’est à moi que vous l’avez fait",
+        "mg": "Tamiko no nataonareo"
+      },
+      "toriteny": {
+        "fr": "Au marché d’Analakely, un enfant des rues tend la main. Beaucoup passent sans le regarder. Et si c’était Jésus ? Dans la parabole du jugement, le Roi déclare : « Toutes les fois que vous avez fait ces choses à l’un de ces plus petits de mes frères, c’est à moi que vous les avez faites. » Jésus s’identifie aux affamés, aux étrangers, aux malades, aux prisonniers. Servir les plus petits, ce n’est pas seulement de la bonté humaine ; c’est servir le Christ lui-même. Cela change notre regard sur chaque pauvre, chaque personne méprisée. Aujourd’hui, pose un acte de bonté envers quelqu’un qui ne peut rien te rendre : un repas partagé, une visite, un vêtement donné. Derrière son visage, c’est le Seigneur que tu sers. Il ne l’oubliera pas.",
+        "mg": "Eny an-tsenan’Analakely, misy zaza an-dalambe maninjitra tanana. Maro no mandalo tsy mijery azy akory. Ahoana raha Jesoa izy? Ao amin’ny fanoharana momba ny fitsarana, hoy ny Mpanjaka: « Araka izay efa nataonareo tamin’ny anankiray amin’ireto rahalahiko kely indrindra ireto no nataonareo tamiko. » Ataon’i Jesoa ho iray amin’ny tenany ny noana, ny vahiny, ny marary, ny migadra. Ny fanompoana ny kely indrindra dia tsy hatsaram-panahin’olombelona fotsiny; fanompoana an’i Kristy mihitsy izany. Manova ny fijerintsika ny mahantra tsirairay sy ny olona tsinontsinoavina izany. Anio, manaova asa soa amin’olona iray tsy afaka mamaly anao: sakafo zaraina, famangiana, akanjo omena. Ao ambadiky ny tarehiny, ny Tompo no tompoinao. Tsy hanadino izany Izy."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, apprends-moi à te reconnaître dans le visage des pauvres et des petits, et à les servir avec le même amour que je voudrais te donner. Amen.",
+        "mg": "Jesoa ô, ampianaro aho hahafantatra Anao eo amin’ny tarehin’ny mahantra sy ny madinika, ary hanompo azy ireo amin’ilay fitiavana tiako homena Anao. Amena."
+      }
+    },
+    {
+      "date": "10-22",
+      "ref": {
+        "book": "HEB",
+        "chapter": 6,
+        "verseStart": 10,
+        "verseEnd": 10
+      },
+      "title": {
+        "fr": "Dieu n’oublie rien",
+        "mg": "Tsy manadino Andriamanitra"
+      },
+      "toriteny": {
+        "fr": "Une maman a tenu l’école du dimanche pendant vingt ans. Peu de gens s’en souviennent ; il n’y a eu ni discours ni médaille. Parfois, le serviteur fidèle se demande : « Est-ce que tout cela compte vraiment ? » L’épître aux Hébreux répond avec force : « Dieu n’est pas injuste, pour oublier votre travail et l’amour que vous avez montré pour son nom, ayant rendu et rendant encore des services aux saints. » Les hommes oublient, Dieu jamais. Chaque prière, chaque repas apporté, chaque heure donnée est inscrit dans son cœur. Cela nous libère du besoin d’être applaudis. Aujourd’hui, si tu te sens fatigué ou oublié dans ton service, reprends courage : ton travail n’est pas vain. Et pense à remercier quelqu’un qui sert depuis longtemps dans l’ombre.",
+        "mg": "Nisy reny iray nitarika ny Sekoly Alahady nandritra ny roapolo taona. Vitsy no mahatsiaro izany; tsy nisy kabary na medaly. Indraindray ny mpanompo mahatoky dia manontany tena hoe: « Misy dikany tokoa ve izany rehetra izany? » Mamaly mafy ny Epistily ho an’ny Hebreo: « Fa Andriamanitra tsy mba tsy marina hanadino ny asanareo sy ny fitiavana izay nasehonareo ho voninahitry ny anarany, raha nanompo ny olona masina ianareo sady mbola manompo ihany. » Manadino ny olona, fa Andriamanitra tsy manadino mihitsy. Ny vavaka tsirairay, ny sakafo nentina, ny ora natolotra, dia voasoratra ao am-pony avokoa. Manafaka antsika amin’ny filana ho deraina izany. Anio, raha mahatsapa ho reraka na hadino ao amin’ny fanompoanao ianao, matokia indray: tsy foana ny asanao. Ary aza adino ny misaotra olona iray efa ela no manompo tsy hita maso."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci de n’oublier aucun des efforts que j’accomplis par amour pour toi ; fortifie-moi quand je suis las, et garde-moi fidèle même dans l’ombre. Amen.",
+        "mg": "Tompo ô, misaotra Anao fa tsy manadino ny ezaka ataoko noho ny fitiavana Anao Ianao; ampaherezo aho rehefa reraka, ary tazomy ho mahatoky aho na dia tsy hita maso aza. Amena."
+      }
+    },
+    {
+      "date": "10-23",
+      "ref": {
+        "book": "PHI",
+        "chapter": 2,
+        "verseStart": 3,
+        "verseEnd": 3
+      },
+      "title": {
+        "fr": "Les autres au-dessus de moi",
+        "mg": "Manao ny namana ho mihoatra"
+      },
+      "toriteny": {
+        "fr": "Dans une réunion de comité, chacun veut faire passer son idée, avoir le dernier mot, être remarqué. Les discussions tournent vite à la rivalité. Paul écrit aux Philippiens : « Ne faites rien par esprit de parti ou par vaine gloire, mais que l’humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes. » L’humilité n’est pas se croire nul ; c’est cesser de se mettre au centre pour laisser de la place aux autres. C’est la condition de tout vrai service : on ne peut pas vraiment servir quelqu’un qu’on méprise. Aujourd’hui, dans tes conversations, écoute plus que tu ne parles, valorise l’idée d’un autre, laisse quelqu’un passer devant toi. Ces petits gestes d’humilité rendent la communauté plus douce et réjouissent le cœur de Dieu.",
+        "mg": "Amin’ny fivoriam-pitantanana, samy te hampandresy ny heviny ny tsirairay, te hanana ny teny farany, te ho hita. Mora tonga fifandrafiana ny resaka. Hoy i Paoly tamin’ny Filipiana: aoka tsy hanao na inona na inona amin’ny fifampiandaniana na ny fieboeboana foana, fa amin’ny fanetren-tena dia samy hanao ny namany ho mihoatra noho ny tenany. Tsy fiheverana ny tena ho tsinontsinona ny fanetren-tena; fa fitsaharana tsy hametraka ny tena ho ivon’ny zava-drehetra, mba hanomezana toerana ny hafa. Fepetra ilaina amin’ny fanompoana marina izany: tsy afaka manompo tokoa izay olona hamavointsika isika. Anio, amin’ny resakao, mihainoa bebe kokoa noho ny miteny, omeo lanja ny hevitry ny hafa, avelao hialoha anao ny olona iray. Ireo fihetsika madinika feno fanetren-tena ireo dia mampamy ny fiarahamonina ary mampifaly ny fon’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, délivre-moi de l’orgueil et de la vaine gloire ; donne-moi un cœur humble qui sait regarder les autres avec estime et les servir avec joie. Amen.",
+        "mg": "Tompo ô, afaho amin’ny avonavona sy ny fieboeboana foana aho; omeo fo manetry tena aho, mahay manaja ny hafa sy manompo azy amim-pifaliana. Amena."
+      }
+    },
+    {
+      "date": "10-24",
+      "ref": {
+        "book": "1PE",
+        "chapter": 5,
+        "verseStart": 5,
+        "verseEnd": 5
+      },
+      "title": {
+        "fr": "Revêtus d’humilité",
+        "mg": "Misikina fanetren-tena"
+      },
+      "toriteny": {
+        "fr": "Le matin, avant de sortir, on choisit ses vêtements avec soin : une chemise propre, un lamba bien ajusté. Pierre nous propose un autre vêtement à mettre chaque jour : « Revêtez-vous d’humilité dans vos rapports mutuels. » Le mot qu’il emploie évoque le tablier que le serviteur nouait pour servir, peut-être un souvenir de Jésus ceignant le linge pour laver les pieds. Et Pierre donne une raison forte : « Dieu résiste aux orgueilleux, mais il fait grâce aux humbles. » L’orgueil nous ferme à la grâce ; l’humilité nous ouvre à elle. Aujourd’hui, en t’habillant, prie : « Seigneur, revêts-moi d’humilité. » Accepte un conseil, demande pardon si tu as blessé, rends un service sans te mettre en avant. La grâce de Dieu coule vers ceux qui se baissent.",
+        "mg": "Amin’ny maraina, alohan’ny hivoahana, mifidy akanjo amim-pitandremana isika: lobaka madio, lamba voahaingo tsara. Akanjo hafa no atolotr’i Petera hotafiana isan’andro: « Samia misikina fanetren-tena ianareo ka mifanompoa. » Ilay teny nampiasainy dia mampahatsiahy ny tabilie nafehin’ny mpanompo rehefa hanompo, angamba fahatsiarovana an’i Jesoa nisikina lamba hanasa tongotra. Ary manome antony mafy i Petera: « Andriamanitra manohitra ny miavonavona, fa manome fahasoavana ho an’ny manetry tena. » Manakatona antsika amin’ny fahasoavana ny avonavona; manokatra antsika ho amin’izany kosa ny fanetren-tena. Anio, rehefa miakanjo ianao, mivavaha hoe: « Tompo ô, ampisikino fanetren-tena aho. » Mandraisa torohevitra, mangataha famelan-keloka raha nandratra, manaova fanompoana tsy mampiseho tena. Mikoriana mankany amin’izay miondrika ny fahasoavan’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, revêts-moi d’humilité aujourd’hui ; ôte de mon cœur tout orgueil, afin que je reçoive ta grâce et que je serve les autres avec douceur. Amen.",
+        "mg": "Tompo ô, ampisikino fanetren-tena aho anio; esory ato am-poko ny avonavona rehetra, mba handraisako ny fahasoavanao sy hanompoako ny hafa amin’ny halemem-panahy. Amena."
+      }
+    },
+    {
+      "date": "10-25",
+      "ref": {
+        "book": "ROM",
+        "chapter": 12,
+        "verseStart": 16,
+        "verseEnd": 16
+      },
+      "title": {
+        "fr": "Attiré par ce qui est humble",
+        "mg": "Zatra amin’ny fietrena"
+      },
+      "toriteny": {
+        "fr": "À l’université, certains étudiants ne fréquentent que ceux qui ont de belles voitures ou des parents influents. Pourtant, les amitiés les plus vraies naissent souvent en dehors de ces cercles. Paul nous exhorte : « N’aspirez pas à ce qui est élevé, mais laissez-vous attirer par ce qui est humble. Ne soyez point sages à vos propres yeux. » Le serviteur de Dieu ne choisit pas ses fréquentations selon le prestige. Il va volontiers vers les simples, les petits, ceux qui n’ont rien à lui offrir en retour, comme Jésus qui mangeait avec les pécheurs et les pauvres. Aujourd’hui, approche-toi de quelqu’un que tu as tendance à ignorer : un collègue discret, un voisin modeste, un jeune timide. Partage un moment avec lui. Tu découvriras que Dieu se cache souvent dans les choses simples.",
+        "mg": "Any amin’ny oniversite, misy mpianatra tsy miaraka afa-tsy amin’ireo manana fiara tsara na ray aman-dreny manam-pahefana. Nefa matetika ivelan’ireo vondrona ireo no ahitana ny fisakaizana marina indrindra. Mananatra antsika i Paoly: « Aza mihevitra izay hiavonavonana, fa aoka mba ho zatra amin’ny fietrena ianareo. Aza manao ny tenanareo ho hendry. » Ny mpanompon’Andriamanitra dia tsy mifidy ny hiarahany araka ny laza. Manatona an-tsitrapo ny olona tsotra izy, ny madinika, ireo tsy manana na inona na inona hamaliana azy, tahaka an’i Jesoa izay niara-nihinana tamin’ny mpanota sy ny mahantra. Anio, manatona olona iray mazàna tsy jerenao: mpiara-miasa mangina, mpifanolo-bodirindrina tsotra, tanora saro-kenatra. Mizara fotoana kely aminy. Ho hitanao fa matetika miafina ao amin’ny zavatra tsotra Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, garde-moi de chercher les grandeurs et le prestige ; donne-moi d’aimer les choses simples et d’aller avec joie vers les petits et les oubliés. Amen.",
+        "mg": "Tompo ô, arovy aho tsy hitady ny voninahitra sy ny laza; omeo ahy ny fitiavana ny zavatra tsotra sy ny hafaliana hanatona ny madinika sy ny hadino. Amena."
+      }
+    },
+    {
+      "date": "10-26",
+      "ref": {
+        "book": "PSA",
+        "chapter": 126,
+        "verseStart": 5,
+        "verseEnd": 5
+      },
+      "title": {
+        "fr": "Une moisson de joie",
+        "mg": "Hijinja am-pifaliana"
+      },
+      "toriteny": {
+        "fr": "L’année de son veuvage, une grand-mère a planté des avocatiers derrière sa maison. Elle arrosait les jeunes plants en pleurant, sans savoir si elle verrait un jour les fruits. Aujourd’hui, ses petits-enfants se régalent à l’ombre de ces arbres. Après plusieurs jours où nous avons appris à nous abaisser et à donner, voici une pause : aujourd’hui, Dieu ne te demande rien, il te promet. Le psaume 126 le dit : « Ceux qui sèment avec larmes Moissonneront avec chants d’allégresse. » Le service accompli dans la fatigue ou le chagrin n’est jamais perdu : un enfant élevé seul, un malade veillé de longues nuits, une classe d’école du dimanche qui semble ne rien retenir. Dieu garde chaque semence. Reçois simplement cette promesse ce matin. Le jour de la moisson, tu chanteras de joie.",
+        "mg": "Tamin’ny taona nahafatesan’ny vadiny, nisy renibe iray namboly zavoka tao ambadiky ny tranony. Nanondraka ireo zana-kazo izy sady nitomany, tsy nahalala na ho hitany indray andro any ny voany na tsia. Ankehitriny, mihinana voankazo eo ambanin’ny aloky ny hazo ireo ny zafikeliny. Rehefa nianatra nanetry tena sy nanome isika nandritra ny andro maromaro, dia fiatoana ity: anio, tsy mangataka na inona na inona aminao Andriamanitra, fa mampanantena. Hoy ny Salamo faha-126: « Izay mamafy am-pitomaniana Dia hijinja am-pifaliana. » Tsy very mihitsy ny fanompoana atao amin’ny havizanana na amin’ny alahelo: zanaka notezaina irery, marary niambenana nandritra ny alina maro, kilasy Sekoly Alahady toa tsy mahatadidy na inona na inona. Tehirizin’Andriamanitra ny voa rehetra. Raiso fotsiny ity teny fikasana ity anio maraina. Amin’ny andro fijinjana, dia hihoby amin’ny fifaliana ianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci de garder chaque semence que j’ai plantée dans les larmes ; aujourd’hui, je m’appuie sur ta promesse d’une moisson de joie. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho fa tehirizinao ny voa rehetra nafafiko tamin’ny ranomaso; anio dia miankina amin’ny teny fikasanao aho, fa hijinja am-pifaliana. Amena."
+      }
+    },
+    {
+      "date": "10-27",
+      "ref": {
+        "book": "2CO",
+        "chapter": 9,
+        "verseStart": 7,
+        "verseEnd": 7
+      },
+      "title": {
+        "fr": "Donner avec joie",
+        "mg": "Manome amim-pifaliana"
+      },
+      "toriteny": {
+        "fr": "Au moment de l’offrande, certains donnent en souriant, d’autres en soupirant, presque à contrecœur. Le geste est le même ; le cœur, non. Paul écrit : « Que chacun donne comme il l’a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie. » Dieu ne regarde pas d’abord le montant, mais le cœur qui donne. Il ne veut pas d’un don arraché par la pression ou la honte, mais d’un don libre, réfléchi, joyeux. La générosité devient alors une fête plutôt qu’une perte. Aujourd’hui, prends un moment pour décider dans ton cœur ce que tu veux donner : à l’Église, à une famille dans le besoin, à une œuvre. Puis donne-le avec le sourire, en pensant à tout ce que Dieu t’a donné.",
+        "mg": "Amin’ny fotoana fanaovana fanatitra, misy manome amim-pitsikiana, misy kosa manome misento, toa an-tery. Mitovy ny fihetsika; tsy mitovy kosa ny fo. Hoy Paoly: « Aoka ny olona rehetra samy hanao araka izay inian’ny fony avy, tsy amin’ny alahelo, na amin’ny faneriterena; fa ny mpanome amin’ny fifaliana no tian’Andriamanitra. » Tsy ny habetsahan’ny vola no jeren’Andriamanitra voalohany, fa ny fo manome. Tsy tiany ny fanomezana nalaina an-tery na noho ny henatra, fa ny fanomezana malalaka, voaheritreritra ary feno fifaliana. Lasa fety ny fahalalahan-tanana fa tsy fatiantoka. Anio, makà fotoana hanapahana ao am-ponao izay tianao homena: ho an’ny fiangonana, ho an’ny fianakaviana sahirana, ho an’ny asa soa iray. Dia omeo amim-pitsikiana izany, ka tsarovy izay rehetra nomen’Andriamanitra anao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, toi qui m’as tout donné, libère mon cœur de l’avarice et de la contrainte, et apprends-moi à donner avec générosité et avec joie. Amen.",
+        "mg": "Tompo ô, Ianao izay nanome ahy ny zavatra rehetra, afaho amin’ny fitiavam-bola sy ny faneriterena ny foko, ary ampianaro aho hanome amim-pahalalahan-tanana sy amim-pifaliana. Amena."
+      }
+    },
+    {
+      "date": "10-28",
+      "ref": {
+        "book": "ACT",
+        "chapter": 20,
+        "verseStart": 35,
+        "verseEnd": 35
+      },
+      "title": {
+        "fr": "Plus de bonheur à donner",
+        "mg": "Mahasambatra kokoa ny manome"
+      },
+      "toriteny": {
+        "fr": "Un enfant qui offre à sa mère un bouquet cueilli au bord du chemin rayonne de fierté ; parfois, il est plus heureux qu’elle ! Paul rappelle aux anciens d’Éphèse qu’il a travaillé de ses mains pour soutenir les faibles, et il cite une parole du Seigneur Jésus : « Il y a plus de bonheur à donner qu’à recevoir. » Le monde nous dit que le bonheur vient en accumulant ; Jésus nous révèle qu’il vient en partageant. Celui qui donne goûte à la joie même de Dieu, le grand Donateur. Dans la culture malgache, le fihavanana se vit dans l’entraide : on partage le riz, on cotise pour un deuil, on aide à reconstruire une maison. Aujourd’hui, donne quelque chose de toi : ton temps, ton aide, un repas. Ton cœur en sortira plus léger et plus heureux.",
+        "mg": "Zaza iray manolotra ny reniny voninkazo kely notsongoina teny amoron-dalana dia mamirapiratra amin’ny hafaliana; indraindray aza sambatra kokoa noho ny reniny izy! Mampahatsiahy ny loholona tany Efesosy i Paoly fa niasa tamin’ny tanany izy mba hiantra ny malemy, ary mitanisa ny tenin’i Jesoa Tompo: « Mahasambatra kokoa ny manome noho ny mandray. » Milaza izao tontolo izao fa avy amin’ny fanangonana harena ny fahasambarana; ambaran’i Jesoa kosa fa avy amin’ny fizarana izany. Izay manome dia manandrana ny fifalian’Andriamanitra mihitsy, Ilay Mpanome lehibe. Ao amin’ny kolontsaina malagasy, ny fihavanana dia iainana amin’ny fifanampiana: mizara vary, manao famangiana amin’ny fahoriana, manampy hanangana trano indray. Anio, manomeza zavatra avy aminao: ny fotoananao, ny fanampianao, sakafo iray. Ho maivana sy ho sambatra kokoa ny fonao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, merci de m’avoir appris qu’il y a plus de bonheur à donner qu’à recevoir ; ouvre mes mains et mon cœur pour partager avec ceux qui ont besoin. Amen.",
+        "mg": "Jesoa ô, misaotra Anao fa nampianatra ahy Ianao fa mahasambatra kokoa ny manome noho ny mandray; sokafy ny tanako sy ny foko hizara amin’izay sahirana. Amena."
+      }
+    },
+    {
+      "date": "10-29",
+      "ref": {
+        "book": "PRO",
+        "chapter": 11,
+        "verseStart": 25,
+        "verseEnd": 25
+      },
+      "title": {
+        "fr": "Celui qui arrose sera arrosé",
+        "mg": "Izay mandena dia holemana"
+      },
+      "toriteny": {
+        "fr": "Pendant la saison sèche, le paysan qui partage l’eau de son canal avec le champ du voisin voit parfois, l’année suivante, ce même voisin venir l’aider à la récolte. Le livre des Proverbes l’exprime ainsi : « L’âme bienfaisante sera rassasiée, et celui qui arrose sera lui-même arrosé. » Ce n’est pas un calcul pour obtenir plus ; c’est un principe de la vie selon Dieu. Celui qui garde tout pour lui se dessèche ; celui qui partage reste vivant et reçoit à son tour, souvent d’une manière inattendue. Dieu prend soin de ceux qui prennent soin des autres. Aujourd’hui, « arrose » quelqu’un autour de toi : un mot d’encouragement, un coup de main, un partage de nourriture. Ne crains pas de manquer : le Seigneur saura te rafraîchir à son tour.",
+        "mg": "Amin’ny maintany, ny tantsaha izay mizara ny rano avy amin’ny lakandranony amin’ny tanimbarin’ny mpifanolo-bodirindrina aminy, indraindray dia mahita io namany io tonga hanampy azy amin’ny fijinjana amin’ny taona manaraka. Izao no ilazan’ny Ohabolana izany: « Izay manisy soa olona hohatavezina; ary izay mandena dia mba holemana kosa. » Tsy kajikajy hahazoana bebe kokoa izany; fitsipiky ny fiainana araka an’Andriamanitra izany. Izay mitahiry ny zavatra rehetra ho azy irery dia ho maina; izay mizara kosa mijanona ho velona ary mandray koa, matetika amin’ny fomba tsy nampoizina. Mikarakara izay mikarakara ny hafa Andriamanitra. Anio, « lemeno » ny olona iray manodidina anao: teny fampaherezana, fanampiana, fizarana sakafo. Aza matahotra ny ho tsy ampy: hahay hamelombelona anao koa ny Tompo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, fais de moi une source de bienfaits pour les autres ; quand je partage, garde-moi de la peur de manquer, et rafraîchis-moi par ta bonté. Amen.",
+        "mg": "Tompo ô, ataovy loharanon-tsoa ho an’ny hafa aho; rehefa mizara aho, arovy tsy hatahotra ny ho tsy ampy, ary velombelomy amin’ny hatsaram-ponao aho. Amena."
+      }
+    },
+    {
+      "date": "10-30",
+      "ref": {
+        "book": "NEH",
+        "chapter": 8,
+        "verseStart": 10,
+        "verseEnd": 10
+      },
+      "title": {
+        "fr": "La joie de l’Éternel, ma force",
+        "mg": "Ny fifaliana avy amin’i Jehovah"
+      },
+      "toriteny": {
+        "fr": "Le peuple d’Israël pleurait en entendant la Loi, conscient de ses fautes. Mais Néhémie et ses compagnons lui dirent : « Allez, mangez, buvez, et envoyez des portions à ceux qui n’ont rien de préparé ; ne vous affligez pas, car la joie de l’Éternel sera votre force. » Remarque le lien : la fête et le partage vont ensemble. La vraie joie ne se garde pas pour soi ; elle pense à celui qui n’a rien. Et cette joie qui vient de Dieu devient une force pour continuer à servir quand on est fatigué. Le serviteur qui sert seulement par devoir s’épuise ; celui qui sert dans la joie du Seigneur tient bon. Aujourd’hui, partage un peu de ta table ou de ta joie avec quelqu’un qui est seul. Et laisse la joie de Dieu renouveler tes forces.",
+        "mg": "Nitomany ny Isiraely raha nandre ny Lalàna, satria nahatsapa ny fahadisoany. Nefa hoy Nehemia sy ireo namany taminy: « Mandehana, hano ny matavy, sotroy ny mamy, ary anatero anjara izay tsy manan-javatra voavoatra; aza malahelo ianareo, fa ny fifaliana avy amin’i Jehovah no fiarovana mafy ho anareo. » Mariho ny fifandraisany: miara-mandeha ny fety sy ny fizarana. Ny fifaliana marina dia tsy tazonina ho an’ny tena; mahatsiaro izay tsy manana na inona na inona izy. Ary io fifaliana avy amin’Andriamanitra io dia lasa hery hanohizana ny fanompoana rehefa reraka. Ny mpanompo manompo noho ny adidy fotsiny dia ho reraka; fa izay manompo ao amin’ny fifalian’ny Tompo dia maharitra. Anio, zarao amin’olona irery ny ampahany kely amin’ny sakafonao na ny fifalianao. Ary avelao hanavao ny herinao ny fifaliana avy amin’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, que ta joie soit ma force quand je suis fatigué de servir, et donne-moi un cœur qui pense à partager avec ceux qui n’ont rien. Amen.",
+        "mg": "Tompo ô, aoka ny fifalianao ho heriko rehefa reraka amin’ny fanompoana aho, ary omeo fo mahatsiaro hizara amin’izay tsy manana aho. Amena."
+      }
+    },
+    {
+      "date": "10-31",
+      "ref": {
+        "book": "MAT",
+        "chapter": 25,
+        "verseStart": 21,
+        "verseEnd": 21
+      },
+      "title": {
+        "fr": "Entre dans la joie de ton maître",
+        "mg": "Midira amin’ny fifalian’ny tomponao"
+      },
+      "toriteny": {
+        "fr": "À la fin de l’année scolaire, un élève reçoit les félicitations de son professeur : « C’est bien, tu as travaillé avec sérieux. » Ces simples mots effacent des mois de fatigue. Dans la parabole des talents, le maître dit à son serviteur : « C’est bien, bon et fidèle serviteur ; tu as été fidèle en peu de chose, je te confierai beaucoup ; entre dans la joie de ton maître. » Voilà le but de tout notre service : non pas les applaudissements des hommes, mais ce sourire de Dieu. Remarque : il a été fidèle « en peu de chose ». Dieu ne demande pas des exploits, mais la fidélité dans les petites choses de chaque jour. Ce mois s’achève, mais le service continue. Sers avec joie, fidèlement, et un jour tu entendras ces paroles merveilleuses.",
+        "mg": "Amin’ny faran’ny taom-pianarana, misy mpianatra mandray fiarahabana avy amin’ny mpampianatra azy: « Tsara izany, nianatra tamim-pahazotoana ianao. » Mamafa ny havizanana nandritra ny volana maro ireo teny tsotra ireo. Ao amin’ny fanoharana momba ny talenta, hoy ny tompo tamin’ny mpanompony: « Tsara izany, ry mpanompo tsara sady mahatoky; nahatoky tamin’ny kely ianao, dia hotendreko ho mpanapaka ny be; midira amin’ny fifalian’ny tomponao. » Izany no tanjon’ny fanompoantsika rehetra: tsy ny fiderana avy amin’ny olona, fa io tsikin’Andriamanitra io. Mariho fa nahatoky « tamin’ny kely » izy. Tsy zava-dehibe mahagaga no angatahin’Andriamanitra, fa ny fahatokiana amin’ny zavatra madinika isan’andro. Mifarana ity volana ity, nefa mitohy ny fanompoana. Manompoa amim-pifaliana sy amim-pahatokiana, ary indray andro any, ho renao koa ireo teny mahafinaritra ireo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, rends-moi fidèle dans les petites choses de chaque jour, afin qu’un jour j’entende ta voix me dire d’entrer dans ta joie. Amen.",
+        "mg": "Tompo ô, ataovy mahatoky amin’ny zavatra madinika isan’andro aho, mba ho reko indray andro any ny feonao manasa ahy hiditra amin’ny fifalianao. Amena."
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 256" width="1000" height="256" role="img"><title>Aube</title>
+<g id="symbol" fill="#000">
+<path d="M36 140 A92 92 0 0 1 220 140 H136 V100 H160 V84 H136 V60 H120 V84 H96 V100 H120 V140 Z"/>
+<rect x="36" y="156" width="184" height="12" rx="6"/>
+<rect x="80" y="182" width="96" height="12" rx="6"/>
+</g>
+<g id="wordmark" fill="#000" font-family="Lora, Georgia, serif">
+<text x="292" y="128" font-size="56" font-weight="600">Ankasitrahan’ny Tompo</text>
+<text x="294" y="178" font-size="36" font-style="italic">Plaire au Seigneur</text>
+</g>
+</svg>

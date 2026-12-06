@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 256" width="1080" height="256" role="img"><title>Fanilo</title>
+<g id="symbol" fill="#000">
+<path fill-rule="evenodd" d="M128 24 C146 64 192 96 192 152 A64 64 0 0 1 64 152 C64 96 110 64 128 24 Z
+M120 100 H136 V124 H160 V140 H136 V192 H120 V140 H96 V124 H120 Z"/>
+</g>
+<g id="wordmark" fill="#000" font-family="Lora, Georgia, serif">
+<text x="292" y="132" font-size="66" font-weight="600">Ankasitrahan’ny Tompo</text>
+<text x="294" y="190" font-size="40" font-style="italic">Plaire au Seigneur</text>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 256" width="1000" height="256" role="img"><title>Kintana</title>
+<g id="symbol" fill="#000">
+<path d="M128 24 Q138 102 200 112 Q138 122 128 232 Q118 122 56 112 Q118 102 128 24 Z"/>
+</g>
+<g id="wordmark" fill="#000" font-family="Lora, Georgia, serif">
+<text x="292" y="128" font-size="56" font-weight="600">Ankasitrahan’ny Tompo</text>
+<text x="294" y="178" font-size="36" font-style="italic">Plaire au Seigneur</text>
+</g>
+</svg>

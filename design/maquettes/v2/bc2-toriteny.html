@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<title>B+C · Toriteny</title>
+<link href="common.css" rel="stylesheet">
+<style>
+  .phone{background:var(--bg)}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 6px 8px}
+  .back{display:flex;align-items:center;gap:4px;height:44px;padding:0 10px;border-radius:12px;font:600 15px "Familjen Grotesk";color:var(--navy);text-decoration:none}
+  .prog{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:4px 20px 0}
+  .seg{font:600 12px "Familjen Grotesk";color:var(--muted)}
+  .seg i{display:block;height:6px;border-radius:2px;background:#D6DBE7;margin-bottom:6px}
+  .seg.on{color:var(--navy)}
+  .seg.on i{background:var(--navy)}
+  .sheet{position:absolute;left:14px;right:14px;top:122px;bottom:0;background:#fff;border-radius:18px 18px 0 0;box-shadow:0 -1px 0 rgba(22,33,59,.04),0 -10px 30px -18px rgba(22,33,59,.35);padding:24px 24px 0;overflow:hidden}
+  .lbl{font:600 12px "Familjen Grotesk";letter-spacing:.16em;text-transform:uppercase;color:var(--plum);margin:0}
+  h1{font:700 26px/1.15 "Familjen Grotesk";color:var(--navy);margin:6px 0 16px;letter-spacing:-.01em}
+  .body p{font:400 18.5px/1.66 "Literata";color:var(--ink);margin:0 0 16px}
+  .body .cite{font-style:italic;color:var(--plum-d)}
+  .fade{position:absolute;left:14px;right:14px;bottom:0;height:150px;background:linear-gradient(rgba(255,255,255,0),#fff 62%)}
+  .next{position:absolute;left:30px;right:30px;bottom:26px;height:54px;border-radius:14px;background:var(--plum);color:#fff;display:flex;align-items:center;justify-content:center;gap:10px;font:700 16px "Familjen Grotesk";text-decoration:none}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="bar">
+    <a class="back"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>6 Desambra</a>
+    <div class="icons">
+      <button class="ib" aria-label="Haben'ny soratra"><svg class="i" viewBox="0 0 24 24"><path d="M4 19l5-14 5 14"/><path d="M6 14h6"/><path d="M15 19l3-8 3 8"/><path d="M16 16.5h4"/></svg></button>
+      <button class="ib" aria-label="Zarao"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+    </div>
+  </div>
+  <div class="prog" aria-label="Dingana">
+    <div class="seg on"><i></i>1 · Toriteny</div>
+    <div class="seg"><i></i>2 · Vavaka</div>
+    <div class="seg"><i></i>3 · Vita</div>
+  </div>
+
+  <article class="sheet">
+    <p class="lbl">Toriteny</p>
+    <h1>Solofo eo amin'ny fototra taloha</h1>
+    <div class="body">
+      <p>Teo amoron'ny tanimbary iray, nisy kininina antitra notapahina. Fototra fotsy sisa no tavela, ka heverin'ny rehetra fa maty izy. Kanefa, herinandro vitsivitsy taty aoriana, dia nisy solofo maitso madinika nitsimoka avy teo amin'ny hazo.</p>
+      <p>Hitan'i Isaia ho toy ny hazo voakapa tsy manana hoavy intsony ny taranaka mpanjakan'i Davida. Nampanantena anefa Andriamanitra hoe: <span class="cite">« Hisy Solofo mitsimoka eo amin'ny fototr'i Jese. »</span></p>
+      <p>Teo amin'izay toa nifarana daholo, dia nampitsimoka zava-baovao Andriamanitra. Io Solofo io dia i Jesosy…</p>
+    </div>
+  </article>
+  <div class="fade"></div>
+  <a class="next">Manaraka : Vavaka<svg class="i" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+</div>
+</body>
+</html>

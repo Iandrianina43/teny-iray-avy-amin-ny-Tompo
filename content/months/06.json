@@ -1,0 +1,644 @@
+{
+  "month": 6,
+  "theme": {
+    "fr": "Courage et force en Dieu",
+    "mg": "Herim-po sy hery ao amin’Andriamanitra"
+  },
+  "days": [
+    {
+      "date": "06-01",
+      "ref": {
+        "book": "ISA",
+        "chapter": 41,
+        "verseStart": 10
+      },
+      "title": {
+        "fr": "Ne crains rien, je suis là",
+        "mg": "Aza matahotra, fa momba anao Aho"
+      },
+      "toriteny": {
+        "fr": "Le premier jour de son nouveau travail, Hanta avait le ventre noué. Nouveaux visages, nouvelles tâches, et cette petite voix intérieure : « Et si je n’y arrive pas ? » Nous connaissons tous ces matins où la peur se lève avant nous. Par la bouche d’Ésaïe, Dieu répond à cette peur non par une longue explication, mais par sa présence : « Je suis avec toi… je suis ton Dieu. » Puis il ajoute trois promesses : je te fortifie, je viens à ton secours, je te soutiens. Le courage chrétien ne naît pas de l’absence de danger, mais de la certitude que Dieu tient notre main. Ce mois-ci, apprenons ensemble à marcher avec cette force-là. Aujourd’hui, nomme devant Dieu la peur qui t’habite, puis remets-la-lui. Tu n’es pas seul : sa main droite te soutient.",
+        "mg": "Tamin’ny andro voalohany niasany tany amin’ny toerana vaovao, nangovitra i Hanta. Olona tsy fantatra, asa vaovao, ary nisy feo kely tao am-pony nanao hoe: « Ahoana raha tsy ho vitako? » Samy mahafantatra izany maraina izany isika, rehefa ny tahotra no mifoha alohantsika. Tamin’ny alalan’i Isaia, tsy fanazavana lava no navalin’Andriamanitra, fa ny fanatrehany: « Momba anao Aho… Izaho no Andriamanitrao. » Dia nampiany fampanantenana telo: mampahery anao Aho, mamonjy anao, mitantana anao amin’ny tanako ankavanana. Ny herim-po kristiana dia tsy avy amin’ny tsy fisian’ny loza, fa avy amin’ny fahatokiana fa mitana ny tanantsika Andriamanitra. Amin’ity volana ity, andeha hianatra handeha amin’izany hery izany isika. Androany, tononinao eo anatrehan’Andriamanitra ny tahotra ao anatinao, ary atolory Azy. Tsy irery ianao: ny tanany no mitantana anao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, tu connais les peurs qui me serrent le cœur ce matin ; je les remets entre tes mains et je choisis de croire que tu es avec moi. Amen.",
+        "mg": "Tompo ô, fantatrao ny tahotra manindry ny foko amin’ity maraina ity; atolotro eo an-tananao izany, ary mino aho fa momba ahy Ianao. Amena."
+      }
+    },
+    {
+      "date": "06-02",
+      "ref": {
+        "book": "MAT",
+        "chapter": 14,
+        "verseStart": 27
+      },
+      "title": {
+        "fr": "C’est moi, n’ayez pas peur",
+        "mg": "Izaho ihany, aza matahotra"
+      },
+      "toriteny": {
+        "fr": "La nuit, sur le lac, le vent souffle fort et la barque des disciples est ballottée par les vagues. Soudain, une silhouette marche sur l’eau : ils crient de frayeur, croyant voir un fantôme. Il arrive que ce qui nous effraie le plus soit justement le moment où Jésus s’approche. Une maladie, un licenciement, un deuil : tout semble obscur. Mais Jésus parle aussitôt : « Rassurez-vous, c’est moi ; n’ayez pas peur ! » Sa voix change tout, même si la tempête n’est pas encore calmée. Le secret, c’est de reconnaître sa présence au milieu de l’orage. Aujourd’hui, dans ce qui t’inquiète, cherche le visage de Jésus et écoute sa parole plutôt que le bruit du vent. Il vient vers toi, même sur les eaux agitées.",
+        "mg": "Alina tao amin’ny farihy, nifofofofo mafy ny rivotra ary natsingevan’ny onja ny sambokelin’ny mpianatra. Tampoka teo dia nisy olona nandeha teny ambonin’ny rano, ka nikiakiaka noho ny tahotra izy ireo, satria nataony ho matoatoa. Indraindray, ny zavatra mampitahotra antsika indrindra no fotoana manatonan’i Jesosy antsika. Aretina, very asa, fisaonana: toa maizina avokoa ny zava-drehetra. Nefa niteny niaraka tamin’izay i Jesosy: « Matokia, fa Izaho ihany, aza matahotra. » Manova ny zava-drehetra ny feony, na dia mbola tsy nitony aza ny tafio-drivotra. Ny tsiambaratelo dia ny mahafantatra ny fanatrehany ao anatin’ny tafio-drivotra. Androany, ao amin’izay mampanahy anao, tadiavo ny tavan’i Jesosy ary henoy ny teniny fa tsy ny hororoky ny rivotra. Manatona anao Izy, na dia eny amin’ny rano mikorontana aza."
+      },
+      "vavaka": {
+        "fr": "Jésus, quand les vagues s’élèvent autour de moi, ouvre mes yeux pour te reconnaître et mes oreilles pour entendre ta voix qui me dit de ne pas craindre. Amen.",
+        "mg": "Jesosy ô, rehefa misondrotra manodidina ahy ny onja, ampahiratonao ny masoko hahafantarako Anao, sy ny sofiko handrenesako ny feonao manao hoe aza matahotra. Amena."
+      }
+    },
+    {
+      "date": "06-03",
+      "ref": {
+        "book": "PSA",
+        "chapter": 56,
+        "verseStart": 4
+      },
+      "title": {
+        "fr": "Quand la peur frappe à la porte",
+        "mg": "Rehefa tonga ny tahotra"
+      },
+      "toriteny": {
+        "fr": "David n’était pas un héros sans peur. Quand il écrit ce psaume, il est en fuite, seul chez les Philistins, et il craint pour sa vie. Il ne cache pas sa crainte ; il dit simplement : « Quand je suis dans la crainte, en toi je me confie. » Avoir peur n’est pas un péché ; c’est un signal. La vraie question est : vers qui je me tourne quand la peur arrive ? Certains se tournent vers l’alcool, d’autres vers la colère ou le repli sur soi. David, lui, se tourne vers Dieu. Comme un enfant qui, entendant le tonnerre, court se blottir contre sa mère, il cherche refuge. Aujourd’hui, lorsque l’inquiétude montera, transforme-la aussitôt en courte prière : « Seigneur, je te fais confiance. » La peur deviendra alors un chemin vers Dieu.",
+        "mg": "Tsy maherifo tsy mahay matahotra i Davida. Fony izy nanoratra ity salamo ity, dia nandositra izy, irery teo amin’ny Filistina, ary natahotra ho faty. Tsy nafeniny ny tahony, fa hoy izy fotsiny: « Amin’ny andro atahorako no itokiako Anao. » Tsy ota ny matahotra; famantarana izany. Ny tena fanontaniana dia hoe: iza no hiankinako rehefa tonga ny tahotra? Ny sasany miantehitra amin’ny toaka, ny sasany amin’ny hatezerana na amin’ny fanakatonana ny tena. I Davida kosa nitodika tany amin’Andriamanitra. Tahaka ny zaza mihazakazaka hiafina eo an-tratran’ny reniny rehefa mandre kotroka, dia nitady fialofana izy. Androany, rehefa miakatra ny tebiteby, ovay ho vavaka fohy avy hatrany: « Tompo ô, matoky Anao aho. » Dia ho lasa lalana mankany amin’Andriamanitra ny tahotra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, au moment même où la peur m’envahit, apprends-moi à courir vers toi comme un enfant vers sa mère, et à te dire : je me confie en toi. Amen.",
+        "mg": "Tompo ô, amin’ny fotoana idiran’ny tahotra ahy, ampianaro aho hihazakazaka mankany Aminao tahaka ny zaza mankany amin’ny reniny, ary hilaza hoe: matoky Anao aho. Amena."
+      }
+    },
+    {
+      "date": "06-04",
+      "ref": {
+        "book": "2TI",
+        "chapter": 1,
+        "verseStart": 7
+      },
+      "title": {
+        "fr": "Un esprit de force, pas de timidité",
+        "mg": "Fanahy mahery, tsy fanahy osa"
+      },
+      "toriteny": {
+        "fr": "Timothée était jeune, de santé fragile et plutôt réservé. Pourtant, il devait conduire une Église et affronter des opposants. Paul lui rappelle une vérité qui change tout : Dieu ne nous a pas donné un esprit de timidité, mais un esprit de force, d’amour et de sagesse. Combien de jeunes, à l’école ou au travail, n’osent pas dire qu’ils prient, de peur des moqueries ? Combien d’adultes se taisent quand il faudrait défendre la vérité ? La timidité n’est pas notre identité. Le Saint-Esprit nous donne la force d’agir, l’amour pour agir avec douceur, et la sagesse pour savoir quand et comment parler. Aujourd’hui, ose un petit pas de foi : une parole d’encouragement, un témoignage simple, un « non » au mal. L’Esprit de Dieu est en toi.",
+        "mg": "Mbola tanora i Timoty, malemy ny fahasalamany, ary somary saro-kenatra. Nefa izy no tokony hitarika fiangonana sy hiatrika mpanohitra. Nampahatsiahy azy zavatra iray manova ny zava-drehetra i Paoly: tsy fanahy osa no nomen’Andriamanitra antsika, fa fanahy mahery sy fitiavana ary fahononan-tena. Firy ny tanora any am-pianarana na any am-piasana no tsy sahy milaza fa mivavaka izy, noho ny tahotra ny haneso? Firy ny olon-dehibe mangina, nefa tokony hiaro ny marina? Tsy ny fahosana no maha-izy antsika. Omen’ny Fanahy Masina hery isika hanao, fitiavana hanaovana izany amin’ny halemem-panahy, ary fahononan-tena hahalalana ny fotoana sy ny fomba tokony hitenenana. Androany, sahia manao dingana kely amin’ny finoana: teny mampahery, fijoroana vavolombelona tsotra, « tsia » amin’ny ratsy. Ao anatinao ny Fanahin’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, chasse de mon cœur la timidité qui me paralyse, et remplis-moi de ta force, de ton amour et de ta sagesse pour témoigner de toi aujourd’hui. Amen.",
+        "mg": "Tompo ô, esory ao am-poko ny fahosana mamatotra ahy, ary fenoy ny herinao sy ny fitiavanao ary ny fahononan-tena aho, mba hijoroako ho vavolombelonao androany. Amena."
+      }
+    },
+    {
+      "date": "06-05",
+      "ref": {
+        "book": "DEU",
+        "chapter": 31,
+        "verseStart": 6
+      },
+      "title": {
+        "fr": "Il ne t’abandonnera jamais",
+        "mg": "Tsy handao anao Izy"
+      },
+      "toriteny": {
+        "fr": "Moïse est âgé et il ne traversera pas le Jourdain avec le peuple. Devant ces gens inquiets à l’idée d’entrer dans un pays inconnu, il déclare : « Fortifiez-vous et ayez du courage ! » Mais ce n’est pas un simple encouragement humain ; il en donne la raison : « l’Éternel, ton Dieu, marchera lui-même avec toi. » Les responsables passent, les parents vieillissent, les amis déménagent. Peut-être as-tu perdu un appui sur lequel tu comptais beaucoup. Dieu, lui, demeure. Il ne délaisse pas, il n’abandonne pas. Comme le grand frère qui accompagne le petit sur le chemin de l’école, il marche à nos côtés. Aujourd’hui, entre dans ton « pays inconnu » — une nouvelle étape, une nouvelle responsabilité — avec cette assurance : il est déjà sur la route avec toi.",
+        "mg": "Efa antitra i Mosesy ary tsy hiara-hiampita an’i Jordana amin’ny vahoaka izy. Teo anatrehan’ireo olona nanahy ny amin’ny hidirana tany amin’ny tany tsy fantatra, dia hoy izy: « Mahereza sy matanjaha! » Tsy fampaherezana avy amin’olombelona fotsiny anefa izany, fa nomeny ny antony: « Jehovah Andriamanitrao no miara-mandeha aminao. » Mandalo ny mpitarika, mihantitra ny ray aman-dreny, mifindra toerana ny namana. Angamba very ny tohana iray niankinanao mafy. Andriamanitra kosa tsy miova. Tsy mandao Izy, tsy mahafoy. Tahaka ny zokiolona miaraka amin’ny zandriny eny an-dalana mankany am-pianarana, dia mandeha eo anilantsika Izy. Androany, midira amin’ny « tany tsy fantatrao » — dingana vaovao, andraikitra vaovao — amin’izao fahatokiana izao: efa eny an-dalana miaraka aminao Izy."
+      },
+      "vavaka": {
+        "fr": "Père, quand les appuis humains me manquent, rappelle-moi que tu marches avec moi et que tu ne m’abandonneras jamais, et donne-moi le courage d’avancer. Amen.",
+        "mg": "Ray ô, rehefa tsy misy intsony ny tohana avy amin’olombelona, ampahatsiahivo ahy fa miara-mandeha amiko Ianao ary tsy handao ahy mihitsy, ka omeo herim-po handrosoana aho. Amena."
+      }
+    },
+    {
+      "date": "06-06",
+      "ref": {
+        "book": "HEB",
+        "chapter": 13,
+        "verseStart": 6
+      },
+      "title": {
+        "fr": "Que peut me faire un homme ?",
+        "mg": "Inona no azon’ny olona atao amiko?"
+      },
+      "toriteny": {
+        "fr": "Au marché, Rado vend ses légumes honnêtement. Un jour, un concurrent le menace parce qu’il refuse de tricher sur la balance. La peur du regard et des menaces des autres est l’une des plus paralysantes. L’épître aux Hébreux nous donne une phrase à dire avec assurance : « Le Seigneur est mon aide, je ne craindrai rien ; que peut me faire un homme ? » Cela ne signifie pas que les hommes ne peuvent rien contre nous, mais qu’ils ne peuvent ni nous séparer de Dieu ni annuler ses promesses. Celui qui a Dieu pour aide n’a pas besoin de plaire à tout le monde pour être en sécurité. Aujourd’hui, si quelqu’un t’intimide pour que tu fasses le mal, répète cette parole et reste fidèle. Ton secours vient du Seigneur.",
+        "mg": "Eny an-tsena, mivarotra legioma amin’ny fahamarinana i Rado. Indray andro, nisy mpivarotra hafa nandrahona azy satria tsy nety nanao hosoka tamin’ny mizana izy. Ny tahotra ny fijerin’ny hafa sy ny fandrahonany dia anisan’ny tena mamatotra indrindra. Ny epistily ho an’ny Hebreo dia manome antsika teny holazaina amin’ny fahasahiana: « Jehovah no Mpamonjy ahy, ka tsy hatahotra aho; inona no azon’ny olona atao amiko? » Tsy midika izany fa tsy mahavita na inona na inona amintsika ny olona, fa tsy mahasaraka antsika amin’Andriamanitra izy ireo, ary tsy mahafoana ny teny fikasany. Izay manana an’Andriamanitra ho Mpamonjy dia tsy mila mampifaly ny olona rehetra vao ho voaaro. Androany, raha misy mampitahotra anao mba hanao ratsy, tononinao io teny io ary mijanòna ho mahatoky. Avy amin’ny Tompo ny famonjena anao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, tu es mon aide ; libère-moi de la peur du regard et des menaces des autres, afin que je te reste fidèle en toute circonstance. Amen.",
+        "mg": "Tompo ô, Ianao no Mpamonjy ahy; afaho amin’ny tahotra ny fijerin’ny hafa sy ny fandrahonany aho, mba hijanonako ho mahatoky Aminao amin’ny toe-javatra rehetra. Amena."
+      }
+    },
+    {
+      "date": "06-07",
+      "ref": {
+        "book": "DEU",
+        "chapter": 33,
+        "verseStart": 27,
+        "cut": {
+          "fr": {
+            "to": "est une retraite"
+          },
+          "mg": {
+            "to": "no eto ambany"
+          }
+        }
+      },
+      "title": {
+        "fr": "Sous ses bras éternels",
+        "mg": "Eo ambanin’ny sandry mandrakizay"
+      },
+      "toriteny": {
+        "fr": "Dans les bras de son père, un petit enfant n’a plus peur de la foule du marché ni du bruit des taxi-be. Il sait qu’il est tenu. À la fin de sa vie, Moïse bénit le peuple avec cette image : « Le Dieu d’éternité est un refuge, et sous ses bras éternels est une retraite. » Nos bras humains se fatiguent ; ceux de nos parents vieillissent ; ceux de nos amis ne sont pas toujours là. Mais sous nous, plus bas que nos chutes, se trouvent des bras qui ne lâchent jamais. Même quand nous tombons, nous tombons dans les mains de Dieu. Et c’est lui qui chasse l’ennemi devant nous. Aujourd’hui, si la peur te fait trembler, imagine-toi porté comme cet enfant. Repose-toi dans ces bras éternels. Tu es tenu.",
+        "mg": "Rehefa entin’ny rainy an-tsandry, dia tsy matahotra intsony ny vahoaka eny an-tsena na ny tabataban’ny taxi-be ny zaza kely. Fantany fa misy mitazona azy. Tamin’ny faran’ny fiainany, nitso-drano ny vahoaka i Mosesy tamin’izao sary izao: « Ny Andriamanitra hatrizay hatrizay no fonenana, ary ny sandry mandrakizay no eto ambany. » Sasatra ny sandry olombelona; mihantitra ny an’ny ray aman-dreny; tsy eo foana ny an’ny namana. Kanefa eo ambanintsika, ambany noho izay ianjerantsika, dia misy sandry tsy mamela mihitsy. Na dia lavo aza isika, dia eo an-tanan’Andriamanitra no ianjerantsika. Ary Izy no mandroaka ny fahavalo eo anoloantsika. Androany, raha mampangovitra anao ny tahotra, eritrereto fa entina toy ilay zaza ianao. Miala sasatra eo amin’ireo sandry mandrakizay ireo. Misy mitazona anao."
+      },
+      "vavaka": {
+        "fr": "Père, quand la peur me fait trembler, rappelle-moi que tes bras éternels me portent et ne me lâcheront jamais, et apprends-moi à m’y reposer. Amen.",
+        "mg": "Ray ô, rehefa mampangovitra ahy ny tahotra, ampahatsiahivo ahy fa mitondra ahy ny sandrinao mandrakizay ary tsy hamela ahy mihitsy, ka ampianaro aho hiala sasatra eo. Amena."
+      }
+    },
+    {
+      "date": "06-08",
+      "ref": {
+        "book": "2CO",
+        "chapter": 12,
+        "verseStart": 9,
+        "cut": {
+          "fr": {
+            "from": "il m’a dit"
+          }
+        }
+      },
+      "title": {
+        "fr": "Ma grâce te suffit",
+        "mg": "Ampy ho anao ny fahasoavako"
+      },
+      "toriteny": {
+        "fr": "Paul avait une « écharde dans la chair », une souffrance dont il demanda trois fois à Dieu d’être délivré. La réponse ne fut pas celle qu’il attendait : « Ma grâce te suffit, car ma puissance s’accomplit dans la faiblesse. » Nous aimons montrer nos forces et cacher nos faiblesses. Pourtant, Dieu aime travailler précisément là où nous sommes limités. Une mère seule qui élève ses enfants, un étudiant qui peine dans ses études, un malade qui ne guérit pas encore : leurs faiblesses deviennent la scène où Dieu montre sa puissance. Paul finit par se glorifier de ses faiblesses, car c’est là que la puissance de Christ repose sur lui. Aujourd’hui, au lieu de cacher ta fragilité, présente-la à Dieu. Sa grâce te suffit pour ce jour.",
+        "mg": "Nanana « tsilo tao amin’ny nofo » i Paoly, fijaliana iray nangatahany intelo tamin’Andriamanitra mba hesorina aminy. Tsy araka ny niandrasany anefa ny valiny: « Ampy ho anao ny fahasoavako; fa ny heriko dia tanterahina amin’ny fahalemena. » Tiantsika ny maneho ny herintsika sy manafina ny fahalementsika. Nefa tian’Andriamanitra ny miasa indrindra eo amin’ny toerana misy ny fetrantsika. Reny mitaiza zanaka irery, mpianatra sahirana amin’ny fianarany, marary mbola tsy sitrana: lasa sehatra hanehoan’Andriamanitra ny heriny ny fahalemen’izy ireo. Nony farany dia nirehareha tamin’ny fahalemeny i Paoly, satria teo no nitoeran’ny herin’i Kristy taminy. Androany, aza afenina ny fahalemenao, fa atolory an’Andriamanitra. Ampy ho anao anio ny fahasoavany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je te présente mes faiblesses sans les cacher ; que ta grâce me suffise aujourd’hui et que ta puissance se manifeste là où je suis fragile. Amen.",
+        "mg": "Tompo ô, atolotro Anao ny fahalemeko fa tsy afeniko; aoka ho ampy ho ahy anio ny fahasoavanao, ary aoka hiseho eo amin’ny fahalemeko ny herinao. Amena."
+      }
+    },
+    {
+      "date": "06-09",
+      "ref": {
+        "book": "ISA",
+        "chapter": 40,
+        "verseStart": 29
+      },
+      "title": {
+        "fr": "De la force pour les fatigués",
+        "mg": "Hery ho an’ny reraka"
+      },
+      "toriteny": {
+        "fr": "Il est vingt heures. Après une longue journée au bureau et deux heures dans les embouteillages en taxi-be, Lova rentre épuisée. Il reste le repas à préparer et les devoirs des enfants à vérifier. La fatigue n’est pas seulement physique : elle touche aussi le cœur. Ésaïe parle à un peuple usé par l’exil : « Il donne de la force à celui qui est fatigué, et il augmente la vigueur de celui qui tombe en défaillance. » Dieu ne reproche pas au fatigué d’être fatigué ; il lui donne de la force. Sa réserve ne s’épuise jamais. Aujourd’hui, avant de puiser dans tes dernières forces, prends un moment pour dire à Dieu : « Je n’en peux plus, donne-moi ta force. » Accepte aussi le repos qu’il t’offre. Il relève ceux qui tombent.",
+        "mg": "Amin’ny valo ora alina. Taorian’ny andro lava tany am-piasana sy ora roa tao anaty fitohanan’ny taxi-be, dia tonga tao an-trano reraka tanteraka i Lova. Mbola misy sakafo tsy maintsy masaka sy lesonan’ny ankizy tsy maintsy jerena. Tsy amin’ny vatana ihany ny havizanana, fa mahakasika ny fo koa. Niteny tamin’ny vahoaka reraka noho ny fahababoana i Isaia: « Mampahatanjaka ny reraka Izy, ary izay kely hery dia omeny hery be. » Tsy omen’Andriamanitra tsiny ny reraka noho ny havizanany, fa omeny hery. Tsy mety ho lany mihitsy ny heriny. Androany, alohan’ny handanianao ny hery sisa anananao, makà fotoana hilazana amin’Andriamanitra hoe: « Reraka aho, omeo ny herinao. » Raiso koa ny fitsaharana atolony anao. Manarina izay lavo Izy."
+      },
+      "vavaka": {
+        "fr": "Père, tu vois ma fatigue et mon découragement ; renouvelle mes forces, donne-moi le repos dont j’ai besoin et soutiens-moi jusqu’au bout de cette journée. Amen.",
+        "mg": "Ray ô, hitanao ny havizanako sy ny fahaketrahako; havaozy ny heriko, omeo ahy ny fitsaharana ilaiko, ary tohano aho hatramin’ny faran’ity andro ity. Amena."
+      }
+    },
+    {
+      "date": "06-10",
+      "ref": {
+        "book": "1CH",
+        "chapter": 16,
+        "verseStart": 11
+      },
+      "title": {
+        "fr": "Chercher sa force chaque jour",
+        "mg": "Mitadiava an’i Jehovah sy ny heriny"
+      },
+      "toriteny": {
+        "fr": "Quand le courant est coupé dans le quartier, on cherche aussitôt une bougie, une lampe torche ou un voisin qui a un groupe électrogène. Personne ne reste assis dans le noir à attendre. Le jour où l’arche est ramenée à Jérusalem, David fait chanter un psaume qui dit : « Ayez recours à l’Éternel et à son appui, cherchez continuellement sa face ! » En malgache, c’est encore plus clair : cherchez Jéhovah et sa force. La force de Dieu n’arrive pas par hasard ; elle se cherche, comme on cherche la lumière. Et le mot important est « continuellement » : pas seulement dans les grandes crises, mais chaque jour. Aujourd’hui, prévois dans ton programme un vrai moment pour chercher le visage de Dieu. Celui qui cherche sa force la trouve.",
+        "mg": "Rehefa maty ny jiro ao amin’ny fokontany, dia mitady labozia avy hatrany ny olona, na jiro am-paosy, na mpifanolo-bodirindrina manana milina mpamokatra herinaratra. Tsy misy mijanona mipetraka ao amin’ny maizina fotsiny. Tamin’ny andro nitondrana ny fiaran’ny faneken’i Jehovah ho any Jerosalema, dia nampihira salamo iray i Davida nanao hoe: « Mitadiava an’i Jehovah sy ny heriny, katsaho mandrakariva ny tavany. » Tsy tonga tsy nahy ny herin’Andriamanitra; tadiavina izany, tahaka ny fitadiavana fahazavana. Ary ny teny lehibe dia ny hoe « mandrakariva »: tsy amin’ny fotoan-tsarotra lehibe ihany, fa isan’andro. Androany, manokàna fotoana tena izy ao amin’ny fandaharanao hitadiavana ny tavan’Andriamanitra. Izay mitady ny heriny dia mahita izany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je ne veux pas te chercher seulement dans les crises ; apprends-moi à rechercher ta face et ta force chaque jour, avec persévérance. Amen.",
+        "mg": "Tompo ô, tsy te hitady Anao amin’ny fotoan-tsarotra ihany aho; ampianaro aho hikatsaka ny tavanao sy ny herinao isan’andro, amin’ny faharetana. Amena."
+      }
+    },
+    {
+      "date": "06-11",
+      "ref": {
+        "book": "1CH",
+        "chapter": 29,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "La force est dans sa main",
+        "mg": "Eo an-tanany ny hery"
+      },
+      "toriteny": {
+        "fr": "David est âgé. Il a rassemblé de l’or, de l’argent et du bois précieux pour le temple que construira son fils Salomon, et le peuple a donné avec joie. Devant ces richesses, David pourrait se vanter. Il prie plutôt : « C’est de toi que viennent la richesse et la gloire… c’est dans ta main que sont la force et la puissance, et c’est ta main qui a le pouvoir d’agrandir et d’affermir toutes choses. » Il reconnaît que toute force vient de Dieu. Quand nous réussissons un examen, une récolte ou un projet, la tentation est de croire que nous l’avons fait seuls. Quand nous échouons, la tentation est de croire que tout est perdu. Les deux oublient la main de Dieu. Aujourd’hui, remets-lui ce que tu as reçu et ce qui te manque. C’est sa main qui affermit.",
+        "mg": "Efa antitra i Davida. Nanangona volamena, volafotsy ary hazo sarobidy izy ho an’ny tempoly horafitr’i Solomona zanany, ary nanome tamin’ny fifaliana ny vahoaka. Teo anatrehan’izany harena izany, afaka nirehareha i Davida. Nivavaka kosa anefa izy hoe: « Avy aminao ny harena sy ny voninahitra… eo an-tananao ny hery sy ny tanjaka, ka eo an-tananao koa ny mampahalehibe sy ny mampahatanjaka izao rehetra izao. » Ekeny fa avy amin’Andriamanitra ny hery rehetra. Rehefa mahomby amin’ny fanadinana, amin’ny vokatra na amin’ny tetikasa isika, dia mora mieritreritra fa isika irery no nahavita izany. Rehefa tsy mahomby kosa, mora mieritreritra fa very ny zava-drehetra. Samy manadino ny tanan’Andriamanitra ireo roa ireo. Androany, atolory Azy izay efa noraisinao sy izay mbola tsy ampy anao. Ny tanany no mampatanjaka."
+      },
+      "vavaka": {
+        "fr": "Seigneur, tout ce que j’ai vient de toi et toute force est dans ta main ; garde-moi de l’orgueil comme du découragement, et affermis ma vie. Amen.",
+        "mg": "Tompo ô, avy Aminao izay rehetra ananako, ary eo an-tananao ny hery rehetra; arovy amin’ny avonavona sy ny fahakiviana aho, ary ampatanjaho ny fiainako. Amena."
+      }
+    },
+    {
+      "date": "06-12",
+      "ref": {
+        "book": "PSA",
+        "chapter": 73,
+        "verseStart": 26
+      },
+      "title": {
+        "fr": "Quand le cœur défaille",
+        "mg": "Rehefa levona ny foko"
+      },
+      "toriteny": {
+        "fr": "Asaph avait failli perdre pied. Il voyait les méchants prospérer et se demandait à quoi bon rester fidèle. Puis, en entrant dans le sanctuaire, il retrouve la lumière et confesse : « Ma chair et mon cœur peuvent se consumer : Dieu sera toujours le rocher de mon cœur et mon partage. » Il ne nie pas sa fragilité : son corps s’use, ses émotions vacillent. Mais au-dessous de tout cela, il y a un rocher. Pense aux grands rochers des hauts plateaux, qui demeurent pendant que les rizières changent de couleur au fil des saisons. Nos forces fluctuent ; Dieu ne change pas. Aujourd’hui, si tu te sens vidé, rappelle-toi que ta vraie richesse n’est ni ta santé ni ton salaire, mais Dieu lui-même. Il est ton partage pour toujours.",
+        "mg": "Saika lavo i Asafa. Nahita ny ratsy fanahy nambinina izy, ka nanontany tena hoe inona no tombony amin’ny fijanonana ho mahatoky. Kanjo rehefa niditra tao amin’ny fitoerana masin’Andriamanitra izy, dia nahita fahazavana indray ka nanambara hoe: « Na dia levona aza ny nofoko sy ny foko, dia mbola vatolampin’ny foko sy anjarako mandrakizay Andriamanitra. » Tsy nolaviny ny fahalemeny: mihalany hery ny vatany, miovaova ny fihetseham-pony. Nefa ao ambanin’izany rehetra izany dia misy vatolampy. Eritrereto ireo vatolampy lehibe eny amin’ny afovoan-tany, izay tsy miova na dia miova loko arakaraka ny vanim-potoana aza ny tanimbary. Miovaova ny herintsika; Andriamanitra kosa tsy miova. Androany, raha mahatsapa ho foana ianao, tsarovy fa tsy ny fahasalamanao na ny karamanao no tena harenao, fa Andriamanitra mihitsy. Anjaranao mandrakizay Izy."
+      },
+      "vavaka": {
+        "fr": "Père, quand mes forces et mes émotions me trahissent, sois le rocher de mon cœur et rappelle-moi que tu es mon partage pour toujours. Amen.",
+        "mg": "Ray ô, rehefa mandao ahy ny heriko sy ny fihetseham-poko, aoka ho vatolampin’ny foko Ianao, ary ampahatsiahivo ahy fa Ianao no anjarako mandrakizay. Amena."
+      }
+    },
+    {
+      "date": "06-13",
+      "ref": {
+        "book": "HAB",
+        "chapter": 3,
+        "verseStart": 19,
+        "cut": {
+          "fr": {
+            "to": "sur mes lieux élevés"
+          },
+          "mg": {
+            "to": "any amin’ ny havoanako"
+          }
+        }
+      },
+      "title": {
+        "fr": "Des pieds de biche",
+        "mg": "Tongotra toy ny an’ny dieravavy"
+      },
+      "toriteny": {
+        "fr": "Habacuc vient d’imaginer le pire : figuier sans fleurs, vigne sans fruits, enclos sans bétail. Pour un paysan malgache, ce serait comme une rizière sèche et un grenier vide. Pourtant, il conclut : « L’Éternel, le Seigneur, est ma force ; il rend mes pieds semblables à ceux des biches, et il me fait marcher sur mes lieux élevés. » La biche gravit les rochers escarpés sans glisser. Dieu ne supprime pas toujours les sentiers difficiles, mais il nous donne des pieds sûrs pour y marcher. Là où nous pensions tomber, il nous fait monter plus haut. Aujourd’hui, regarde le chemin rude devant toi : examen, dette, conflit familial. Demande à Dieu non pas forcément un chemin plat, mais des pieds fermes. Il est ta force.",
+        "mg": "Vao avy nieritreritra ny ratsy indrindra i Habakoka: aviavy tsy mamony, voaloboka tsy mamoa, vala tsy misy biby fiompy. Ho an’ny tantsaha malagasy, toy ny tanimbary maina sy trano fitehirizam-bary foana izany. Nefa hoy izy tamin’ny farany: « Jehovah Tompo no tanjako, ary manao ny tongotro ho toy ny an’ny dieravavy Izy, ka mampandeha ahy any amin’ny havoanako. » Ny dieravavy dia mananika vatolampy mideza nefa tsy mitsoriaka. Tsy voatery esorin’Andriamanitra foana ny lalana sarotra, fa omeny tongotra mafy orina isika handehanana eo. Teo amin’izay noheverintsika fa hianjerana, dia ampiakariny ho ambony kokoa isika. Androany, jereo ny lalana mikitoantoana eo anoloanao: fanadinana, trosa, disadisa ao an-tokantrano. Angataho amin’Andriamanitra, tsy lalana fisaka angamba, fa tongotra mafy. Izy no tanjakao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, sur les chemins difficiles de ma vie, sois ma force ; affermis mes pas comme ceux de la biche et conduis-moi sur les hauteurs avec toi. Amen.",
+        "mg": "Tompo ô, eo amin’ny lalana sarotra amin’ny fiainako, aoka ho tanjako Ianao; ataovy mafy toy ny an’ny dieravavy ny diako, ary ento any amin’ny havoana miaraka Aminao aho. Amena."
+      }
+    },
+    {
+      "date": "06-14",
+      "ref": {
+        "book": "ZEC",
+        "chapter": 4,
+        "verseStart": 6
+      },
+      "title": {
+        "fr": "Non par la force, mais par l’Esprit",
+        "mg": "Tsy amin-kery, fa amin’ny Fanahiko"
+      },
+      "toriteny": {
+        "fr": "Zorobabel devait reconstruire le temple de Jérusalem. Mais les ressources étaient maigres, les ouvriers découragés et les opposants nombreux. Dieu lui envoie ce message : « Ce n’est ni par la puissance ni par la force, mais c’est par mon esprit, dit l’Éternel des armées. » Nous comptons souvent sur nos moyens : l’argent, les relations, l’intelligence, l’influence. Ce sont de bons outils, mais ils ne suffisent pas pour l’œuvre de Dieu. Une petite paroisse de brousse peut accomplir de grandes choses quand elle dépend du Saint-Esprit. Une famille modeste peut tenir debout dans la foi malgré les difficultés. Aujourd’hui, avant d’entreprendre ce qui te semble trop grand, arrête-toi et demande l’aide du Saint-Esprit. Ce que tu ne peux pas faire par ta force, Dieu le fera par son Esprit.",
+        "mg": "Tsy maintsy nanorina indray ny tempolin’i Jerosalema i Zerobabela. Kely anefa ny fitaovana, kivy ny mpiasa, ary maro ny mpanohitra. Dia nampitondrain’Andriamanitra azy izao hafatra izao: « Tsy amin-kery na amim-pahatanjahana, fa amin’ny Fanahiko, hoy Jehovah, Tompon’ny maro. » Matetika isika miantehitra amin’ny fitaovantsika: vola, fifandraisana, fahaiza-manao, fahefana. Fitaovana tsara ireo, nefa tsy ampy ho an’ny asan’Andriamanitra. Fiangonana kely any ambanivohitra dia afaka manao zava-dehibe rehefa miankina amin’ny Fanahy Masina. Fianakaviana tsotra dia afaka mijoro amin’ny finoana na dia eo aza ny fahasahiranana. Androany, alohan’ny hanombohanao izay toa lehibe loatra aminao, mijanòna kely ary angataho ny fanampian’ny Fanahy Masina. Izay tsy vitanao amin’ny herinao dia hataon’Andriamanitra amin’ny Fanahiny."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je renonce à compter seulement sur mes propres moyens ; que ton Esprit agisse en moi et accomplisse ce que je ne peux pas faire seul. Amen.",
+        "mg": "Tompo ô, tsy hiantehitra amin’ny heriko ihany intsony aho; aoka ny Fanahinao hiasa ato anatiko ka hanatanteraka izay tsy vitako irery. Amena."
+      }
+    },
+    {
+      "date": "06-15",
+      "ref": {
+        "book": "EPH",
+        "chapter": 6,
+        "verseStart": 10
+      },
+      "title": {
+        "fr": "Rester branché sur le Seigneur",
+        "mg": "Mahereza ao amin’ny Tompo"
+      },
+      "toriteny": {
+        "fr": "Au terme de sa lettre, Paul donne un dernier conseil : « Fortifiez-vous dans le Seigneur, et par sa force toute-puissante. » Remarquons qu’il ne dit pas : soyez forts par vous-mêmes. Pensez à un téléphone : il fonctionne bien tant qu’il est chargé, mais il s’éteint si l’on oublie de le brancher. Notre vie spirituelle est pareille. La force vient de notre lien avec le Seigneur : la prière, la lecture de la Bible, la communion avec les frères et sœurs, la sainte cène. Beaucoup de chrétiens s’éteignent non par manque de bonne volonté, mais parce qu’ils se sont débranchés. Aujourd’hui, vérifie ta « batterie » spirituelle. Prends un vrai temps avec Dieu, même court, et laisse-le te remplir. Sa puissance est disponible pour toi.",
+        "mg": "Teo am-pamaranana ny taratasiny, nanome torohevitra farany i Paoly: « Mahereza ao amin’ny Tompo sy amin’ny herin’ny faherezany. » Marihina fa tsy hoe mahereza amin’ny tenanareo no nolazainy. Eritrereto ny finday: mandeha tsara izy raha feno herinaratra, nefa maty raha adino ny mameno azy. Toy izany koa ny fiainantsika ara-panahy. Ny hery dia avy amin’ny fifandraisantsika amin’ny Tompo: ny vavaka, ny famakiana Baiboly, ny fiombonana amin’ny mpiray finoana, ny fanasan’ny Tompo. Kristiana maro no lany hery, tsy noho ny tsy fisian’ny sitrapo tsara, fa satria nisaraka tamin’ny loharanon’ny hery. Androany, jereo ny « bateria » ara-panahinao. Makà fotoana tena hiarahana amin’Andriamanitra, na fohy aza, ary avelao hameno anao Izy. Vonona ho anao ny heriny."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je viens me ressourcer en toi ; garde-moi attaché à toi par la prière et ta Parole, et remplis-moi de ta force toute-puissante. Amen.",
+        "mg": "Tompo ô, tonga haka hery ao Aminao aho; tazony hifandray Aminao mandrakariva amin’ny vavaka sy ny Teninao aho, ary fenoy ny herinao lehibe. Amena."
+      }
+    },
+    {
+      "date": "06-16",
+      "ref": {
+        "book": "1SA",
+        "chapter": 17,
+        "verseStart": 37
+      },
+      "title": {
+        "fr": "Le Dieu qui m’a déjà délivré",
+        "mg": "Ilay namonjy ahy omaly"
+      },
+      "toriteny": {
+        "fr": "Face à Goliath, tous les soldats d’Israël tremblent. Seul un jeune berger se porte volontaire. Saül le juge trop petit, mais David raconte son histoire : comme berger, il a déjà affronté un lion et un ours pour protéger ses moutons. Et il conclut : « L’Éternel, qui m’a délivré de la griffe du lion et de la patte de l’ours, me délivrera aussi de la main de ce Philistin. » Le courage de David vient de sa mémoire : il se souvient des fidélités passées de Dieu. Nous oublions vite les prières exaucées, les maladies guéries, les portes ouvertes. Aujourd’hui, prends une feuille et écris trois « lions » ou « ours » que Dieu t’a aidé à vaincre. Puis regarde ton géant actuel à la lumière de ces souvenirs. Le Dieu d’hier sera aussi ton Dieu demain.",
+        "mg": "Teo anatrehan’i Goliata, nangovitra ny miaramilan’ny Isiraely rehetra. Zatovo mpiandry ondry iray ihany no nanolo-tena. Nataon’i Saoly ho kely loatra izy, fa nitantara ny zavatra niainany i Davida: fony izy niandry ondry, dia efa niady tamin’ny liona sy ny bera mba hiarovana ny ondriny. Dia hoy izy: « Jehovah, Izay namonjy ahy tamin’ny tanan’ny liona sy ny bera, Izy no hamonjy ahy amin’ny tanan’io Filistina io. » Avy amin’ny fahatsiarovana ny herim-pon’i Davida: tsaroany ny fahatokian’Andriamanitra taloha. Isika kosa mora manadino ny vavaka voavaly, ny aretina sitrana, ny varavarana nisokatra. Androany, makà taratasy ary soraty ireo « liona » na « bera » telo nampandresen’Andriamanitra anao. Avy eo, jereo amin’ny hazavan’ireo fahatsiarovana ireo ny goliatanao ankehitriny. Andriamanitry ny omaly no ho Andriamanitrao rahampitso koa."
+      },
+      "vavaka": {
+        "fr": "Seigneur, rappelle-moi toutes les fois où tu m’as délivré, afin que je regarde les géants d’aujourd’hui avec la confiance que tu me délivreras encore. Amen.",
+        "mg": "Tompo ô, ampahatsiahivo ahy ny fotoana rehetra namonjenao ahy, mba hijereko amin’ny fahatokiana ireo goliata anio, satria hamonjy ahy indray Ianao. Amena."
+      }
+    },
+    {
+      "date": "06-17",
+      "ref": {
+        "book": "1SA",
+        "chapter": 17,
+        "verseStart": 45
+      },
+      "title": {
+        "fr": "Au nom de l’Éternel",
+        "mg": "Amin’ny anaran’i Jehovah"
+      },
+      "toriteny": {
+        "fr": "Goliath avance, armé jusqu’aux dents : épée, lance, javelot. David, lui, n’a qu’une fronde et cinq pierres. Mais il dit : « Tu marches contre moi avec l’épée, la lance et le javelot ; et moi, je marche contre toi au nom de l’Éternel des armées. » Le combat est déséquilibré… en faveur de David ! Car le nom de Dieu est plus puissant que toutes les armes. Nos géants ont aussi leur armure : une dépendance qui semble invincible, la pauvreté qui écrase, la peur de l’avenir, la maladie. Nous ne les affrontons pas avec nos propres armes, mais au nom du Seigneur. Cela signifie avancer dans l’obéissance, la prière et la confiance. Aujourd’hui, nomme ton géant, puis avance vers lui au nom du Seigneur. Le combat appartient à Dieu.",
+        "mg": "Nandroso i Goliata, feno fiadiana: sabatra, lefona, lefom-pohy. I Davida kosa tsy nanana afa-tsy antsamotady sy vato malama dimy. Nefa hoy izy: « Hianao manatona ahy amin’ny sabatra sy ny lefona ary ny lefom-pohy; fa izaho kosa manatona anao amin’ny anaran’i Jehovah, Tompon’ny maro. » Tsy nitovy hery ny roa tonta tamin’io ady io… fa i Davida no nahery kokoa! Satria mahery noho ny fiadiana rehetra ny anaran’Andriamanitra. Manana fiadiany koa ny goliatantsika: fiankinan-doha toa tsy azo resena, fahantrana manorotoro, tahotra ny ho avy, aretina. Tsy amin’ny fiadiantsika manokana no iatrehantsika azy ireo, fa amin’ny anaran’ny Tompo. Midika izany hoe mandroso amin’ny fankatoavana, ny vavaka ary ny fahatokiana. Androany, tononinao ny anaran’ny goliatanao, dia manatona azy amin’ny anaran’ny Tompo. An’Andriamanitra ny ady."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je ne veux pas affronter mes géants avec mes seules armes ; j’avance aujourd’hui en ton nom, confiant que la victoire t’appartient. Amen.",
+        "mg": "Tompo ô, tsy te hiatrika ny goliatako amin’ny fiadiako ihany aho; mandroso amin’ny anaranao aho androany, matoky fa Anao ny fandresena. Amena."
+      }
+    },
+    {
+      "date": "06-18",
+      "ref": {
+        "book": "JDG",
+        "chapter": 6,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "Vaillant héros, moi ?",
+        "mg": "Izaho ve no lehilahy mahery?"
+      },
+      "toriteny": {
+        "fr": "Gédéon bat le blé en cachette dans un pressoir, de peur que les Madianites ne lui volent sa récolte. C’est là, au milieu de sa peur, que l’ange de l’Éternel lui apparaît et le salue : « L’Éternel est avec toi, vaillant héros ! » On imagine sa surprise. Lui, un héros ? Il se voit comme le plus petit de la famille la plus pauvre. Mais Dieu ne le voit pas comme il se voit lui-même : il l’appelle selon ce qu’il va devenir avec lui. Peut-être te considères-tu comme faible, sans diplôme, sans influence, sans talent particulier. Dieu, lui, regarde ton avenir qui est dans sa main. Aujourd’hui, accepte le regard de Dieu sur toi plutôt que celui de tes peurs. Il est avec toi, et cela fait de toi un vaillant.",
+        "mg": "Nively varimbazaha an-tsokosoko teo amin’ny famiazam-boaloboka i Gideona, noho ny tahotra sao halain’ny Midianita ny vokany. Teo indrindra, tao anatin’ny tahony, no nisehoan’ny Anjelin’i Jehovah taminy ka niarahaba azy hoe: « Jehovah no momba anao, ry lehilahy mahery. » Azo eritreretina ny fahagagany. Izy ve no lehilahy mahery? Nihevitra ny tenany ho kely indrindra tamin’ny fianakaviana mahantra indrindra izy. Nefa tsy araka ny fijeriny ny tenany no fijerin’Andriamanitra azy: nantsoiny araka izay ho toetrany rehefa miaraka Aminy izy. Angamba manao ny tenanao ho malemy ianao, tsy manana diplaoma, tsy manana fahefana, tsy manana talenta manokana. Andriamanitra kosa mijery ny hoavinao izay eo an-tanany. Androany, ekeo ny fijerin’Andriamanitra anao fa tsy ny an’ny tahotrao. Momba anao Izy, ka izany no mahatonga anao ho mahery."
+      },
+      "vavaka": {
+        "fr": "Seigneur, apprends-moi à me voir comme tu me vois, et à croire que ta présence fait de moi un serviteur courageux, malgré mes peurs et mes limites. Amen.",
+        "mg": "Tompo ô, ampianaro aho hijery ny tenako araka ny fijerinao ahy, ary hino fa ny fanatrehanao no mahatonga ahy ho mpanompo mahery fo, na dia eo aza ny tahotra sy ny fetrako. Amena."
+      }
+    },
+    {
+      "date": "06-19",
+      "ref": {
+        "book": "JDG",
+        "chapter": 6,
+        "verseStart": 14
+      },
+      "title": {
+        "fr": "Va avec la force que tu as",
+        "mg": "Mandehana amin’izao herinao izao"
+      },
+      "toriteny": {
+        "fr": "Gédéon a des objections : « Si l’Éternel est avec nous, pourquoi tout cela nous est-il arrivé ? » Dieu ne se lance pas dans un long débat. Il se tourne vers lui et dit : « Va avec cette force que tu as, et délivre Israël… n’est-ce pas moi qui t’envoie ? » Dieu ne demande pas à Gédéon d’attendre d’être plus fort, plus riche ou plus instruit. Il l’envoie avec ce qu’il a, si peu que ce soit, car c’est Dieu qui envoie. Nous attendons souvent d’être « prêts » pour servir : finir nos études, avoir une meilleure situation, être moins timides. Mais l’appel est pour aujourd’hui. Ce que tu as suffit quand Dieu t’envoie. Aujourd’hui, mets à son service ce que tu possèdes déjà : ton temps, ta voix, tes mains, ton sourire.",
+        "mg": "Nanana fanoherana i Gideona: « Raha momba anay Jehovah, nahoana no nanjo anay izao rehetra izao? » Tsy niady hevitra lava taminy Andriamanitra. Nitodika nijery azy Izy ka nanao hoe: « Mandehana amin’izao herinao izao, ka vonjeo ny Isiraely… tsy efa naniraka anao va Aho? » Tsy nasain’Andriamanitra niandry ho matanjaka kokoa, na ho manan-karena kokoa, na ho mahay kokoa i Gideona. Nirahiny niaraka tamin’izay nananany izy, na dia kely aza, satria Andriamanitra no naniraka. Matetika isika miandry ho « vonona » vao hanompo: ho vita ny fianarana, ho tsara kokoa ny toe-piainana, tsy ho saro-kenatra intsony. Nefa ho an’androany ny antso. Ampy izay anananao rehefa Andriamanitra no maniraka anao. Androany, atolory ho fanompoana Azy izay efa anananao: ny fotoananao, ny feonao, ny tananao, ny tsikinao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je cesse d’attendre d’être parfait pour te servir ; prends le peu que j’ai aujourd’hui et envoie-moi là où tu veux. Amen.",
+        "mg": "Tompo ô, tsy hiandry ho tonga lafatra aho vao hanompo Anao; raiso ny kely anananako anio, ary iraho ho any amin’izay sitrakao aho. Amena."
+      }
+    },
+    {
+      "date": "06-20",
+      "ref": {
+        "book": "1SA",
+        "chapter": 14,
+        "verseStart": 6,
+        "cut": {
+          "fr": {
+            "from": "rien n’empêche"
+          },
+          "mg": {
+            "from": "tsy misy mahasakana"
+          }
+        }
+      },
+      "title": {
+        "fr": "Avec peu, Dieu fait beaucoup",
+        "mg": "Na amin’ny vitsy aza"
+      },
+      "toriteny": {
+        "fr": "Dans un village, une quinzaine de familles ont décidé de bâtir une église. Pas de grands moyens : chacun apportait des briques, du sable, quelques heures de travail. Aujourd’hui, le temple est plein chaque dimanche. Jonathan, fils du roi Saül, a vécu une foi semblable. Face à un poste ennemi, il n’avait avec lui que son jeune porteur d’armes. Pourtant il déclare : « Rien n’empêche l’Éternel de sauver au moyen d’un petit nombre comme d’un grand nombre. » Ce jour-là, Dieu donna une grande victoire à Israël. Jonathan ne comptait pas ses soldats ; il comptait sur Dieu. Ne mesure pas la puissance de Dieu à la taille de tes moyens. Ose commencer, même à deux ou trois : une prière en famille, une visite à un malade, un groupe biblique. Entre ses mains, le peu devient beaucoup.",
+        "mg": "Tao amin’ny tanàna iray, fianakaviana tokony ho dimy ambin’ny folo no nanapa-kevitra hanorina fiangonana. Tsy nanana fitaovana betsaka izy ireo: samy nitondra biriky, fasika, ora vitsivitsy niasana avy. Ankehitriny, feno olona isaky ny alahady ilay trano fiangonana. Finoana toy izany no niainan’i Jonatana, zanak’i Saoly mpanjaka. Teo anoloan’ny tobin’ny fahavalo, ilay zatovo mpitondra ny fiadiany ihany no niaraka taminy. Kanefa hoy izy: « Tsy misy mahasakana an’ i Jehovah tsy hamonjy, na amin’ ny maro, na amin’ ny vitsy. » Tamin’izany andro izany, nomen’Andriamanitra fandresena lehibe ny Isiraely. Tsy ny isan’ny miaramilany no nanisain’i Jonatana; Andriamanitra no nitokiany. Aza refesina amin’ny habetsahan’ny fitaovanao ny herin’Andriamanitra. Sahia manomboka, na dia roa na telo monja aza ianareo: vavaka iarahan’ny fianakaviana, famangiana marary, vondrona mamaky Baiboly. Eo an-tanany, lasa be ny kely."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand mes moyens me paraissent trop petits, rappelle-moi que rien ne t’empêche d’agir, et donne-moi l’audace de commencer aujourd’hui avec le peu que j’ai. Amen.",
+        "mg": "Tompo ô, rehefa toa kely loatra ny fitaovako, ampahatsiahivo ahy fa tsy misy mahasakana Anao, ary omeo fahasahiana aho hanomboka anio amin’ny kely anananako. Amena."
+      }
+    },
+    {
+      "date": "06-21",
+      "ref": {
+        "book": "NUM",
+        "chapter": 13,
+        "verseStart": 30
+      },
+      "title": {
+        "fr": "Montons, nous vaincrons !",
+        "mg": "Andeha isika hiakatra!"
+      },
+      "toriteny": {
+        "fr": "Douze espions reviennent de Canaan. Tous ont vu la même chose : un pays fertile, mais aussi des villes fortifiées et des géants. Dix d’entre eux sèment la panique : « Nous sommes comme des sauterelles devant eux ! » Caleb, lui, fait taire le peuple et déclare : « Montons, emparons-nous du pays, nous y serons vainqueurs ! » La différence n’était pas dans ce qu’ils avaient vu, mais dans leur manière de regarder. Les dix regardaient les géants ; Caleb regardait la promesse de Dieu. Dans une famille, une Église ou un village, il suffit parfois de quelques voix découragées pour que tout le monde baisse les bras. Sois aujourd’hui une voix de foi. Au lieu de répéter les rumeurs de défaite, rappelle ce que Dieu a promis. Une seule parole de foi peut relever tout un groupe.",
+        "mg": "Niverina avy tany Kanana ireo mpitsikilo roa ambin’ny folo. Samy nahita zavatra mitovy izy rehetra: tany lonaka, nefa koa tanàna mimanda sy olona goavana. Ny folo tamin’izy ireo nampiely tahotra: « Tahaka ny valala isika eo anatrehany! » Kaleba kosa nampangina ny olona ka nanao hoe: « Andeha isika hiakatra mihitsy mba hahazoantsika azy, fa haharesy azy tokoa isika. » Tsy tao amin’izay hitany no nahasamihafa azy, fa tamin’ny fomba fijery. Ny goavana no nojeren’ireo folo; ny teny fikasan’Andriamanitra kosa no nojeren’i Kaleba. Ao amin’ny fianakaviana, fiangonana, na tanàna iray, indraindray dia ampy ny feo kivy vitsivitsy mba hahakivy ny rehetra. Aoka ho feon’ny finoana ianao androany. Aza mamerimberina ny tsaho momba ny faharesena, fa ampahatsiahivo izay nampanantenain’Andriamanitra. Teny finoana iray monja dia afaka manarina vondrona iray manontolo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand tout le monde autour de moi ne voit que des géants, aide-moi à regarder tes promesses et à être une voix de foi qui encourage les autres. Amen.",
+        "mg": "Tompo ô, rehefa goavana ihany no hitan’ny manodidina ahy, ampio aho hijery ny teny fikasanao sy ho feon’ny finoana mampahery ny hafa. Amena."
+      }
+    },
+    {
+      "date": "06-22",
+      "ref": {
+        "book": "JOS",
+        "chapter": 14,
+        "verseStart": 11,
+        "cut": {
+          "mg": {
+            "from": "mbola matanjaka ihany"
+          }
+        }
+      },
+      "title": {
+        "fr": "Encore vigoureux à 85 ans",
+        "mg": "Mbola matanjaka ihany aho"
+      },
+      "toriteny": {
+        "fr": "Nos Églises comptent des aînés étonnants. Bebe Rasoa, plus de quatre-vingts ans, arrive toujours la première au culte du matin ; elle connaît les cantiques par cœur et prie pour chaque famille du quartier. Caleb était de cette trempe. À quatre-vingt-cinq ans, il dit à Josué : « Je suis encore vigoureux comme au jour où Moïse m’envoya; j’ai autant de force que j’en avais alors… » Et il réclame la montagne que Dieu lui avait promise. Sa vigueur venait de sa fidélité : pendant quarante-cinq ans, il avait suivi le Seigneur de tout son cœur. Si tu es âgé, tu n’es pas mis de côté : ta prière, ton expérience et ton sourire sont une force pour l’Église. Les jeunes ont tant à apprendre de toi. Quel que soit ton âge, Dieu a encore une montagne pour toi.",
+        "mg": "Ao amin’ny fiangonantsika, misy zokiolona mahagaga. I Bebe Rasoa, mihoatra ny valopolo taona, no mbola tonga voalohany hatrany amin’ny fotoam-pivavahana maraina; tadidiny avokoa ny fihirana, ary mivavaka ho an’ny fianakaviana tsirairay ao amin’ny fokontany izy. Toy izany koa i Kaleba. Tamin’ny faha-dimy amby valopolo taonany, hoy izy tamin’i Josoa: « Mbola matanjaka ihany aho izao tahaka ny tamin’ ny andro nanirahan’ i Mosesy ahy… » Ary nangatahiny ilay tendrombohitra nampanantenain’Andriamanitra azy. Avy amin’ny fahatokiany no niavian’ny heriny: nandritra ny dimy amby efapolo taona, dia nanaraka an’i Jehovah tamin’ny fony rehetra izy. Raha efa antitra ianao, tsy navela ho any an-kilany: hery ho an’ny fiangonana ny vavakao, ny traikefanao ary ny tsikinao. Betsaka no tokony hianaran’ny tanora aminao. Na firy taona na firy ianao, mbola manana tendrombohitra ho anao Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quel que soit mon âge, renouvelle mes forces ce matin et garde-moi fidèle comme Caleb, pour que je te serve encore avec joie. Amen.",
+        "mg": "Tompo ô, na firy taona na firy aho, havaozy ny heriko amin’ity maraina ity, ary tano ho mahatoky toa an’i Kaleba aho, mba hanompoako Anao amim-pifaliana hatrany. Amena."
+      }
+    },
+    {
+      "date": "06-23",
+      "ref": {
+        "book": "JOS",
+        "chapter": 6,
+        "verseStart": 2
+      },
+      "title": {
+        "fr": "Les murailles tomberont",
+        "mg": "Hirodana ny manda"
+      },
+      "toriteny": {
+        "fr": "Jéricho est une ville fermée, entourée de murailles impressionnantes. Pour Josué et son peuple, c’est un obstacle infranchissable. Pourtant, avant même la bataille, Dieu lui dit : « Vois, je livre entre tes mains Jéricho et son roi, ses vaillants soldats. » La victoire est déjà donnée. Il reste à Josué à obéir à un plan étrange : faire le tour de la ville pendant sept jours, puis pousser un grand cri. Nous avons nous aussi nos « Jéricho » : un enfant éloigné de Dieu, une habitude qui résiste, un conflit qui dure depuis des années. Dieu nous demande souvent de persévérer dans l’obéissance et de faire le tour de nos murailles dans la prière, jour après jour. Aujourd’hui, continue de prier pour ta muraille. Au temps de Dieu, elle tombera.",
+        "mg": "Tanàna mihidy i Jeriko, voahodidin’ny manda avo sy mahatahotra. Ho an’i Josoa sy ny vahoakany, sakana tsy azo ihoarana izany. Nefa talohan’ny ady akory, dia hoy Jehovah taminy: « Indro, efa natolotro eo an-tananao Jeriko sy ny mpanjakany mbamin’ny lehilahy mahery. » Efa nomena mialoha ny fandresena. Ny sisa dia ny hankatoavan’i Josoa drafitra hafahafa: manodidina ny tanàna mandritra ny fito andro, dia manakora mafy. Manana ny « Jerikontsika » koa isika: zanaka lavitra an’Andriamanitra, fahazarana sarotra ialana, disadisa efa an-taonany maro. Matetika Andriamanitra mangataka antsika haharitra amin’ny fankatoavana sy hanodidina ny mandantsika amin’ny vavaka, isan’andro isan’andro. Androany, aza mitsahatra mivavaka ho an’ny mandanao. Amin’ny fotoan’Andriamanitra dia hirodana izany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, donne-moi la patience de prier et d’obéir jour après jour devant les murailles de ma vie, en croyant que tu as déjà préparé la victoire. Amen.",
+        "mg": "Tompo ô, omeo faharetana aho hivavaka sy hankatò isan’andro eo anoloan’ny manda eo amin’ny fiainako, mino fa efa nomaninao ny fandresena. Amena."
+      }
+    },
+    {
+      "date": "06-24",
+      "ref": {
+        "book": "2CH",
+        "chapter": 20,
+        "verseStart": 15
+      },
+      "title": {
+        "fr": "Ce combat est celui de Dieu",
+        "mg": "An’Andriamanitra ny ady"
+      },
+      "toriteny": {
+        "fr": "Le roi Josaphat apprend qu’une immense armée marche contre Juda. Il a peur, mais il fait le bon choix : il rassemble le peuple pour jeûner et prier. Il avoue même : « Nous ne savons que faire, mais nos yeux sont sur toi. » Alors Dieu répond par un prophète : « Ne craignez point… car ce ne sera pas vous qui combattrez, ce sera Dieu. » Le lendemain, Juda part au combat en chantant les louanges de Dieu, et l’ennemi est mis en déroute. Certains combats nous dépassent complètement. Nous pouvons nous épuiser à tout contrôler, ou bien remettre le combat à Dieu. Cela ne nous rend pas passifs : nous prions, nous louons, nous avançons. Aujourd’hui, dans la situation qui te dépasse, garde les yeux sur Dieu et commence par la louange. Le combat lui appartient.",
+        "mg": "Nahare i Josafata mpanjaka fa nisy miaramila be dia be nanafika an’i Joda. Natahotra izy, nefa nanao safidy tsara: nanangona ny vahoaka hifady hanina sy hivavaka. Niaiky mihitsy aza izy hoe: « Tsy fantatray izay hatao, fa Hianao no andrandrain’ny masonay. » Dia namaly tamin’ny alalan’ny mpaminany iray Andriamanitra: « Aza matahotra na mivadi-po… fa tsy anareo ny ady, fa an’Andriamanitra. » Ny ampitson’iny, nandeha hiady i Joda sady nihira fiderana an’Andriamanitra, ary resy ny fahavalo. Misy ady tena mihoatra lavitra ny herintsika. Afaka mandany hery isika amin’ny fitadiavana hifehy ny zava-drehetra, na koa manolotra ny ady ho an’Andriamanitra. Tsy mahatonga antsika hipetrapetraka fotsiny izany: mivavaka isika, midera, mandroso. Androany, ao amin’ny toe-javatra mihoatra anao, andrandrao Andriamanitra ary atombohy amin’ny fiderana. Azy ny ady."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je ne sais pas toujours que faire, mais mes yeux sont tournés vers toi ; je te remets ce combat et je choisis de te louer. Amen.",
+        "mg": "Tompo ô, tsy fantatro foana izay hatao, fa Ianao no andrandrain’ny masoko; atolotro Anao ity ady ity, ary misafidy ny hidera Anao aho. Amena."
+      }
+    },
+    {
+      "date": "06-25",
+      "ref": {
+        "book": "1SA",
+        "chapter": 30,
+        "verseStart": 6
+      },
+      "title": {
+        "fr": "Se fortifier en Dieu",
+        "mg": "Mampahery ny tena ao amin’ny Tompo"
+      },
+      "toriteny": {
+        "fr": "Ce jour-là, David touche le fond. Sa ville de Tsiklag est brûlée, les femmes et les enfants emmenés captifs, et ses propres hommes, fous de chagrin, parlent de le lapider. Plus personne pour l’encourager. Alors le texte dit : « Mais David reprit courage en s’appuyant sur l’Éternel, son Dieu. » Quand les autres ne peuvent plus nous soutenir, il reste une source : Dieu lui-même. David s’est sans doute souvenu des promesses reçues, il a prié, il a peut-être chanté un psaume. Puis il s’est relevé et a tout récupéré. Il y a des jours où aucun ami ne téléphone, où même l’Église semble loin. Ces jours-là, apprends à te fortifier toi-même dans le Seigneur : relis une promesse, chante un cantique, rappelle-toi sa fidélité. Dieu est encore ton Dieu.",
+        "mg": "Tamin’io andro io, tonga tany amin’ny farany ambany indrindra i Davida. Nodoran’ny afo i Ziklaga tanànany, nentina babo ny vehivavy sy ny ankizy, ary ny olony mihitsy, ory indrindra, dia nifampitaona hitora-bato azy. Tsy nisy olona intsony nampahery azy. Dia hoy ny Soratra Masina: « Fa Davida kosa nampahery ny tenany tamin’i Jehovah Andriamaniny. » Rehefa tsy afaka manohana antsika intsony ny hafa, dia mbola misy loharano iray: Andriamanitra mihitsy. Azo antoka fa nahatsiaro ny teny fikasana efa noraisiny i Davida, nivavaka izy, ary angamba nihira salamo. Avy eo dia nitsangana izy ka nahazo indray ny zavatra rehetra. Misy andro tsy misy namana miantso an-telefaonina, ary toa lavitra na dia ny fiangonana aza. Amin’izany andro izany, mianara mampahery ny tenanao ao amin’ny Tompo: vakio indray ny teny fikasana iray, hirao ny fihirana iray, tsarovy ny fahatokiany. Mbola Andriamanitrao Izy."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand je me sens seul et abattu, apprends-moi à me fortifier en toi, à me souvenir de tes promesses et à me relever avec ta force. Amen.",
+        "mg": "Tompo ô, rehefa mahatsiaro ho irery sy kivy aho, ampianaro aho hampahery ny tenako ao Aminao, hahatsiaro ny teny fikasanao, ary hitsangana amin’ny herinao. Amena."
+      }
+    },
+    {
+      "date": "06-26",
+      "ref": {
+        "book": "PSA",
+        "chapter": 33,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "Heureuse la nation",
+        "mg": "Sambatra ny firenena"
+      },
+      "toriteny": {
+        "fr": "Aujourd’hui, Madagascar célèbre sa fête nationale. Drapeaux rouge, blanc et vert aux fenêtres, défilés, lampions des enfants, repas en famille : c’est un jour de joie et de fierté. Le psalmiste nous rappelle où se trouve le vrai bonheur d’un peuple : « Heureuse la nation dont l’Éternel est le Dieu ! » Le bonheur d’un pays ne repose pas seulement sur ses richesses ou ses projets, mais sur sa relation avec Dieu, sur la justice, la vérité et le fihavanana vécus au quotidien. Chaque chrétien peut contribuer à ce bonheur : en priant pour ceux qui exercent une responsabilité, en travaillant honnêtement, en respectant le bien commun, en aimant son prochain. Aujourd’hui, prends un moment pour remercier Dieu pour notre île et pour la bénir dans la prière. Que le Seigneur soit le Dieu de notre nation.",
+        "mg": "Androany, mankalaza ny fetim-pirenena i Madagasikara. Saina mena, fotsy ary maitso eny am-baravarankely, filaharana, arendrina entin’ny ankizy, sakafo iarahan’ny fianakaviana: andro feno fifaliana sy fireharehana izao. Mampahatsiahy antsika ny mpanao salamo hoe aiza no misy ny tena fahasambaran’ny vahoaka iray: « Sambatra ny firenena izay manana an’i Jehovah ho Andriamaniny. » Tsy miankina amin’ny hareny na ny tetikasany fotsiny ny fahasambaran’ny firenena, fa amin’ny fifandraisany amin’Andriamanitra, amin’ny rariny, ny fahamarinana ary ny fihavanana iainana isan’andro. Afaka mandray anjara amin’izany fahasambarana izany ny kristiana tsirairay: amin’ny fivavahana ho an’izay manana andraikitra, amin’ny fiasana amin’ny fahamarinana, amin’ny fanajana ny fananam-bahoaka, amin’ny fitiavana ny namany. Androany, makà fotoana hisaorana an’Andriamanitra noho ny nosintsika sy hangatahana fitahiana ho azy amin’ny vavaka. Aoka ho Andriamanitry ny firenentsika ny Tompo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je te remercie pour Madagascar ; bénis notre peuple, accorde la sagesse à ceux qui nous dirigent et fais régner la paix, la justice et le fihavanana dans notre pays. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho noho i Madagasikara; tahio ny vahoakanay, omeo fahendrena izay mitondra anay, ary aoka hanjaka eto amin’ny taninay ny fiadanana, ny rariny ary ny fihavanana. Amena."
+      }
+    },
+    {
+      "date": "06-27",
+      "ref": {
+        "book": "1CO",
+        "chapter": 16,
+        "verseStart": 13
+      },
+      "title": {
+        "fr": "Veillez et tenez ferme",
+        "mg": "Miambena ary tomoera tsara"
+      },
+      "toriteny": {
+        "fr": "Paul termine sa lettre aux Corinthiens par quatre ordres brefs, comme un entraîneur avant le match : « Veillez, demeurez fermes dans la foi, soyez des hommes, fortifiez-vous. » Veiller, c’est rester attentif aux dangers qui menacent la foi : la tiédeur, les mauvaises influences, les petits compromis discrets avec le péché. Demeurer ferme, c’est ne pas se laisser emporter par chaque mode ou chaque doctrine nouvelle. Être des hommes, au sens de Paul, c’est être adulte dans la foi, femmes comme hommes, et prendre ses responsabilités au lieu de fuir. Se fortifier, c’est se nourrir de Dieu chaque jour. La fermeté ne s’improvise pas le jour de l’épreuve ; elle se construit dans la fidélité ordinaire. Aujourd’hui, choisis l’une de ces quatre exhortations et mets-la concrètement en pratique. Tiens bon : le Seigneur te rend fort.",
+        "mg": "Namarana ny taratasiny ho an’ny Korintiana tamin’ny baiko fohy efatra i Paoly, tahaka ny mpanazatra alohan’ny lalao: « Miambena ianareo, tomoera tsara amin’ny finoana, aoka hitombandahy, mahereza. » Ny miambina dia ny mitandrina ireo loza manambana ny finoana: ny fahamatimatesana ara-panahy, ny fitaomana ratsy, ny fanekena kely miafina amin’ny ota. Ny mitoetra tsara dia ny tsy manaraka izay lamaody na fampianarana vaovao rehetra. Ny mitombandahy, araka ny hevitr’i Paoly, dia ny ho matotra amin’ny finoana, na lahy na vavy, ka mandray andraikitra fa tsy mandositra. Ary ny mahery dia ny mihinana ny tenin’Andriamanitra isan’andro. Tsy vita tampoka amin’ny andro fitsapana ny fahatanjahana; amin’ny fahatokiana isan’andro no anorenana izany. Androany, fidio ny iray amin’ireo fananarana efatra ireo, ary ampiharo mivaingana. Mahereza: ny Tompo no mampatanjaka anao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, rends-moi vigilant et ferme dans la foi ; fais de moi un chrétien adulte et courageux, nourri chaque jour de ta force. Amen.",
+        "mg": "Tompo ô, ataovy mailo sy miorina tsara amin’ny finoana aho; ataovy kristiana matotra sy mahery fo aho, voavelona isan’andro amin’ny herinao. Amena."
+      }
+    },
+    {
+      "date": "06-28",
+      "ref": {
+        "book": "EPH",
+        "chapter": 6,
+        "verseStart": 13
+      },
+      "title": {
+        "fr": "Debout au mauvais jour",
+        "mg": "Mijoro amin’ny andro mahory"
+      },
+      "toriteny": {
+        "fr": "Il y a des « mauvais jours » dans toute vie : une mauvaise nouvelle à l’hôpital, une trahison, une tentation qui revient avec force. Paul ne promet pas que ces jours n’arriveront jamais. Il nous dit plutôt comment nous y préparer : « Prenez toutes les armes de Dieu, afin de pouvoir résister dans le mauvais jour, et tenir ferme après avoir tout surmonté. » Ces armes sont la vérité, la justice, l’Évangile de paix, la foi, le salut, la Parole et la prière. Un soldat ne s’équipe pas quand l’ennemi est déjà là ; il se prépare à l’avance. De même, c’est dans les jours calmes que nous revêtons ces armes par une vie de prière et d’obéissance. Aujourd’hui, revêts-toi de l’armure de Dieu. Et quand le mauvais jour viendra, tu resteras debout.",
+        "mg": "Misy « andro mahory » eo amin’ny fiainan’ny olona rehetra: vaovao ratsy any amin’ny hopitaly, famadihana, fakam-panahy miverina mafy. Tsy nampanantena i Paoly fa tsy ho tonga mihitsy izany andro izany. Fa nolazainy kosa ny fomba hiomanana: « Raiso avokoa ny fiadian’Andriamanitra, mba hahazoanareo hanohitra amin’ny andro mahory; ary rehefa vitanareo avokoa, dia hahafahatra ianareo. » Ireo fiadiana ireo dia ny marina, ny fahamarinana, ny filazantsaran’ny fiadanana, ny finoana, ny famonjena, ny Teny ary ny vavaka. Tsy miandry ny fahatongavan’ny fahavalo ny miaramila vao miomana; mialoha izy no mitafy fiadiana. Toy izany koa isika: amin’ny andro milamina no itafiantsika ireo fiadiana ireo, amin’ny fiainana feno vavaka sy fankatoavana. Androany, itafio ny fiadian’Andriamanitra. Ary rehefa tonga ny andro mahory, dia hijoro mafy ianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, revêts-moi chaque jour de tes armes, afin que, lorsque viendra le mauvais jour, je puisse résister et rester debout par ta force. Amen.",
+        "mg": "Tompo ô, itafio ny fiadianao isan’andro aho, mba hahazoako manohitra sy mijoro mafy amin’ny herinao, rehefa tonga ny andro mahory. Amena."
+      }
+    },
+    {
+      "date": "06-29",
+      "ref": {
+        "book": "2CO",
+        "chapter": 4,
+        "verseStart": 8,
+        "verseEnd": 9
+      },
+      "title": {
+        "fr": "Abattu, mais pas perdu",
+        "mg": "Potraka, nefa tsy maty"
+      },
+      "toriteny": {
+        "fr": "Paul ne cache pas ses difficultés. Il décrit sa vie d’apôtre avec une franchise étonnante : « Nous sommes pressés de toute manière, mais non réduits à l’extrémité ; dans la détresse, mais non dans le désespoir ; persécutés, mais non abandonnés ; abattus, mais non perdus. » Chaque épreuve est suivie d’un « mais » qui vient de Dieu. Pensez au roseau au bord de la rizière pendant une forte pluie : il se courbe sous le vent, mais il ne se brise pas, et il se redresse quand l’orage est passé. La vie chrétienne n’est pas une vie sans coups, mais une vie où les coups n’ont jamais le dernier mot. Aujourd’hui, écris ta propre phrase : « Je suis…, mais pas… » Laisse Dieu écrire le « mais » de ton histoire.",
+        "mg": "Tsy nafenin’i Paoly ny fahasahiranany. Nolazainy tamin’ny fahatsorana mahagaga ny fiainany amin’ny maha-apostoly azy: « Voageja manodidina izahay, nefa tsy terỳ; very hevitra, nefa tsy mamoy fo; enjehina, nefa tsy nafoy; potraka, nefa tsy maty. » Arahin’ny « nefa » avy amin’Andriamanitra ny fitsapana tsirairay. Eritrereto ny zozoro eo amoron’ny tanimbary mandritra ny orana mivatravatra: miondrika amin’ny rivotra izy, nefa tsy tapaka, ary mitsangana indray rehefa lasa ny tafio-drivotra. Tsy fiainana tsy misy kapoka ny fiainana kristiana, fa fiainana izay tsy ny kapoka mihitsy no manana ny teny farany. Androany, soraty ny fehezanteninao manokana: « …aho, nefa tsy… » Avelao Andriamanitra hanoratra ny « nefa » amin’ny tantaranao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand je suis pressé, troublé ou abattu, écris ton « mais » dans ma vie, et garde-moi de tomber dans le désespoir. Amen.",
+        "mg": "Tompo ô, rehefa voageja sy very hevitra ary potraka aho, soraty eo amin’ny fiainako ny « nefa » avy Aminao, ary arovy tsy ho kivy tanteraka aho. Amena."
+      }
+    },
+    {
+      "date": "06-30",
+      "ref": {
+        "book": "EZR",
+        "chapter": 10,
+        "verseStart": 4
+      },
+      "title": {
+        "fr": "Lève-toi, prends courage et agis",
+        "mg": "Mitsangàna, matokia ary ataovy"
+      },
+      "toriteny": {
+        "fr": "Esdras est effondré, assis à terre, en larmes, à cause des fautes du peuple. Il ne sait plus comment avancer. C’est alors que Schecania s’approche et lui dit : « Lève-toi, car cette affaire te regarde. Nous serons avec toi. Prends courage et agis. » Quatre paroles simples qui résument ce mois : se lever, assumer sa responsabilité, compter sur le soutien des frères, et agir avec courage. Pendant ces trente jours, nous avons appris à ne pas avoir peur, à trouver la force de Dieu dans notre faiblesse, à affronter nos géants et à tenir ferme. Il ne suffit pas de méditer ; il faut maintenant se lever. Quelle décision repousses-tu depuis longtemps ? Aujourd’hui, avec Dieu et avec tes frères et sœurs, lève-toi et agis. Le Seigneur est avec toi.",
+        "mg": "Nalahelo mafy i Ezra, nipetraka tamin’ny tany sady nitomany noho ny fahotan’ny vahoaka. Tsy hainy intsony izay hatao. Dia nanatona azy i Sekania ka nanao hoe: « Mitsangàna, fa adidinao izany; ary indreto koa izahay eto aminao; dia matokia tsara, ka ataovy izany. » Teny tsotra efatra no mamintina ity volana ity: mitsangana, mandray ny andraikitra, miantehitra amin’ny fanohanan’ny mpiray finoana, ary manao amin’ny herim-po. Nandritra ireo telopolo andro ireo, nianatra isika tsy hatahotra, hahita ny herin’Andriamanitra ao amin’ny fahalementsika, hiatrika ny goliatantsika ary hijoro mafy. Tsy ampy ny misaintsaina fotsiny; tokony hitsangana isika izao. Inona no fanapahan-kevitra efa ela nahemotrao? Androany, miaraka amin’Andriamanitra sy ny rahalahy sy anabavy, mitsangàna ary ataovy. Momba anao ny Tompo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci pour la force que tu m’as donnée ce mois-ci ; aide-moi maintenant à me lever, à prendre courage et à agir selon ta volonté. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho noho ny hery nomenao ahy tamin’ity volana ity; ampio aho hitsangana, hatoky tsara ary hanao araka ny sitraponao. Amena."
+      }
+    }
+  ]
+}

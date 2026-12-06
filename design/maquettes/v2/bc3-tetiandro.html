@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<title>B+C · Tetiandro</title>
+<link href="common.css" rel="stylesheet">
+<style>
+  .phone{background:var(--bg)}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 0 8px}
+  .back{display:flex;align-items:center;gap:4px;height:44px;padding:0 10px;font:600 15px "Familjen Grotesk";color:var(--navy);text-decoration:none}
+  .sheet{margin:10px 14px 0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(22,33,59,.08),0 14px 30px -16px rgba(22,33,59,.4)}
+  .mhead{display:flex;align-items:center;justify-content:space-between;padding:20px 14px 4px 22px}
+  .mhead h1{margin:0;font:700 26px "Familjen Grotesk";color:var(--navy)}
+  .mhead small{display:block;font:400 13px "Atkinson Hyperlegible Next";color:var(--muted);margin-top:4px}
+  .arrows{display:flex}
+  .theme{margin:10px 22px 0;padding:10px 12px;border-radius:10px;background:var(--pink);font:600 13.5px "Familjen Grotesk";color:var(--plum-d)}
+  .dows,.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;padding:0 14px}
+  .dows{margin-top:16px}
+  .dows span{text-align:center;font:600 11.5px "Familjen Grotesk";color:var(--muted);padding-bottom:6px}
+  .grid{padding-bottom:18px}
+  .c{aspect-ratio:1;border-radius:8px;display:grid;place-items:center;background:var(--bg);text-decoration:none}
+  .c b{font:700 15px "Familjen Grotesk";color:var(--ink2)}
+  .c.empty{background:transparent}
+  .c.read b{color:#fff}
+  .c.read.h{background:repeating-linear-gradient(0deg,#9C3D74 0 7px,#B04F88 7px 9px)}
+  .c.read.v{background:repeating-linear-gradient(90deg,#1F2A63 0 7px,#34407F 7px 9px)}
+  .c.today{background:#fff;box-shadow:inset 0 0 0 2.5px var(--navy)}
+  .c.today b{color:var(--navy)}
+  .c.miss{background:#fff;box-shadow:inset 0 0 0 1.5px #D6DBE7}
+  .c.miss b{color:var(--ink2)}
+  .legend{display:flex;gap:16px;padding:14px 22px 18px;border-top:1px solid var(--line);font:600 13px "Familjen Grotesk";color:var(--ink2);align-items:center}
+  .sw{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-3px;margin-right:6px}
+  .count{margin-left:auto;color:var(--navy);font-weight:700}
+  .months{display:flex;gap:8px;padding:16px 14px 0;overflow:hidden}
+  .mo{flex:none;padding:10px 14px;border-radius:12px;background:#fff;font:600 14px "Familjen Grotesk";color:var(--ink2);border:1px solid var(--line)}
+  .mo.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .past{display:flex;align-items:center;gap:16px;margin:14px 14px 0;padding:14px 16px;background:#fff;border-radius:16px;border:1px solid var(--line)}
+  .past b{display:block;font:700 17px "Familjen Grotesk";color:var(--navy)}
+  .past span{display:block;font:600 13px "Familjen Grotesk";color:var(--plum)}
+  .past small{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+  .mini{display:grid;grid-template-columns:repeat(7,12px);gap:2px}
+  .m{display:block;width:12px;height:12px;border-radius:2px}
+  .m.e{background:transparent}.m.x{background:#E3E6EF}
+  .m.h{background:repeating-linear-gradient(0deg,#9C3D74 0 3px,#B04F88 3px 4px)}
+  .m.v{background:repeating-linear-gradient(90deg,#1F2A63 0 3px,#34407F 3px 4px)}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="bar">
+    <a class="back"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>Anio</a>
+    <button class="ib lang">MG</button>
+  </div>
+
+  <section class="sheet">
+    <svg width="362" height="16" aria-hidden="true" style="display:block"><defs><pattern id="w" width="32" height="16" patternUnits="userSpaceOnUse"><rect width="32" height="16" fill="#1F2A63"/><rect x="2" y="4" width="13" height="3" fill="#F2A7C3"/><rect x="2" y="9" width="13" height="3" fill="#F2A7C3"/><rect x="19" y="3" width="3" height="10" fill="#FFFFFF"/><rect x="26" y="3" width="3" height="10" fill="#FFFFFF"/></pattern></defs><rect width="362" height="16" fill="url(#w)"/></svg>
+    <div class="mhead">
+      <div><h1>Desambra 2026</h1><small>Tetiandro</small></div>
+      <div class="arrows">
+        <button class="ib" aria-label="Volana teo aloha"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="ib" aria-label="Volana manaraka"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <p class="theme">Ny fanantenana sy ny fiavian'ny Mpamonjy</p>
+    <div class="dows"><span>Alt</span><span>Tal</span><span>Alr</span><span>Alk</span><span>Zom</span><span>Sab</span><span>Alh</span></div>
+    <div class="grid">
+      <span class="c empty"></span>
+      <a class="c read h"><b>1</b></a>
+      <a class="c miss"><b>2</b></a>
+      <a class="c read h"><b>3</b></a>
+      <a class="c read v"><b>4</b></a>
+      <a class="c read h"><b>5</b></a>
+      <a class="c today" aria-current="date"><b>6</b></a>
+      <a class="c"><b>7</b></a>
+      <a class="c"><b>8</b></a>
+      <a class="c"><b>9</b></a>
+      <a class="c"><b>10</b></a>
+      <a class="c"><b>11</b></a>
+      <a class="c"><b>12</b></a>
+      <a class="c"><b>13</b></a>
+      <a class="c"><b>14</b></a>
+      <a class="c"><b>15</b></a>
+      <a class="c"><b>16</b></a>
+      <a class="c"><b>17</b></a>
+      <a class="c"><b>18</b></a>
+      <a class="c"><b>19</b></a>
+      <a class="c"><b>20</b></a>
+      <a class="c"><b>21</b></a>
+      <a class="c"><b>22</b></a>
+      <a class="c"><b>23</b></a>
+      <a class="c"><b>24</b></a>
+      <a class="c"><b>25</b></a>
+      <a class="c"><b>26</b></a>
+      <a class="c"><b>27</b></a>
+      <a class="c"><b>28</b></a>
+      <a class="c"><b>29</b></a>
+      <a class="c"><b>30</b></a>
+      <a class="c"><b>31</b></a>
+      <span class="c empty"></span>
+      <span class="c empty"></span>
+      <span class="c empty"></span>
+    </div>
+    <div class="legend">
+      <span><span class="sw" style="background:repeating-linear-gradient(90deg,#1F2A63 0 4px,#34407F 4px 5px)"></span>Vita</span>
+      <span><span class="sw" style="box-shadow:inset 0 0 0 2px #1F2A63"></span>Anio</span>
+      <span class="count">4 / 31</span>
+    </div>
+  </section>
+
+  <section class="past">
+    <div class="mini"><i class="m e"></i><i class="m e"></i><i class="m e"></i><i class="m e"></i><i class="m e"></i><i class="m e"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m x"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m x"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m x"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m v"></i><i class="m h"></i><i class="m e"></i><i class="m e"></i><i class="m e"></i><i class="m e"></i><i class="m e"></i><i class="m e"></i></div>
+    <div><b>Novambra</b><span>27 / 30</span><small>Ny fo feno fisaorana</small></div>
+    <svg class="i" viewBox="0 0 24 24" style="color:#7A8599;margin-left:auto"><path d="M9 6l6 6-6 6"/></svg>
+  </section>
+</div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<title>D · Mazava</title>
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff}
+  .phone{width:390px;height:844px;position:relative;overflow:hidden;background:#FFFFFF;color:#0F1530;font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 12px;border-bottom:2px solid #0F1530}
+  .brand{display:flex;align-items:center;gap:10px;font:700 18px "Familjen Grotesk"}
+  .size{display:flex;border:2px solid #0F1530;border-radius:12px;overflow:hidden}
+  .size button{width:52px;height:44px;border:0;background:#fff;color:#0F1530;font:700 16px "Atkinson Hyperlegible Next"}
+  .size button + button{border-left:2px solid #0F1530;font-size:22px}
+  .date{padding:18px 20px 0}
+  .date p{margin:0;font:700 26px/1.15 "Atkinson Hyperlegible Next"}
+  .date small{display:block;font-size:17px;font-weight:400;color:#3B4460;margin-top:2px}
+  .verse{margin:16px 14px 0;padding:20px 18px;border:2px solid #1F2A63;border-radius:18px;background:#F4F5FA}
+  .vtext{font:700 25px/1.38 "Atkinson Hyperlegible Next";margin:0}
+  .vfr{font:400 19px/1.42 "Atkinson Hyperlegible Next";margin:14px 0 0;color:#3B4460}
+  .ref{display:block;margin-top:12px;font:700 18px "Atkinson Hyperlegible Next";color:#7E2E5D}
+  .big{margin:14px 14px 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .b{height:64px;border-radius:16px;border:2px solid #0F1530;background:#fff;color:#0F1530;display:flex;align-items:center;justify-content:center;gap:10px;font:700 19px "Atkinson Hyperlegible Next"}
+  .b.main{background:#7E2E5D;border-color:#7E2E5D;color:#fff}
+  .tabs{position:absolute;left:0;right:0;bottom:0;height:86px;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:2px solid #0F1530;padding-bottom:8px}
+  .tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:700 14px "Atkinson Hyperlegible Next";color:#3B4460}
+  .tab.on{color:#0F1530;background:#F4F5FA}
+  svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="top">
+    <div class="brand">
+      <svg viewBox="40 12 176 224" width="20" height="26" aria-hidden="true"><path fill="#1F2A63" d="M98 22H122V100H98ZM98 134H122V226H98ZM134 22H158V66H134ZM134 100H158V226H134Z"/><path fill="#9C3D74" d="M50 72H92V94H50ZM128 72H206V94H128ZM50 106H128V128H50ZM164 106H206V128H164Z"/></svg>
+      Teny iray
+    </div>
+    <div class="size" role="group" aria-label="Haben'ny soratra"><button aria-label="Hampihena">A−</button><button aria-label="Hampitombo">A+</button></div>
+  </div>
+
+  <div class="date">
+    <p>Alahady 6 Desambra</p>
+    <small>Dimanche 6 décembre</small>
+  </div>
+
+  <figure class="verse">
+    <blockquote class="vtext" style="margin:0">« Ary hisy Solofo mitsimoka eo amin' ny fototr' i Jese, ary hisy mitrebona avy eo amin' ny fakany »</blockquote>
+    <p class="vfr" lang="fr">« Puis un rameau sortira du tronc d'Isaï, et un rejeton naîtra de ses racines. »</p>
+    <span class="ref">Isaia 11:1 · Ésaïe 11:1</span>
+  </figure>
+
+  <div class="big">
+    <button class="b main"><svg class="i" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>Henoy</button>
+    <button class="b"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Zarao</button>
+    <button class="b">Toriteny</button>
+    <button class="b">Vavaka</button>
+  </div>
+
+  <nav class="tabs">
+    <a class="tab on"><svg class="i" viewBox="0 0 24 24"><path d="M3 17h18"/><path d="M7 17a5 5 0 0 1 10 0"/><path d="M12 5v3"/><path d="M5 10l1.6 1.6"/><path d="M19 10l-1.6 1.6"/></svg>Anio</a>
+    <a class="tab"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Tetiandro</a>
+    <a class="tab"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Fikirakirana</a>
+  </nav>
+</div>
+</body>
+</html>

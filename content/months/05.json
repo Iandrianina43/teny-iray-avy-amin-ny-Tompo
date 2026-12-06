@@ -1,0 +1,639 @@
+{
+  "month": 5,
+  "theme": {
+    "fr": "La prière qui change tout",
+    "mg": "Ny vavaka manova ny zava-drehetra"
+  },
+  "days": [
+    {
+      "date": "05-01",
+      "ref": {
+        "book": "PSA",
+        "chapter": 116,
+        "verseStart": 1,
+        "verseEnd": 2
+      },
+      "title": {
+        "fr": "Un Dieu qui se penche vers moi",
+        "mg": "Andriamanitra manongilana ny sofiny"
+      },
+      "toriteny": {
+        "fr": "Une grand-mère du village parle doucement ; son petit-fils, au lieu de crier depuis l’autre bout de la cour, vient s’asseoir près d’elle et tend l’oreille pour ne rien perdre de ses paroles. Le psalmiste découvre que Dieu fait la même chose pour nous : « il a penché son oreille vers moi ». Le Créateur du ciel ne nous écoute pas de loin, distrait ou pressé ; il s’incline vers notre petite voix, nos supplications maladroites, nos soupirs. Voilà pourquoi le psalmiste conclut : « je l’invoquerai toute ma vie ». En ce début de mois consacré à la prière, ose parler à Dieu simplement, comme à quelqu’un qui t’aime. Dis-lui ce qui pèse sur ton cœur ce matin. Tu n’es jamais trop petit pour être entendu : le Seigneur se penche vers toi.",
+        "mg": "Miresaka moramora ny bebe iray any ambanivohitra; tsy miantso azy avy any an-tokotany ny zafiny, fa manatona, mipetraka eo akaikiny ary manongilana ny sofiny mba tsy hisy teny ho very. Izany indrindra no hitan’ny mpanao salamo tamin’Andriamanitra: « efa nanongilana ny sofiny tamiko Izy. » Ilay Mpamorona ny lanitra sy ny tany dia tsy mihaino antsika avy lavitra, na amin’ny fahasorenana; manatona ny feontsika kely Izy, ny fifonantsika tsy dia milamina, ary na dia ny fisentoantsika aza. Ka dia hoy ny mpanao salamo: « hiantso aho, raha mbola velona koa. » Amin’ity volana hanokanantsika ho an’ny vavaka ity, sahia miresaka amin’Andriamanitra tsotra izao, toy ny amin’olona tia anao. Lazao Aminy izay mavesatra ao am-ponao anio maraina. Tsy kely loatra ianao ka tsy ho re: manongilana ny sofiny ho anao ny Tompo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci de pencher ton oreille vers moi ; apprends-moi à te parler avec confiance chaque jour de ma vie, comme un enfant à son Père. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho fa manongilana ny sofinao amiko Ianao; ampianaro hiresaka aminao amim-pitokiana isan’andro aho, toy ny zanaka amin’ny Rainy. Amena."
+      }
+    },
+    {
+      "date": "05-02",
+      "ref": {
+        "book": "JER",
+        "chapter": 33,
+        "verseStart": 3
+      },
+      "title": {
+        "fr": "Invoque-moi, je te répondrai",
+        "mg": "Antsoy Aho, dia hovaliako ianao"
+      },
+      "toriteny": {
+        "fr": "Dans un quartier d’Antananarivo, une maman garde toujours son téléphone allumé la nuit, au cas où son fils étudiant appellerait. Elle ne lui dit pas : « appelle seulement si c’est grave ». Elle dit : « appelle-moi, je répondrai ». C’est l’invitation que Dieu adresse à Jérémie, enfermé en prison, au moment où tout semble bloqué : « Invoque-moi, et je te répondrai ». Dieu ne se contente pas d’accepter nos prières, il les réclame. Et il promet plus qu’une simple réponse : il veut nous montrer « de grandes choses, des choses cachées » que nous ne voyons pas encore. Aujourd’hui, au lieu de ruminer seul tes soucis, transforme-les en appel. Invoque le Seigneur au sujet de ce qui te semble fermé. Sa ligne n’est jamais occupée, et il a de grandes choses à te révéler.",
+        "mg": "Any amin’ny fokontany iray eto Antananarivo, misy reny iray tsy mamono ny findainy mihitsy amin’ny alina, sao hiantso ny zanany mpianatra. Tsy hoe: « Miantsoa raha misy zava-dehibe ihany. » Fa hoe: « Antsoy aho, dia hovaliako ianao. » Izany no fanasana nataon’Andriamanitra tamin’i Jeremia, raha mbola nogadraina izy ka toa nikatona ny lalana rehetra: « Antsoy Aho, dia hovaliako ianao. » Tsy manaiky fotsiny ny vavaka ataontsika Andriamanitra, fa mangataka azy mihitsy. Ary mampanantena mihoatra ny valiny tsotra Izy: te-hampiseho antsika « zavatra lehibe sy saro-pantarina » izay tsy mbola hitantsika. Anio, aza misaintsaina irery ny ahiahinao, fa avadiho ho antso ho Azy. Manokàna fotoana kely hiantsoana ny Tompo momba izay toa mikatona aminao. Tsy misy fotoana tsy azo iantsoana Azy, ary manana zavatra lehibe hambarany aminao Izy."
+      },
+      "vavaka": {
+        "fr": "Seigneur, aujourd’hui je t’invoque avec confiance pour ce qui me semble fermé ; réponds-moi et montre-moi les grandes choses que tu prépares. Amen.",
+        "mg": "Tompo ô, miantso Anao amim-pitokiana aho anio noho izay toa mikatona amiko; valio aho ary asehoy ahy ny zavatra lehibe omaninao ho ahy. Amena."
+      }
+    },
+    {
+      "date": "05-03",
+      "ref": {
+        "book": "PSA",
+        "chapter": 145,
+        "verseStart": 18
+      },
+      "title": {
+        "fr": "Dieu est tout proche",
+        "mg": "Eo akaiky dia akaiky Andriamanitra"
+      },
+      "toriteny": {
+        "fr": "Dans le taxi-be bondé, on est serré contre des inconnus : très près physiquement, mais loin les uns des autres par le cœur. Avec Dieu, c’est l’inverse : on peut se sentir seul, et pourtant il est tout proche. Le psaume l’affirme : « L’Éternel est près de tous ceux qui l’invoquent ». Tous : le pasteur comme le vendeur du marché, l’étudiant comme la grand-mère. Une seule condition est donnée : l’invoquer « avec sincérité ». Dieu n’attend pas de belles formules, mais un cœur vrai, qui ne fait pas semblant. Aujourd’hui, au milieu de tes trajets et de tes occupations, murmure une prière sincère, même de quelques mots. Dis-lui la vérité sur ce que tu vis. Celui que tu invoques n’est pas au loin : il est assez près pour entendre ton plus petit soupir.",
+        "mg": "Ao anaty taxi-be feno hipoka, mifanery amin’olona tsy fantatra isika: mifanakaiky ny vatana, nefa mifanalavitra ny fo. Amin’Andriamanitra kosa dia mifanohitra amin’izany: mety hahatsapa ho irery isika, nefa eo akaiky dia akaiky Izy. Hoy ny salamo: « Jehovah dia eo akaikin’izay rehetra miantso Azy. » Ny rehetra: na mpitandrina na mpivarotra eny an-tsena, na mpianatra na bebe. Iray ihany no fepetra: ny miantso Azy « marina tokoa ». Tsy fehezanteny kanto no andrasan’Andriamanitra, fa fo marina tsy mihatsaravelatsihy. Anio, eo anivon’ny dianao sy ny asanao, mibitsiha vavaka marina, na teny vitsivitsy monja aza. Lazao Aminy ny marina momba izay iainanao. Tsy any lavitra Ilay iantsoanao: akaiky tokoa Izy ka maheno na dia ny fisentoanao kely indrindra aza."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci d’être tout proche de moi ; garde-moi de prier avec des mots vides et apprends-moi à t’invoquer avec un cœur sincère. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho fa eo akaikiko Ianao; arovy aho tsy hivavaka amin’ny teny foana, fa ampianaro hiantso Anao amin’ny fo marina. Amena."
+      }
+    },
+    {
+      "date": "05-04",
+      "ref": {
+        "book": "ISA",
+        "chapter": 65,
+        "verseStart": 24
+      },
+      "title": {
+        "fr": "Avant même que je parle",
+        "mg": "Raha tsy mbola miteny aza aho"
+      },
+      "toriteny": {
+        "fr": "Une mère entend son bébé remuer dans la nuit ; avant même qu’il pleure, elle est déjà debout, prête à le nourrir. Elle connaît son enfant. Dieu nous connaît encore mieux. Par le prophète Ésaïe, il promet : « Avant qu’ils m’invoquent, je répondrai ; avant qu’ils aient cessé de parler, j’exaucerai. » La prière n’est donc pas un moyen d’informer Dieu de ce qu’il ignore, ni de le convaincre à force d’arguments. C’est entrer en relation avec un Père qui est déjà à l’œuvre pour nous. Souvent, la réponse est en route avant que nous ayons fini notre phrase. Aujourd’hui, prie sans angoisse, comme quelqu’un qui sait qu’il est attendu. Et regarde autour de toi : peut-être que Dieu a déjà commencé à répondre à ta prière d’hier.",
+        "mg": "Rehefa mandre ny zanany mihetsiketsika amin’ny alina ny reny iray, dia efa mifoha izy alohan’ny hitomanian’ilay zaza, vonona hampinono azy. Fantany tsara ny zanany. Andriamanitra kosa mahalala antsika tsara lavitra noho izany. Amin’ny alalan’i Isaia mpaminany dia hoy Izy: « Raha tsy mbola miantso aza izy dia hamaly Aho; ary raha mbola miteny izy, dia hihaino Aho. » Ka ny vavaka dia tsy fampahafantarana an’Andriamanitra izay tsy fantany, na fandresen-dahatra Azy amin’ny teny maro. Fifandraisana amin’ny Ray efa miasa ho antsika izy io. Matetika, efa an-dalana ny valiny raha mbola tsy vitantsika akory ny fehezanteny. Anio, mivavaha tsy amin’ny tebiteby, toy ny olona mahalala fa andrasana izy. Ary jereo manodidina anao: angamba efa nanomboka namaly ny vavakao omaly Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Père, tu connais mes besoins avant même que je les exprime ; délivre-moi de l’angoisse et donne-moi de voir comment tu réponds déjà. Amen.",
+        "mg": "Ray ô, efa fantatrao ny filako na dia tsy mbola nolazaiko aza; afaho amin’ny tebiteby aho ary ampahiratro ny masoko hahita fa efa mamaly ahy Ianao. Amena."
+      }
+    },
+    {
+      "date": "05-05",
+      "ref": {
+        "book": "PSA",
+        "chapter": 5,
+        "verseStart": 4
+      },
+      "title": {
+        "fr": "Le matin, je me tourne vers toi",
+        "mg": "Maraina no hivavahako aminao"
+      },
+      "toriteny": {
+        "fr": "Avant l’aube, dans les rizières, les paysans sont déjà au travail ; ils savent que les premières heures sont les plus précieuses. David avait la même sagesse pour son âme : « Le matin tu entends ma voix ; le matin je me tourne vers toi, et je regarde. » Avant le travail, les messages et le bruit de la journée, il offrait à Dieu ses premiers mots. Puis il « regardait », comme une sentinelle qui attend la réponse avec espérance. Commencer la journée par la prière, c’est donner le ton à tout le reste. Demain matin, avant de prendre ton téléphone, prends cinq minutes avec le Seigneur : remercie-le, confie-lui ta journée, et reste attentif à ce qu’il fera. Celui qui commence avec Dieu ne marche jamais seul jusqu’au soir.",
+        "mg": "Mbola maizina dia efa any an-tanimbary ny tantsaha, satria fantany fa ireo ora voalohany no sarobidy indrindra. Toy izany koa no fahendren’i Davida ho an’ny fanahiny: « Maraina no handrenesanao ny feoko; maraina no hivavahako aminao, ka hanandrandra aho. » Talohan’ny asa sy ny hafatra ary ny tabataban’ny andro, dia nomeny an’Andriamanitra ny teniny voalohany. Avy eo dia « nanandrandra » izy, toy ny mpiambina miandry ny valiny amin’ny fanantenana. Ny manomboka ny andro amin’ny vavaka dia manome lantom-peo ho an’ny zavatra rehetra manaraka. Rahampitso maraina, alohan’ny handraisanao ny findainao, manokàna dimy minitra ho an’ny Tompo: misaora Azy, ankino Aminy ny andronao, ary mitandrema amin’izay hataony. Izay manomboka miaraka amin’Andriamanitra dia tsy mandeha irery mandra-paharivan’ny andro."
+      },
+      "vavaka": {
+        "fr": "Seigneur, que mes premiers mots chaque matin soient pour toi ; je te confie cette journée et je veux rester attentif à ce que tu feras. Amen.",
+        "mg": "Tompo ô, aoka ho Anao isa-maraina ny teniko voalohany; ankiniko Aminao ity andro ity, ary te-hanandrandra izay hataonao aho. Amena."
+      }
+    },
+    {
+      "date": "05-06",
+      "ref": {
+        "book": "MAT",
+        "chapter": 6,
+        "verseStart": 6
+      },
+      "title": {
+        "fr": "Le rendez-vous secret",
+        "mg": "Ny fotoana mangingina"
+      },
+      "toriteny": {
+        "fr": "Dans une maison où l’on vit à plusieurs, trouver un coin tranquille n’est pas facile. Pourtant, Jésus nous invite : « Quand tu pries, entre dans ta chambre, ferme ta porte, et prie ton Père qui est là dans le lieu secret. » Il ne s’agit pas d’avoir une belle pièce, mais un rendez-vous discret avec Dieu, loin des regards et du désir de paraître pieux. Ce peut être un banc derrière l’église, le bord du champ, ou un moment dans le silence de la nuit. Là, pas besoin de jouer un rôle : le Père voit dans le secret, et il répond à ce cœur à cœur. Aujourd’hui, choisis ton « lieu secret » et fixe-toi une heure pour y retrouver Dieu. Ce qui se vit en secret avec lui porte du fruit au grand jour.",
+        "mg": "Ao amin’ny tokantrano maro mpianakavy, tsy mora ny mahita zoro mangina. Na izany aza, manasa antsika i Jesosy hoe: « Raha mivavaka ianao, dia midira ao amin’ny efi-tranonao, ka rehefa voarindrinao ny varavaranao, dia mivavaha amin’ny Rainao, Izay ao amin’ny mangingina. » Tsy efitrano tsara tarehy no ilaina, fa fotoana manokana miaraka amin’Andriamanitra, lavitry ny mason’olona sy ny faniriana hiseho ho mpivavaka. Mety ho dabilio ao ambadiky ny fiangonana izany, na sisin-tsaha, na fotoana mangina amin’ny alina. Any, tsy mila mody manao na inona na inona ianao: mahita ao amin’ny mangingina ny Ray, ary hamaly izany fifandraisana akaiky izany Izy. Anio, fidio ny « toerana mangingina » ho anao, ary fetero ny ora hihaonanao amin’Andriamanitra ao. Izay iainana mangingina miaraka Aminy dia mamoa eo imason’ny rehetra."
+      },
+      "vavaka": {
+        "fr": "Père, attire-moi chaque jour dans le lieu secret de la prière, loin des regards, pour que mon cœur te parle en vérité. Amen.",
+        "mg": "Ray ô, taomy aho isan’andro ho any amin’ny toerana mangingina hivavahana, lavitry ny mason’olona, mba hiresahan’ny foko Aminao amin’ny fahamarinana. Amena."
+      }
+    },
+    {
+      "date": "05-07",
+      "ref": {
+        "book": "HEB",
+        "chapter": 4,
+        "verseStart": 16
+      },
+      "title": {
+        "fr": "Approcher avec assurance",
+        "mg": "Manatona amin’ny fahasahiana"
+      },
+      "toriteny": {
+        "fr": "Quand on doit demander un papier dans un bureau administratif, on hésite souvent : faut-il connaître quelqu’un ? Va-t-on être bien reçu ? Devant Dieu, l’épître aux Hébreux balaie cette crainte : « Approchons-nous donc avec assurance du trône de la grâce ». Ce n’est pas un guichet fermé ni un tribunal sévère, c’est le trône de la grâce. Grâce à Jésus, notre grand prêtre qui connaît nos faiblesses, la porte est ouverte. Nous y venons pour recevoir miséricorde quand nous avons failli, et trouver du secours dans nos besoins. Aujourd’hui, ne laisse pas la honte ou le sentiment d’indignité t’éloigner de la prière. Approche-toi tel que tu es. Le Père ne te demande pas d’être parfait pour venir ; il t’invite pour que tu sois relevé.",
+        "mg": "Rehefa hangataka taratasy any amin’ny birao iray isika, matetika dia misalasala: mila mahafantatra olona ve? Ho voaray tsara ve aho? Eo anatrehan’Andriamanitra kosa, ny epistily ho an’ny Hebreo dia manala izany tahotra izany: « Aoka isika hanatona ny seza fiandrianan’ny fahasoavana amin’ny fahasahiana. » Tsy varavarana mikatona na fitsarana henjana io, fa seza fiandrianan’ny fahasoavana. Noho i Jesosy, Mpisoronabe mahalala ny fahalementsika, dia misokatra ny varavarana. Manatona isika mba handray famindram-po rehefa lavo, sy hahita fahasoavana ho famonjena amin’ny andro mahory. Anio, aza avela hampanalavitra anao amin’ny vavaka ny henatra na ny fahatsapana ho tsy mendrika. Manatòna araka izay toetranao. Tsy mangataka anao ho tonga lafatra vao manatona ny Ray; manasa anao Izy mba hanarenany anao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, grâce à toi je peux m’approcher du trône de la grâce ; enlève ma honte et donne-moi l’assurance d’un enfant aimé. Amen.",
+        "mg": "Jesosy ô, noho Ianao dia afaka manatona ny seza fiandrianan’ny fahasoavana aho; esory ny henatro, ary omeo ahy ny fahasahian’ny zanaka malala. Amena."
+      }
+    },
+    {
+      "date": "05-08",
+      "ref": {
+        "book": "PSA",
+        "chapter": 40,
+        "verseStart": 2
+      },
+      "title": {
+        "fr": "Il a entendu mon cri",
+        "mg": "Nandre ny fitarainako Izy"
+      },
+      "toriteny": {
+        "fr": "Le paysan qui a semé attend la pluie. Il regarde le ciel jour après jour, et parfois l’attente paraît longue. David a connu cela dans sa vie de prière : « J’avais mis en l’Éternel mon espérance ; et il s’est incliné vers moi, il a écouté mes cris. » Entre le cri et la réponse, il y a eu un temps d’attente. Mais cette attente n’était pas vide : elle était remplie d’espérance, tournée vers Dieu. Et Dieu s’est incliné. Peut-être pries-tu depuis longtemps pour une guérison, un travail, un enfant qui s’est éloigné. L’attente ne signifie pas que Dieu est sourd. Continue de placer ton espérance en lui aujourd’hui. Le jour viendra où, toi aussi, tu pourras témoigner : il m’a entendu.",
+        "mg": "Miandry ny orana ny tantsaha efa namafy. Mijery ny lanitra isan’andro izy, ary indraindray dia toa ela ny fiandrasana. Nahalala izany teo amin’ny fiainam-bavaka koa i Davida: « Niandry dia niandry an’i Jehovah aho; ary nitodika nitsinjo ahy Izy ka nandre ny fitarainako. » Teo anelanelan’ny fitarainana sy ny valiny dia nisy fotoana fiandrasana. Saingy tsy fiandrasana foana izany: feno fanantenana sady nitodika tamin’Andriamanitra. Ary nitodika nitsinjo azy Andriamanitra. Angamba efa ela ianao no mivavaka ho an’ny fahasitranana, asa, na zanaka iray efa nanalavitra. Tsy midika ho marenina Andriamanitra ny fiandrasana. Tohizo anio ny fametrahana ny fanantenanao Aminy. Ho avy ny andro hahafahanao mijoro ho vavolombelona koa hoe: nandre ahy Izy."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand l’attente est longue, garde mon espérance tournée vers toi, et donne-moi de voir le jour où tu répondras à mon cri. Amen.",
+        "mg": "Tompo ô, raha ela ny fiandrasana, tazony hitodika Aminao hatrany ny fanantenako, ary avelao aho hahita ny andro hamalianao ny fitarainako. Amena."
+      }
+    },
+    {
+      "date": "05-09",
+      "ref": {
+        "book": "LUK",
+        "chapter": 18,
+        "verseStart": 1
+      },
+      "title": {
+        "fr": "Ne jamais se relâcher",
+        "mg": "Aza reraka mivavaka"
+      },
+      "toriteny": {
+        "fr": "Les femmes qui pilent le riz le savent : un coup de pilon ne suffit pas, c’est la répétition patiente qui fait le travail. Jésus raconte la parabole de la veuve qui revient sans cesse devant un juge injuste, « pour montrer qu’il faut toujours prier, et ne point se relâcher ». Si même un juge sans cœur finit par céder, combien plus notre Père, qui nous aime, entendra-t-il ceux qui crient à lui jour et nuit ! Jésus sait que la tentation de se décourager est forte : on prie une fois, deux fois, puis on abandonne. Aujourd’hui, reprends une prière que tu avais laissée tomber. Écris-la quelque part, et présente-la de nouveau à Dieu chaque jour cette semaine. La persévérance n’use pas la patience de Dieu ; elle fortifie notre foi.",
+        "mg": "Fantatry ny vehivavy manoto vary izany: tsy ampy ny indray mandona, fa ny fanaovana azy imbetsaka amim-paharetana no mahavita ny asa. Nitantara ny fanoharana momba ny mpitondratena niverina imbetsaka teo anatrehan’ny mpitsara tsy marina i Jesosy, mba hampiseho « fa tsy mety raha tsy mivavaka mandrakariva ka tsy reraka ». Raha ilay mpitsara tsy misy fo aza nanaiky ihany tamin’ny farany, mainka fa ny Raintsika tia antsika, hihaino izay mitaraina Aminy andro aman’alina! Fantatr’i Jesosy fa mahery ny fakam-panahy hamoy fo: indray mivavaka, indroa, dia mijanona. Anio, raiso indray ny vavaka iray efa nilaozanao. Soraty any amin’ny toerana iray izany, ary atolory an’Andriamanitra indray isan’andro amin’ity herinandro ity. Tsy mahareraka an’Andriamanitra ny faharetana, fa manamafy ny finoantsika."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand je suis tenté d’abandonner, rappelle-moi qu’il faut toujours prier ; donne-moi la persévérance de la veuve et la confiance d’un enfant. Amen.",
+        "mg": "Tompo ô, raha alaim-panahy hiala aho, ampahatsiarovy fa tsy maintsy mivavaka mandrakariva; omeo ahy ny faharetan’ilay mpitondratena sy ny fitokian’ny zanaka. Amena."
+      }
+    },
+    {
+      "date": "05-10",
+      "ref": {
+        "book": "EPH",
+        "chapter": 6,
+        "verseStart": 18
+      },
+      "title": {
+        "fr": "Veilleurs dans la prière",
+        "mg": "Mpiambina amin’ny vavaka"
+      },
+      "toriteny": {
+        "fr": "Dans beaucoup de quartiers, un gardien veille la nuit : pendant que les familles dorment, son sifflet rassure tout le monde. Paul nous invite à une veille semblable, dans la prière : « Faites en tout temps par l’Esprit toutes sortes de prières et de supplications. Veillez à cela avec une entière persévérance, et priez pour tous les saints. » Prier « en tout temps », ce n’est pas rester à genoux toute la journée ; c’est garder le cœur tourné vers Dieu, au travail comme à la maison. Et prier « pour tous les saints », c’est veiller sur nos frères et sœurs dans la foi. Dès ce matin, choisis trois moments pour une courte prière, et confie chaque fois au Seigneur un membre de ton Église. Ta prière fidèle protège plus de monde que tu ne l’imagines.",
+        "mg": "Any amin’ny fokontany maro, misy mpiambina miari-tory amin’ny alina: raha matory ny fianakaviana, mampandry fo ny rehetra ny siokany. Fiambenana toy izany no anasan’i Paoly antsika, amin’ny vavaka: « Mivavaha mandrakariva ao amin’ ny Fanahy amin’ ny fivavahana rehetra sy ny fangatahana, ka miambena amin’ izany amin’ ny faharetana sy ny fangatahana rehetra ho an’ ny olona masìna rehetra. » Ny mivavaka « mandrakariva » dia tsy hoe mandohalika tontolo andro, fa mitazona ny fo hitodika amin’Andriamanitra hatrany, na any am-piasana na ao an-trano. Ary ny mivavaka « ho an’ ny olona masìna rehetra » dia miambina ireo rahalahy sy anabavy ao amin’ny finoana. Hatramin’ity maraina ity, mifidiana fotoana telo hanaovana vavaka fohy, ary ankino amin’ny Tompo isaky ny mivavaka ianao ny mpiangona iray. Miaro olona maro kokoa noho izay eritreretinao ny vavakao tsy tapaka."
+      },
+      "vavaka": {
+        "fr": "Seigneur, fais de moi un veilleur dans la prière ; tout au long de cette journée, garde mon cœur tourné vers toi et apprends-moi à prier pour mes frères et sœurs. Amen.",
+        "mg": "Tompo ô, ataovy mpiambina amin’ny vavaka aho; mandritra ity andro ity, tazony hitodika Aminao hatrany ny foko, ary ampianaro aho hivavaka ho an’ny rahalahy sy ny anabaviko. Amena."
+      }
+    },
+    {
+      "date": "05-11",
+      "ref": {
+        "book": "MAT",
+        "chapter": 7,
+        "verseStart": 7
+      },
+      "title": {
+        "fr": "Demander, chercher, frapper",
+        "mg": "Mangataha, mitadiava, dondòny"
+      },
+      "toriteny": {
+        "fr": "Un jeune cherche du travail. Le premier dépose son dossier une fois, puis attend sans rien faire. Un autre demande conseil, cherche les offres, frappe à plusieurs portes. Jésus utilise trois verbes qui décrivent une prière active : « Demandez, et l’on vous donnera ; cherchez, et vous trouverez ; frappez, et l’on vous ouvrira. » Demander, c’est reconnaître notre besoin. Chercher, c’est s’engager, se mettre en mouvement. Frapper, c’est insister jusqu’à ce que la porte s’ouvre. Dans le grec, ces verbes signifient aussi : continuez à demander, à chercher, à frapper. La prière n’est pas une formule magique, c’est une démarche de confiance qui dure. Aujourd’hui, ne te contente pas de souhaiter : demande à Dieu clairement, cherche sa volonté dans sa Parole, et frappe encore. Ton Père se plaît à donner.",
+        "mg": "Misy tanora roa mitady asa. Ny iray indray mandeha monja no nametraka ny antontan-taratasiny, dia niandry fotsiny. Ny iray kosa nanontany torohevitra, nitady tolotra, nandondona varavarana maro. Matoanteny telo no ampiasain’i Jesosy hanehoana vavaka mavitrika: « Mangataha, dia homena ianareo; mitadiava, dia hahita ianareo; dondòny, dia hovohana ianareo. » Ny mangataka dia manaiky fa manana filana isika. Ny mitady dia mandray anjara sy mihetsika. Ny mandondona dia mikiry mandra-pivohan’ny varavarana. Amin’ny teny grika, midika koa ireo matoanteny ireo hoe: tohizo ny mangataka, ny mitady, ny mandondona. Tsy ody mahagaga ny vavaka, fa dia lavitra atao amim-pitokiana. Anio, aza mijanona amin’ny faniriana fotsiny: mangataha mazava amin’Andriamanitra, tadiavo ny sitrapony ao amin’ny Teniny, ary dondòny indray. Faly manome ny Rainao."
+      },
+      "vavaka": {
+        "fr": "Père, apprends-moi à demander avec confiance, à chercher ta volonté avec ardeur et à frapper encore à ta porte, sans jamais me lasser. Amen.",
+        "mg": "Ray ô, ampianaro aho hangataka amim-pitokiana, hitady ny sitraponao amim-pahazotoana, ary handondona indray eo am-baravaranao, tsy ho reraka mihitsy. Amena."
+      }
+    },
+    {
+      "date": "05-12",
+      "ref": {
+        "book": "JAM",
+        "chapter": 5,
+        "verseStart": 17,
+        "verseEnd": 18
+      },
+      "title": {
+        "fr": "Un homme comme nous",
+        "mg": "Olona tahaka antsika ihany"
+      },
+      "toriteny": {
+        "fr": "Dans le Sud, après des mois de sécheresse, quand les premières gouttes tombent enfin, les enfants courent danser sous la pluie. Jacques rappelle une pluie célèbre : « Élie était un homme de la même nature que nous… Puis il pria de nouveau, et le ciel donna de la pluie, et la terre produisit son fruit. » On imagine Élie comme un géant de la foi. Jacques dit le contraire : il était comme nous, avec ses peurs et ses fatigues. Ce qui a fait la différence, c’est sa prière persévérante, reprise sept fois sur le mont Carmel. Le Dieu qui a répondu à Élie écoute aussi ta voix. Ce matin, présente-lui avec foi la « sécheresse » qui t’inquiète : une famille, une santé, un projet. Puis continue de prier : sa pluie vient à son heure.",
+        "mg": "Any atsimo, rehefa afaka volana maro maina, ka milatsaka ihany ny rano voalohany, dia mihazakazaka mandihy eny ambanin’ny orana ny ankizy. Ampahatsiahivin’i Jakoba antsika ny orana malaza iray: « Elia dia olona tahaka antsika ihany… Ary nivavaka indray izy, dia nandatsaka ranonorana ny lanitra, ka nahavokatra ny tany. » Matetika isika mihevitra an’i Elia ho goavana amin’ny finoana. Ny mifanohitra amin’izany no lazain’i Jakoba: olona tahaka antsika ihany izy, nanana ny tahony sy ny havizanany. Ny nahasamihafa azy dia ny vavaka nataony tamim-paharetana, naverina impito teo an-tendrombohitra Karmela. Andriamanitra izay namaly an’i Elia dia mihaino ny feonao koa. Ity maraina ity, atolory Azy amim-pinoana ny « hain-tany » mampanahy anao: fianakaviana, fahasalamana, na tetikasa. Dia aza mitsahatra mivavaka: tonga amin’ny fotoany ny oran’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, toi qui as entendu Élie, un homme comme nous, écoute aussi ma prière aujourd’hui et donne-moi de persévérer jusqu’à ce que ta pluie vienne. Amen.",
+        "mg": "Tompo ô, Ianao izay nihaino an’i Elia, olona tahaka anay ihany, henoy koa ny vavako anio, ary omeo faharetana aho mandra-pahatongan’ny oranao. Amena."
+      }
+    },
+    {
+      "date": "05-13",
+      "ref": {
+        "book": "ROM",
+        "chapter": 12,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "Tenir bon dans la prière",
+        "mg": "Mahareta amin’ny fivavahana"
+      },
+      "toriteny": {
+        "fr": "Trois conseils tiennent dans ce verset comme les trois pierres du foyer qui soutiennent la marmite : « Réjouissez-vous en espérance. Soyez patients dans l’affliction. Persévérez dans la prière. » Si l’une manque, la marmite se renverse. L’espérance nous donne la joie de regarder plus loin que le problème du jour. La patience nous aide à traverser l’épreuve sans nous révolter. Et la prière persévérante est ce qui garde le feu allumé dessous. Paul ne dit pas que la vie sera sans affliction, mais qu’on peut la traverser en restant attaché à Dieu. Aujourd’hui, si tu traverses un moment difficile, ne laisse pas tomber la prière : c’est elle qui nourrit ta patience et ta joie. Même quelques mots chaque jour suffisent à garder le feu vivant.",
+        "mg": "Fanoroana telo no ao amin’ity andininy ity, toy ny toko telo mitondra ny vilany: « Mifalia amin’ny fanantenana; miareta amin’ny fahoriana; mahareta amin’ny fivavahana. » Raha tsy misy ny iray, dia mivadika ny vilany. Ny fanantenana dia manome fifaliana hijery lavitra noho ny olan’ny andro. Ny faharetana dia manampy antsika hamakivaky ny fitsapana tsy amin’ny fikomiana. Ary ny vavaka maharitra no mitazona ny afo ho mirehitra eo ambaniny. Tsy milaza i Paoly fa tsy hisy fahoriana ny fiainana, fa azo iaretana izany raha mifikitra amin’Andriamanitra hatrany isika. Anio, raha mandalo fotoan-tsarotra ianao, aza mamela ny vavaka: izy no mamelona ny faharetanao sy ny fifalianao. Na teny vitsivitsy isan’andro aza dia ampy hitazomana ny afo ho velona."
+      },
+      "vavaka": {
+        "fr": "Seigneur, garde allumé en moi le feu de la prière, pour que je reste joyeux dans l’espérance et patient dans l’épreuve. Amen.",
+        "mg": "Tompo ô, aoka hirehitra ato anatiko hatrany ny afon’ny vavaka, mba hifaly amin’ny fanantenana sy haharitra amin’ny fahoriana aho. Amena."
+      }
+    },
+    {
+      "date": "05-14",
+      "ref": {
+        "book": "COL",
+        "chapter": 4,
+        "verseStart": 2
+      },
+      "title": {
+        "fr": "Veiller avec reconnaissance",
+        "mg": "Miambena amin’ny fisaorana"
+      },
+      "toriteny": {
+        "fr": "Le gardien de nuit d’un magasin ne dort pas à son poste ; il reste éveillé, attentif au moindre bruit. Paul applique cette image à la prière : « Persévérez dans la prière, veillez-y avec actions de grâces. » Veiller, c’est prier les yeux ouverts : rester attentif à ce qui se passe dans notre cœur, dans notre famille, dans le monde, pour le présenter à Dieu. C’est aussi guetter ses réponses. Et Paul ajoute un ingrédient essentiel : la reconnaissance. Une prière qui ne fait que demander s’épuise vite ; une prière qui remercie reste vivante, car elle se souvient de ce que Dieu a déjà fait. Aujourd’hui, avant de présenter tes demandes, prends le temps de dire merci pour trois choses précises. Puis veille : Dieu agit plus souvent qu’on ne le remarque.",
+        "mg": "Tsy matory eo amin’ny toerany ny mpiambina magazay amin’ny alina; mifoha izy, mitandrina na dia ny feo kely indrindra aza. Io sary io no ampiharin’i Paoly amin’ny vavaka: « Mahareta amin’ny fivavahana, ka miambena amin’izany amin’ny fisaorana. » Ny miambina dia mivavaka mahiratra: mitandrina izay mitranga ao am-pontsika, ao amin’ny fianakaviantsika, eran’izao tontolo izao, mba hanolorana izany amin’Andriamanitra. Midika koa izany hoe manandrandra ny valiny. Ary manampy zavatra tena ilaina i Paoly: ny fisaorana. Ny vavaka mangataka fotsiny dia mora reraka; fa ny vavaka misaotra kosa mijanona ho velona, satria mahatsiaro izay efa nataon’Andriamanitra. Anio, alohan’ny hanolorana ny fangatahanao, misaora Azy amin’ny zavatra telo voafaritra mazava. Avy eo miambena: miasa matetika kokoa noho izay tsikaritsika Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, garde-moi éveillé dans la prière et remplis mon cœur de reconnaissance pour tout ce que tu as déjà fait pour moi. Amen.",
+        "mg": "Tompo ô, tazony ho mailo amin’ny vavaka aho, ary fenoy fisaorana ny foko noho ny zavatra rehetra efa nataonao ho ahy. Amena."
+      }
+    },
+    {
+      "date": "05-15",
+      "ref": {
+        "book": "1TH",
+        "chapter": 5,
+        "verseStart": 17,
+        "verseEnd": 18
+      },
+      "title": {
+        "fr": "Une prière qui ne s’arrête pas",
+        "mg": "Vavaka tsy mitsahatra"
+      },
+      "toriteny": {
+        "fr": "« Priez sans cesse. » Comment est-ce possible quand on doit travailler, cuisiner, étudier, conduire ? Paul ne nous demande pas de rester à genoux toute la journée, mais de vivre en conversation continue avec Dieu. Comme on respire sans y penser, le croyant apprend à tout partager avec son Père : un merci en voyant le soleil se lever sur les collines, un appel à l’aide avant un examen, une demande de patience dans les embouteillages. Et Paul ajoute : « Rendez grâces en toutes choses, car c’est à votre égard la volonté de Dieu. » Voilà ce qui plaît au Seigneur : un cœur qui reste tourné vers lui, dans la joie comme dans l’épreuve. Aujourd’hui, essaie de transformer chaque petite activité en occasion d’une courte prière. Ta journée entière deviendra un dialogue.",
+        "mg": "« Mivavaha, ka aza mitsahatra. » Ahoana no hanaovana izany, nefa tsy maintsy miasa, mahandro, mianatra, mitondra fiara isika? Tsy mangataka antsika handohalika tontolo andro i Paoly, fa hiaina ao anatin’ny resaka tsy tapaka amin’Andriamanitra. Toy ny fifohana rivotra tsy eritreretina, dia mianatra mizara ny zavatra rehetra amin’ny Rainy ny mpino: fisaorana fohy rehefa mahita ny masoandro miposaka eny an-tendrombohitra, fiantsoana vonjy alohan’ny fanadinana, fangatahana faharetana eo amin’ny fitohanan’ny fifamoivoizana. Ary manampy i Paoly hoe: « Misaora amin’ny zavatra rehetra; fa izany no sitrapon’Andriamanitra. » Izany no ankasitrahan’ny Tompo: fo mitodika Aminy hatrany, na amin’ny fifaliana na amin’ny fitsapana. Anio, andramo ny hanova ny asa kely tsirairay ho fotoana hanaovana vavaka fohy. Ho lasa fifampiresahana amin’Andriamanitra ny andronao manontolo."
+      },
+      "vavaka": {
+        "fr": "Père, apprends-moi à vivre en conversation continue avec toi et à te rendre grâces en toutes choses, car c’est ta volonté pour moi. Amen.",
+        "mg": "Ray ô, ampianaro aho hiaina amin’ny fifampiresahana tsy tapaka Aminao sy hisaotra Anao amin’ny zavatra rehetra, satria izany no sitraponao amiko. Amena."
+      }
+    },
+    {
+      "date": "05-16",
+      "ref": {
+        "book": "MAT",
+        "chapter": 6,
+        "verseStart": 10
+      },
+      "title": {
+        "fr": "Que ta volonté soit faite",
+        "mg": "Hatao anie ny sitraponao"
+      },
+      "toriteny": {
+        "fr": "Beaucoup d’entre nous récitent le Notre Père chaque dimanche, parfois si vite qu’on n’écoute plus les mots. Pourtant, cette phrase est au cœur de toute prière : « que ton règne vienne ; que ta volonté soit faite sur la terre comme au ciel ». Prier, ce n’est pas d’abord faire entrer Dieu dans nos projets, c’est nous ouvrir à son projet. Au ciel, sa volonté est accomplie avec joie et sans résistance ; Jésus nous invite à désirer la même chose sur la terre : dans nos maisons, nos bureaux, nos villages. Et cela commence par nous. Aujourd’hui, prends un domaine précis de ta vie, ton argent, tes relations ou ton travail, et dis lentement : « Seigneur, que ta volonté soit faite ici. » Cette prière humble est le début de grands changements.",
+        "mg": "Maro amintsika no manonona ny Vavaka nampianarin’ny Tompo isaky ny alahady, indraindray haingana loatra ka tsy henointsika intsony ny teny. Kanefa ity fehezanteny ity no fon’ny vavaka rehetra: « Ho tonga anie ny fanjakanao. Hatao anie ny sitraponao etỳ an-tany tahaka ny any an-danitra. » Ny mivavaka dia tsy hoe mampiditra an’Andriamanitra ao amin’ny drafitsika aloha, fa misokatra ho amin’ny drafiny. Any an-danitra, atao amim-pifaliana sy tsy misy fanoherana ny sitrapony; manasa antsika haniry toy izany koa etỳ an-tany i Jesosy: ao an-tokantranontsika, ao amin’ny biraontsika, ao amin’ny tanànantsika. Ary amintsika no manomboka izany. Anio, makà sehatra iray voafaritra amin’ny fiainanao, ny volanao, ny fifandraisanao na ny asanao, ary lazao moramora hoe: « Tompo ô, hatao anie ny sitraponao eto. » Io vavaka manetry tena io no fiandohan’ny fiovana lehibe."
+      },
+      "vavaka": {
+        "fr": "Père, que ton règne vienne dans ma vie ; je te remets mes projets et je te dis de tout cœur : que ta volonté soit faite. Amen.",
+        "mg": "Ray ô, ho tonga anie ny fanjakanao eo amin’ny fiainako; atolotro Anao ny drafitro, ary lazaiko amin’ny foko rehetra hoe: hatao anie ny sitraponao. Amena."
+      }
+    },
+    {
+      "date": "05-17",
+      "ref": {
+        "book": "MAT",
+        "chapter": 26,
+        "verseStart": 39
+      },
+      "title": {
+        "fr": "Non pas ce que je veux",
+        "mg": "Tsy ny sitrapoko"
+      },
+      "toriteny": {
+        "fr": "Au jardin de Gethsémané, Jésus est accablé. Il sait ce qui l’attend : la croix. Alors il prie avec une honnêteté bouleversante : « Mon Père, s’il est possible, que cette coupe s’éloigne de moi ! » Il ne cache pas son angoisse. Mais il ajoute aussitôt : « Toutefois, non pas ce que je veux, mais ce que tu veux. » Voilà la prière la plus difficile et la plus libératrice. Jésus nous montre qu’on peut dire à Dieu ce qu’on ressent vraiment, puis lui faire confiance pour la suite. Cette prière n’a pas évité la croix, mais elle a ouvert le chemin de la résurrection. Aujourd’hui, si une épreuve te fait peur, parle franchement au Père de ce que tu désires. Puis remets-lui la décision. Sa volonté, même quand elle nous dépasse, mène toujours à la vie.",
+        "mg": "Tao an-tsaha Getsemane, nalahelo mafy i Jesosy. Fantany izay miandry Azy: ny hazo fijaliana. Dia nivavaka tamin’ny fahatsorana mahagaga Izy: « Raiko ô, raha azo atao, dia aoka hesorina amiko ity kapoaka ity. » Tsy nafeniny ny alahelony. Kanefa nanampy avy hatrany Izy hoe: « nefa aoka tsy ny sitrapoko anie no hatao, fa ny Anao. » Io no vavaka sarotra indrindra sady manafaka indrindra. Asehon’i Jesosy fa afaka milaza amin’Andriamanitra izay tena tsapantsika isika, ary avy eo matoky Azy amin’izay manaraka. Tsy nanala ny hazo fijaliana izany vavaka izany, fa nanokatra ny lalan’ny fitsanganana tamin’ny maty. Anio, raha mampatahotra anao ny fitsapana iray, lazao mazava amin’ny Ray izay irinao. Avy eo, ankino Aminy ny fanapahan-kevitra. Ny sitrapony, na dia mihoatra ny fahalalantsika aza, dia mitarika ho amin’ny fiainana hatrany."
+      },
+      "vavaka": {
+        "fr": "Père, je te dis franchement ce que je désire, mais je te fais confiance : non pas ce que je veux, mais ce que tu veux. Amen.",
+        "mg": "Ray ô, lazaiko Aminao amim-pahatsorana izay irin’ny foko, nefa matoky Anao aho: aoka tsy ny sitrapoko no hatao, fa ny Anao. Amena."
+      }
+    },
+    {
+      "date": "05-18",
+      "ref": {
+        "book": "1JO",
+        "chapter": 5,
+        "verseStart": 14
+      },
+      "title": {
+        "fr": "L’assurance d’être écouté",
+        "mg": "Ny fahasahiana ananantsika"
+      },
+      "toriteny": {
+        "fr": "Quand un enfant demande à son père de l’aider à faire ses devoirs, il sait que la réponse sera oui : cette demande correspond au désir du père. Jean nous donne une clé semblable : « si nous demandons quelque chose selon sa volonté, il nous écoute ». Prier selon la volonté de Dieu, ce n’est pas deviner un mystère caché. Sa volonté est déjà révélée dans la Bible : que nous grandissions dans l’amour, que nous pardonnions, que nous vivions saintement, que d’autres connaissent Jésus. Quand nous prions pour cela, nous pouvons être certains d’être entendus. Aujourd’hui, ouvre ta Bible et choisis une promesse ou un commandement. Transforme-le en prière : « Seigneur, rends-moi patient », « aide-moi à pardonner ». Prier avec la Parole, c’est prier avec assurance.",
+        "mg": "Rehefa mangataka ny rainy hanampy azy amin’ny lesony ny zaza iray, fantany fa « eny » no valiny: mifanaraka amin’ny fanirian’ny ray izany fangatahana izany. Manome fanalahidy mitovy amin’izany i Jaona: « Raha mangataka zavatra araka ny sitrapony isika, dia mihaino antsika Izy. » Ny mivavaka araka ny sitrapon’Andriamanitra dia tsy fanaovana vinavina zava-miafina. Efa naseho ao amin’ny Baiboly ny sitrapony: ny hitomboantsika amin’ny fitiavana, ny hamelantsika heloka, ny hiainantsika amin’ny fahamasinana, ny hahafantaran’ny hafa an’i Jesosy. Rehefa mivavaka ho amin’izany isika, dia azo antoka fa henoina. Anio, sokafy ny Baibolinao ary misafidiana teny fikasana na didy iray. Avadiho ho vavaka izany: « Tompo ô, ataovy mahari-po aho », « ampio aho hamela heloka ». Ny mivavaka amin’ny Teny dia mivavaka amim-pahasahiana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, apprends-moi à prier avec ta Parole et selon ta volonté, afin que je m’approche de toi avec l’assurance d’être écouté. Amen.",
+        "mg": "Tompo ô, ampianaro aho hivavaka amin’ny Teninao sy araka ny sitraponao, mba hanatonako Anao amim-pahasahiana fa henoinao aho. Amena."
+      }
+    },
+    {
+      "date": "05-19",
+      "ref": {
+        "book": "JOH",
+        "chapter": 15,
+        "verseStart": 7
+      },
+      "title": {
+        "fr": "Demeurer pour bien demander",
+        "mg": "Miray aminy vao mangataka"
+      },
+      "toriteny": {
+        "fr": "Un sarment de vigne ne produit rien s’il est coupé du cep. Mais attaché à lui, il reçoit la sève et porte du fruit. Jésus emploie cette image avant de faire une promesse étonnante : « Si vous demeurez en moi, et que mes paroles demeurent en vous, demandez ce que vous voudrez, et cela vous sera accordé. » Ce n’est pas un chèque en blanc pour nos caprices. C’est le fruit d’une relation : quand nous restons unis à Jésus et que sa Parole habite notre cœur, nos désirs changent peu à peu. Nous commençons à vouloir ce qu’il veut, et nos prières s’accordent à son cœur. Aujourd’hui, avant de demander, demeure : lis lentement quelques versets et laisse-les descendre en toi. Plus tu demeures en lui, plus tes prières portent du fruit.",
+        "mg": "Tsy mamoa ny sampan’ny voaloboka raha tapaka amin’ny fotony. Fa raha miraikitra aminy kosa, dia mahazo ranony avy amin’ny fotony izy ka mamoa. Io sary io no nampiasain’i Jesosy talohan’ny nanomezany teny fikasana mahagaga: « Raha miray amiko ianareo, ka mitoetra ao anatinareo ny teniko, dia angataho izay tianareo na inona na inona, fa ho tonga aminareo izany. » Tsy fahazoan-dalana hanatanteraka ny filantsika izany. Vokatry ny fifandraisana kosa: rehefa miray amin’i Jesosy isika ary mitoetra ao am-pontsika ny Teniny, dia miova tsikelikely ny faniriantsika. Manomboka maniry izay tiany isika, ary mifanaraka amin’ny fony ny vavaka ataontsika. Anio, alohan’ny hangatahanao, mitoera aloha: vakio moramora andininy vitsivitsy ary avelao hiditra lalina ao anatinao izany. Arakaraka ny itoeranao ao Aminy no hamoan’ny vavakao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, garde-moi uni à toi et que ta Parole demeure en moi, afin que mes désirs et mes prières s’accordent à ton cœur. Amen.",
+        "mg": "Jesosy ô, ataovy miray Aminao hatrany aho, ary aoka hitoetra ato anatiko ny Teninao, mba hifanaraka amin’ny fonao ny faniriako sy ny vavako. Amena."
+      }
+    },
+    {
+      "date": "05-20",
+      "ref": {
+        "book": "ROM",
+        "chapter": 8,
+        "verseStart": 26
+      },
+      "title": {
+        "fr": "Quand je ne sais pas prier",
+        "mg": "Rehefa tsy haiko ny mivavaka"
+      },
+      "toriteny": {
+        "fr": "Il y a des jours où les mots ne viennent pas. Le deuil, la maladie d’un proche, une déception profonde : on s’assoit pour prier et l’on reste muet, le cœur serré. Paul nous console : « l’Esprit nous aide dans notre faiblesse, car nous ne savons pas ce qu’il nous convient de demander dans nos prières. Mais l’Esprit lui-même intercède par des soupirs inexprimables. » Quelle bonne nouvelle ! Notre prière ne dépend pas de notre éloquence. Quand nous sommes trop faibles pour parler, le Saint-Esprit prie en nous et pour nous, selon la volonté de Dieu. Un soupir, des larmes, un simple « Seigneur… » deviennent alors une vraie prière. Aujourd’hui, si tu ne sais pas quoi dire, reste simplement devant Dieu et laisse l’Esprit prier en toi. Tu n’es jamais seul dans ta prière.",
+        "mg": "Misy andro tsy ahitantsika teny. Ny fisaonana, ny aretin’ny havana, ny fahadisoam-panantenana lalina: mipetraka hivavaka isika nefa mangina fotsiny, tery ny fo. Mampionona antsika i Paoly: « ny Fanahy no mamonjy ny fahalementsika: fa tsy fantatsika izay vavaka tokony hataontsika; fa ny Fanahy no mifona amin’ny fitarainana tsy azo tononina. » Vaovao mahafaly izany! Tsy miankina amin’ny fahaizantsika miteny ny vavaka. Rehefa reraka loatra hiteny isika, ny Fanahy Masina no mivavaka ao anatintsika sy ho antsika, araka ny sitrapon’Andriamanitra. Fisentoana, ranomaso, na « Tompo ô… » tsotra fotsiny, dia tonga vavaka tena izy. Anio, raha tsy fantatrao izay holazaina, mijanòna fotsiny eo anatrehan’Andriamanitra ary avelao hivavaka ao anatinao ny Fanahy. Tsy irery mihitsy ianao amin’ny vavakao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand les mots me manquent, que ton Esprit prie en moi selon ta volonté et transforme mes soupirs en prière. Amen.",
+        "mg": "Tompo ô, rehefa tsy mahita teny aho, aoka ny Fanahinao no hivavaka ato anatiko araka ny sitraponao, ka hovany ho vavaka ny fisentoako. Amena."
+      }
+    },
+    {
+      "date": "05-21",
+      "ref": {
+        "book": "1KI",
+        "chapter": 3,
+        "verseStart": 9,
+        "verseEnd": 10
+      },
+      "title": {
+        "fr": "Une demande qui plaît au Seigneur",
+        "mg": "Fangatahana sitraky ny Tompo"
+      },
+      "toriteny": {
+        "fr": "Si Dieu te disait cette nuit : « Demande ce que tu veux », que répondrais-tu ? C’est ce qui arrive au jeune roi Salomon. Il aurait pu réclamer la richesse, une longue vie ou la victoire sur ses ennemis. Il demande plutôt : « Accorde donc à ton serviteur un cœur intelligent… pour discerner le bien du mal ». Et le texte précise : « Cette demande de Salomon plut au Seigneur. » Une prière plaît à Dieu quand elle cherche d’abord sa volonté et le bien des autres. Salomon pensait à son peuple, pas à son confort. Aujourd’hui, regarde tes prières : sont-elles seulement centrées sur toi ? Demande à Dieu la sagesse pour ta famille, ton travail, tes responsabilités. Une telle demande réjouit le cœur du Père.",
+        "mg": "Raha nilaza taminao Andriamanitra anio alina hoe: « Angataho izay tianao », inona no ho valinao? Izany no niseho tamin’i Solomona mpanjaka tanora. Afaka nangataka harena izy, na ela velona, na fandresena ny fahavalony. Fa izao kosa no nangatahany: « Koa omeo ahy mpanomponao saina malady… hahaizako manavaka ny soa sy ny ratsy. » Ary hoy ny Soratra: « sitraky ny Tompo ny nangatahan’ i Solomona izany zavatra izany. » Ankasitrahan’Andriamanitra ny vavaka rehefa mitady aloha ny sitrapony sy izay mahasoa ny hafa. Ny vahoakany no noeritreretin’i Solomona, fa tsy ny fiadanany manokana. Anio, diniho ny vavakao: momba ny tenanao ihany ve? Mangataha fahendrena amin’Andriamanitra ho an’ny fianakavianao, ny asanao, ary ny andraikitrao. Mahafaly ny fon’ny Ray izany fangatahana izany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, comme Salomon, je te demande un cœur sage pour discerner le bien du mal ; que mes prières te plaisent et servent les autres. Amen.",
+        "mg": "Tompo ô, toa an’i Solomona, mangataka saina malady aho hahaizako manavaka ny soa sy ny ratsy; aoka ho sitrakao ny vavako ary hahasoa ny hafa. Amena."
+      }
+    },
+    {
+      "date": "05-22",
+      "ref": {
+        "book": "MAT",
+        "chapter": 11,
+        "verseStart": 25
+      },
+      "title": {
+        "fr": "Jésus loue son Père",
+        "mg": "Midera ny Ray i Jesosy"
+      },
+      "toriteny": {
+        "fr": "Les enfants de l’école du dimanche chantent de tout leur cœur, sans se soucier de bien paraître. Un jour, Jésus lui-même s’arrête pour louer son Père : « Je te loue, Père, Seigneur du ciel et de la terre, de ce que tu as caché ces choses aux sages et aux intelligents, et de ce que tu les as révélées aux enfants. » Jésus remercie Dieu pour sa manière d’agir : il se révèle aux cœurs humbles, à ceux qui reçoivent comme des enfants. La louange n’est pas réservée aux jours faciles ; elle naît d’un regard émerveillé sur ce que Dieu fait. Aujourd’hui, commence ta prière sans rien demander. Nomme trois choses que Dieu t’a fait comprendre ou vivre récemment, et dis-lui merci, avec un cœur d’enfant. La louange ouvre la porte de sa présence.",
+        "mg": "Mihira amin’ny fony rehetra ny ankizy ao amin’ny sekoly alahady, tsy miahiahy ny amin’ny fisehoany. Tsotra sy marina ny fiderany. Indray andro, i Jesosy mihitsy no nijanona nidera ny Rainy: « Midera Anao Aho, Raiko, Tompon’ny lanitra sy ny tany, fa nafeninao tamin’ny hendry sy ny manan-tsaina izany zavatra izany ka nasehonao tamin’ny zaza madinika. » Nisaotra an’Andriamanitra noho ny fomba fiasany i Jesosy: miseho amin’ny fo manetry tena Izy, amin’izay mandray toy ny zaza madinika. Tsy natokana ho an’ny andro mora ihany ny fiderana; avy amin’ny fijery feno fahagagana ny asan’Andriamanitra izy. Anio, atombohy ny vavakao nefa aza mangataka na inona na inona. Tononinao ny zavatra telo nampahafantarin’Andriamanitra anao na niainanao vao haingana, ary misaora Azy amin’ny fon-jaza. Manokatra ny varavarana mankeo anatrehany ny fiderana."
+      },
+      "vavaka": {
+        "fr": "Père, Seigneur du ciel et de la terre, je te loue pour ce que tu révèles aux humbles ; donne-moi un cœur d’enfant qui sait te dire merci. Amen.",
+        "mg": "Ray ô, Tompon’ny lanitra sy ny tany, midera Anao aho noho izay asehonao amin’ny manetry tena; omeo fon-jaza mahay misaotra Anao aho. Amena."
+      }
+    },
+    {
+      "date": "05-23",
+      "ref": {
+        "book": "JAM",
+        "chapter": 5,
+        "verseStart": 16
+      },
+      "title": {
+        "fr": "Prier les uns pour les autres",
+        "mg": "Mifampivavaha"
+      },
+      "toriteny": {
+        "fr": "Chez nous, quand quelqu’un du village est malade, on va le visiter, on apporte un peu de riz, on reste à ses côtés : c’est le fihavanana. Jacques invite l’Église à aller plus loin : « priez les uns pour les autres, afin que vous soyez guéris. La prière fervente du juste a une grande efficace. » Intercéder, c’est porter devant Dieu ceux que nous aimons, comme les amis qui ont descendu le paralysé par le toit jusqu’aux pieds de Jésus. Et cette prière n’est pas faible : elle a une grande puissance, non à cause de nous, mais parce que Dieu se plaît à l’exaucer. Cette semaine, nous apprenons à intercéder. Aujourd’hui, écris le nom de trois personnes qui souffrent et prie pour elles avec ferveur. Puis envoie-leur un message : « J’ai prié pour toi. »",
+        "mg": "Amin’ny fomba malagasy, rehefa marary ny olona iray ao an-tanàna, dia mamangy azy isika, mitondra vary kely, mipetraka eo anilany: izany no fihavanana. Manasa ny fiangonana handroso lavitra kokoa i Jakoba: « mifampivavaha, mba ho sitrana ianareo. Ny fiàsan’ny fivavaky ny marina dia mahery indrindra. » Ny mifona ho an’ny hafa dia mitondra eo anatrehan’Andriamanitra ireo olon-tiantsika, toy ireo sakaiza nampidina ilay malemy avy teo amin’ny tafon-trano ho eo anoloan’i Jesosy. Ary tsy malemy io vavaka io: mahery indrindra izy, tsy noho isika, fa satria faly mihaino azy Andriamanitra. Amin’ity herinandro ity, hianatra hifona ho an’ny hafa isika. Anio, soraty ny anaran’olona telo mijaly ary mivavaha ho azy amim-pahazotoana. Avy eo, andefaso hafatra izy ireo hoe: « Nivavaka ho anao aho. »"
+      },
+      "vavaka": {
+        "fr": "Seigneur, je te présente ceux qui souffrent autour de moi ; rends ma prière fervente et fais de moi un ami fidèle qui intercède pour les autres. Amen.",
+        "mg": "Tompo ô, atolotro Anao ireo mijaly manodidina ahy; ataovy mafana ny vavako, ary ataovy sakaiza mahatoky mifona ho an’ny hafa aho. Amena."
+      }
+    },
+    {
+      "date": "05-24",
+      "ref": {
+        "book": "ISA",
+        "chapter": 54,
+        "verseStart": 13,
+        "cut": {
+          "mg": {
+            "from": "ny zanakao rehetra"
+          }
+        }
+      },
+      "title": {
+        "fr": "Des enfants enseignés par Dieu",
+        "mg": "Zanaka nampianarin’i Jehovah"
+      },
+      "toriteny": {
+        "fr": "Le soir, une grand-mère pose la main sur la tête de chacun de ses petits-enfants et murmure une bénédiction. Elle ne sait pas ce que la vie leur réserve, mais elle sait à qui elle les confie. Par le prophète Ésaïe, Dieu fait une promesse magnifique : « Tous tes fils seront disciples de l’Éternel, Et grande sera la prospérité de tes fils. » Nos enfants ne sont pas seulement instruits par nous : Dieu lui-même s’engage à les enseigner et à leur donner sa paix. Notre prière pour eux peut donc être confiante, car elle s’appuie sur sa parole. Parent, grand-parent, oncle, tante ou aîné, tu peux porter devant le Seigneur les enfants de ta famille. Prends un moment aujourd’hui pour prononcer le nom de chacun. Ce que Dieu commence dans leur cœur, il le fera grandir.",
+        "mg": "Amin’ny hariva, mametraka ny tanany eo an-dohan’ny zafikeliny tsirairay ny renibe iray, ary mitso-drano azy moramora. Tsy fantany izay hiainan’izy ireo any aoriana, nefa fantany hoe iza no ankinany azy. Tamin’ny alalan’i Isaia mpaminany, nanome fampanantenana mahafinaritra Andriamanitra: « Ny zanakao rehetra dia ho samy efa nampianarin’ i Jehovah, ka dia ho be ny fiadanan’ ny zanakao. » Tsy isika ihany no mampianatra ny zanatsika: Andriamanitra mihitsy no manolo-tena hampianatra azy sy hanome azy ny fiadanany. Koa afaka ho feno fitokisana ny vavaka ataontsika ho azy, satria miorina amin’ny teniny izany. Na ray aman-dreny, na raibe sy renibe, na dadatoa, na nenitoa, na zokiolona ianao, afaka mitondra eo anatrehan’ny Tompo ny ankizy ao amin’ny fianakavianao. Manokàna fotoana kely anio hanononana ny anaran’izy ireo tsirairay. Izay atombok’Andriamanitra ao am-pon’izy ireo dia hampitomboiny."
+      },
+      "vavaka": {
+        "fr": "Père, je te confie aujourd’hui chaque enfant de ma famille ; enseigne-les toi-même, garde-les dans ta paix et attire leur cœur vers toi. Amen.",
+        "mg": "Ray ô, ankiniko Aminao anio ny ankizy tsirairay ao amin’ny fianakaviako; Ianao mihitsy no hampianatra azy, arovy ao amin’ny fiadananao izy, ary taomy ho Aminao ny fony. Amena."
+      }
+    },
+    {
+      "date": "05-25",
+      "ref": {
+        "book": "ACT",
+        "chapter": 12,
+        "verseStart": 5
+      },
+      "title": {
+        "fr": "Une Église qui ne cesse de prier",
+        "mg": "Fiangonana tsy mitsahatra mangataka"
+      },
+      "toriteny": {
+        "fr": "Pierre est en prison, gardé par seize soldats, et le roi Hérode a déjà fait mourir Jacques. Humainement, tout est perdu. Mais le verset dit : « Pierre donc était gardé dans la prison ; et l’Église ne cessait d’adresser pour lui des prières à Dieu. » Deux forces s’opposent : les chaînes du roi et la prière de l’Église. La suite du récit montre qui l’emporte : un ange vient libérer Pierre pendant la nuit. Notre Église a aussi besoin de cette prière : pour ses pasteurs, ses jeunes, ses malades, pour ceux qui sont découragés ou persécutés. Il est facile de critiquer l’Église ; il est plus fécond de prier pour elle. Aujourd’hui, prie nommément pour ton pasteur et pour un membre de ta paroisse en difficulté. Une Église qui prie voit des portes de prison s’ouvrir.",
+        "mg": "Nogadraina i Petera, nambenan’ny miaramila enina ambin’ny folo, ary efa nampamono an’i Jakoba i Heroda mpanjaka. Raha ny fijerin’olombelona, tapitra ny fanantenana. Nefa hoy ny Soratra: « Ary Petera nambenana tao an-tranomaizina; ary ny fiangonana nahery nangataka tamin’Andriamanitra ho azy. » Hery roa no nifanandrina: ny gadran’ny mpanjaka sy ny vavaky ny fiangonana. Asehon’ny tohin’ny tantara hoe iza no nandresy: nisy anjely tonga nanafaka an’i Petera tamin’ny alina. Mila izany vavaka izany koa ny fiangonantsika: ho an’ny mpitandrina, ny tanora, ny marary, ho an’izay kivy na enjehina. Mora ny manakiana ny fiangonana; mamoa kokoa kosa ny mivavaka ho azy. Anio, mivavaha amin’ny anarany ho an’ny mpitandrinao sy ho an’ny mpiangona iray sahirana. Ny fiangonana mivavaka dia mahita varavaran-tranomaizina misokatra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, bénis ton Église, ses pasteurs, ses jeunes et ses malades ; fais de nous une communauté qui ne cesse jamais de prier les uns pour les autres. Amen.",
+        "mg": "Tompo ô, tahio ny fiangonanao, ny mpitandrina, ny tanora ary ny marary; ataovy fiangonana tsy mitsahatra mifampivavaka mandrakariva izahay. Amena."
+      }
+    },
+    {
+      "date": "05-26",
+      "ref": {
+        "book": "1TI",
+        "chapter": 2,
+        "verseStart": 1,
+        "verseEnd": 2
+      },
+      "title": {
+        "fr": "Prier pour ceux qui dirigent",
+        "mg": "Mivavaka ho an’ny mpitondra"
+      },
+      "toriteny": {
+        "fr": "Il est facile de commenter les nouvelles du pays autour d’un café ou dans le taxi-be, et de se plaindre de ceux qui gouvernent. Paul propose autre chose, « avant toutes choses » : faire « des prières, des supplications, des requêtes, des actions de grâces, pour tous les hommes, pour les rois et pour tous ceux qui sont élevés en dignité ». Pourquoi ? « Afin que nous menions une vie paisible et tranquille. » Le chrétien n’est pas spectateur de la vie de sa nation : par la prière, il y participe. Prier pour les dirigeants, ce n’est pas approuver tout ce qu’ils font, c’est demander à Dieu de leur donner sagesse, justice et intégrité. Aujourd’hui, prie pour les autorités de Madagascar, de ta région et de ta commune. Ta prière contribue à la paix de ton pays.",
+        "mg": "Mora ny miresaka ny vaovaon’ny firenena rehefa misotro kafe na ao anaty taxi-be, ary mitaraina momba ny mpitondra. Zavatra hafa no atolotr’i Paoly « voalohany indrindra »: ny hanaovana « fangatahana, fivavahana, fifonana, fisaorana, ho an’ny olona rehetra, ho an’ny mpanjaka mbamin’izay rehetra manana fahefana ». Nahoana? « Mba hiainantsika miadana sy mandry fahizay. » Tsy mpijery fotsiny ny fiainan’ny fireneny ny Kristiana: amin’ny alalan’ny vavaka dia mandray anjara amin’izany izy. Ny mivavaka ho an’ny mpitondra dia tsy midika hoe manaiky ny zavatra rehetra ataony, fa mangataka amin’Andriamanitra mba hanome azy fahendrena, fahamarinana ary fahamendrehana. Anio, mivavaha ho an’ny manam-pahefana eto Madagasikara, ao amin’ny faritrao ary ao amin’ny kaominina misy anao. Mandray anjara amin’ny fiadanan’ny tanindrazanao ny vavakao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je te prie pour les dirigeants de Madagascar ; donne-leur sagesse, justice et intégrité, afin que notre peuple vive dans la paix. Amen.",
+        "mg": "Tompo ô, mivavaka ho an’ny mpitondra eto Madagasikara aho; omeo fahendrena, fahamarinana ary fahamendrehana izy ireo, mba hiaina amin’ny fiadanana ny vahoakanay. Amena."
+      }
+    },
+    {
+      "date": "05-27",
+      "ref": {
+        "book": "2CH",
+        "chapter": 7,
+        "verseStart": 14
+      },
+      "title": {
+        "fr": "Je guérirai son pays",
+        "mg": "Hahasitrana ny taniny Aho"
+      },
+      "toriteny": {
+        "fr": "Dans l’hymne national, nous chantons : « Tahionao ry Zanahary ’ty Nosin-drazanay ity », bénis, ô Dieu, cette île de nos ancêtres. C’est une prière ! Dieu a montré à Salomon comment elle est exaucée : « Si mon peuple sur qui est invoqué mon nom s’humilie, prie, et cherche ma face, et s’il se détourne de ses mauvaises voies, je l’exaucerai des cieux, je lui pardonnerai son péché, et je guérirai son pays. » Dieu parle à « mon peuple », à ceux qui portent son nom : le renouveau d’un pays commence chez des croyants qui s’humilient et prient. La promesse est triple : Dieu écoute, il pardonne, il guérit. Prends quelques minutes de silence pour chercher sa face, puis prie avec espérance pour ton fokontany et ton pays. Le Dieu de Salomon aime encore guérir les pays.",
+        "mg": "Ao amin’ny hiram-pirenena, mihira isika hoe: « Tahionao ry Zanahary ’ty Nosin-drazanay ity ». Vavaka izany! Nasehon’Andriamanitra tamin’i Solomona ny lalan’izany fitahiana izany: « Raha ny oloko izay nantsoina amin’ ny anarako ho avy hanetry tena ka hivavaka sy hitady ny tavako ary hiala amin’ ny ratsy fanaony, dia hihaino any an-danitra Aho ka hamela ny helony ary hahasitrana ny taniny. » « Ny oloko » no itenenan’Andriamanitra, dia ireo mitondra ny anarany: amin’ireo mpino manetry tena sy mivavaka no manomboka ny fanavaozana ny firenena. Ary telo ny fampanantenana: mihaino Andriamanitra, mamela heloka, manasitrana. Manokàna minitra vitsivitsy mangina hitadiavana ny tavany, ary avy eo mivavaha feno fanantenana ho an’ny fokontaninao sy ny firenenao. Andriamanitr’i Solomona dia mbola tia manasitrana tany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je m’humilie devant toi et je cherche ta face ce matin ; pardonne-nous, écoute notre prière et guéris notre pays, en commençant par mon cœur. Amen.",
+        "mg": "Tompo ô, manetry tena eo anatrehanao aho ary mitady ny tavanao amin’ity maraina ity; mamelà ny helokay, henoy ny vavakay, ary sitrano ny taninay, manomboka amin’ny foko. Amena."
+      }
+    },
+    {
+      "date": "05-28",
+      "ref": {
+        "book": "MAR",
+        "chapter": 1,
+        "verseStart": 35
+      },
+      "title": {
+        "fr": "Se lever avant le jour",
+        "mg": "Nifoha maraina alina"
+      },
+      "toriteny": {
+        "fr": "La veille au soir, toute la ville de Capernaüm se pressait à la porte : des malades à guérir, des foules à enseigner. Le lendemain, Jésus aurait pu dormir tard. Pourtant, « vers le matin, pendant qu’il faisait encore très sombre, il se leva, et sortit pour aller dans un lieu désert, où il pria ». Le Fils de Dieu lui-même avait besoin de silence et de tête-à-tête avec son Père. Plus sa mission était chargée, plus il prenait du temps pour prier. Notre époque est pleine de bruit : radio, téléphone, réseaux, conversations. Il devient difficile d’entendre Dieu. En cette fin de mois, nous apprenons à écouter. Aujourd’hui, cherche ton « lieu désert » : un coin calme, quelques minutes sans écran. Assieds-toi devant Dieu, sans hâte. C’est dans le silence que l’on reprend des forces.",
+        "mg": "Ny hariva teo aloha, nivory teo am-baravarana ny tanàna rehetra tao Kapernaomy: marary hositranina, vahoaka hampianarina. Ny ampitso, afaka natory ela i Jesosy. Nefa « nifoha maraina alina koa Izy, dia nivoaka nankany an-tany foana ka nivavaka tany ». Ny Zanak’Andriamanitra mihitsy aza nila fahanginana sy fotoana manokana niaraka tamin’ny Rainy. Arakaraka ny hamaroan’ny asany no nanokanany fotoana bebe kokoa hivavahana. Feno tabataba ny androntsika: radio, finday, tambajotra sosialy, resaka. Lasa sarotra ny handre an’Andriamanitra. Amin’ity faran’ny volana ity, hianatra hihaino isika. Anio, tadiavo ny « tany foana » ho anao: zoro mangina, minitra vitsivitsy tsy misy efijery. Mipetraha eo anatrehan’Andriamanitra, tsy maika. Ao amin’ny fahanginana no ahazoana hery vaovao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, comme Jésus, donne-moi de chercher chaque jour un lieu de silence pour être seul avec toi et reprendre des forces. Amen.",
+        "mg": "Tompo ô, toa an’i Jesosy, ampitadiavo toerana mangina isan’andro aho mba hiarahako irery Aminao sy handraisako hery vaovao. Amena."
+      }
+    },
+    {
+      "date": "05-29",
+      "ref": {
+        "book": "1KI",
+        "chapter": 19,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "Le murmure doux et léger",
+        "mg": "Feo nitsoka malemy"
+      },
+      "toriteny": {
+        "fr": "Élie est épuisé et découragé, caché dans une caverne. Dieu lui donne rendez-vous sur la montagne. Passe un vent violent, puis un tremblement de terre, puis un feu, mais l’Éternel n’était dans aucun d’eux. « Et après le feu, un murmure doux et léger. » C’est là que Dieu parle à son prophète. Nous attendons souvent que Dieu se manifeste de façon spectaculaire : un miracle, un signe éclatant. Mais il choisit fréquemment de parler doucement : une pensée de paix, un verset qui nous touche, la conscience qui nous reprend avec tendresse. Pour l’entendre, il faut faire taire le vacarme intérieur. Aujourd’hui, après ta prière, ne pars pas tout de suite. Reste deux ou trois minutes en silence, attentif. Le Seigneur parle encore à ceux qui prennent le temps d’écouter son murmure.",
+        "mg": "Reraka sy kivy i Elia, niery tao anaty zohy. Nanendry fotoana hihaonana aminy teny an-tendrombohitra Andriamanitra. Nandalo ny rivotra mahery, avy eo ny horohorontany, avy eo ny afo, nefa tsy tao amin’ireo Jehovah. « Ary manarakaraka ny afo nisy feo nitsoka malemy. » Teo no niresahan’Andriamanitra tamin’ny mpaminaniny. Matetika isika miandry an’Andriamanitra hiseho amin’ny fomba mahagaga: fahagagana, famantarana miharihary. Kanefa matetika Izy no misafidy ny hiteny moramora: eritreritra feno fiadanana, andininy iray mikasika ny fo, feon’ny fieritreretana mananatra antsika amim-pitiavana. Mba handrenesana Azy, dia tsy maintsy ampanginina ny tabataba ao anatintsika. Anio, rehefa vita ny vavakao, aza miala avy hatrany. Mijanòna mangina roa na telo minitra, mihaino tsara. Mbola miteny amin’izay manokana fotoana hihaino ny feony malemy ny Tompo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, apaise le bruit en moi et ouvre mon oreille à ton murmure doux et léger, pour que j’entende ta voix aujourd’hui. Amen.",
+        "mg": "Tompo ô, ampanginò ny tabataba ato anatiko ary sokafy ny sofiko handre ny feonao malemy, mba ho reko anio ny teninao. Amena."
+      }
+    },
+    {
+      "date": "05-30",
+      "ref": {
+        "book": "1SA",
+        "chapter": 3,
+        "verseStart": 10
+      },
+      "title": {
+        "fr": "Parle, ton serviteur écoute",
+        "mg": "Mitenena, fa mihaino ny mpanomponao"
+      },
+      "toriteny": {
+        "fr": "Le jeune Samuel dort dans le temple quand il entend son nom. Trois fois, il court vers le prêtre Éli, croyant que c’est lui qui l’appelle. Alors Éli comprend et lui apprend la bonne réponse. La quatrième fois, « l’Éternel vint et se présenta, et il appela… Et Samuel répondit : Parle, car ton serviteur écoute. » Souvent, nos prières disent l’inverse : « Écoute, Seigneur, car ton serviteur parle ! » Nous parlons beaucoup, mais écoutons peu. La prière qui change tout est un dialogue où Dieu a aussi la parole. Samuel, si jeune, a appris à écouter, et cela a transformé sa vie et son peuple. Aujourd’hui, ouvre ta Bible avec cette phrase sur les lèvres : « Parle, Seigneur, ton serviteur écoute. » Puis lis lentement, prêt à obéir. Dieu aime parler à ceux qui veulent l’entendre.",
+        "mg": "Matory tao amin’ny tempoly i Samoela zatovo, dia nandre ny anarany nantsoina. Intelo izy no nihazakazaka nankany amin’i Ely mpisorona, nihevitra fa izy no niantso. Dia azon’i Ely ny zava-nitranga, ka nampianariny ny valiny tokony homeny. Tamin’ny fanefany, « avy Jehovah, dia nitsangana ka niantso… Dia namaly Samoela hoe: Mitenena, fa mihaino ny mpanomponao. » Matetika ny vavaka ataontsika dia mifamadika amin’izany: « Mihainoa, Tompo ô, fa miteny ny mpanomponao! » Miteny be isika, nefa mihaino kely. Ny vavaka manova ny zava-drehetra dia fifampiresahana izay ahazoan’Andriamanitra miteny koa. Mbola tanora i Samoela, nefa nianatra nihaino; nanova ny fiainany sy ny an’ny fireneny izany. Anio, sokafy ny Baibolinao ary lazao amin’ny molotrao hoe: « Mitenena, Tompo ô, fa mihaino ny mpanomponao. » Avy eo vakio moramora, vonona hankatò. Tia miteny amin’izay te-handre Azy Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, parle, car ton serviteur écoute ; donne-moi un cœur attentif à ta Parole, humble et prompt à t’obéir dans tout ce que tu me demandes. Amen.",
+        "mg": "Tompo ô, mitenena, fa mihaino ny mpanomponao; omeo fo mihaino tsara ny Teninao aho, fo manetry tena sy vonona hankatò izay rehetra angatahinao amiko. Amena."
+      }
+    },
+    {
+      "date": "05-31",
+      "ref": {
+        "book": "PSA",
+        "chapter": 46,
+        "verseStart": 11
+      },
+      "title": {
+        "fr": "Arrêtez, et sachez",
+        "mg": "Mitsahara, ka aoka ho fantatrareo"
+      },
+      "toriteny": {
+        "fr": "À la fin de ce mois consacré à la prière, Dieu nous laisse une dernière invitation : « Arrêtez, et sachez que je suis Dieu ». Arrêter de courir, de s’agiter, de vouloir tout régler par nos propres forces. Le psaume parle de nations en tumulte et de terre qui tremble ; au milieu de tout cela, Dieu demande à son peuple de faire silence pour reconnaître qui il est. La prière qui change tout n’est pas seulement une liste de demandes ; c’est une rencontre avec le Dieu souverain, qui domine sur la terre. Quand nous savons vraiment qu’il est Dieu, nos peurs reprennent leur juste taille. Aujourd’hui, arrête-toi quelques instants. Respire. Répète lentement : « Tu es Dieu. » Puis repars dans ta journée, en paix. Celui qui sait s’arrêter devant Dieu peut avancer avec confiance.",
+        "mg": "Amin’ny faran’ity volana nanokanantsika ho an’ny vavaka ity, dia manome antsika fanasana farany Andriamanitra: « Mitsahara, ka aoka ho fantatrareo fa Izaho no Andriamanitra. » Mitsahara amin’ny fihazakazahana, amin’ny fikorontanana, amin’ny fikasana hamaha ny zavatra rehetra amin’ny herintsika. Firenena mikorontana sy tany mihorohoro no resahin’ny salamo; eo afovoan’izany rehetra izany, mangataka ny olony hangina Andriamanitra mba hahafantatra hoe iza Izy. Ny vavaka manova ny zava-drehetra dia tsy lisitry ny fangatahana fotsiny; fihaonana amin’Andriamanitra Tompon’ny tany izy. Rehefa tena fantatsika fa Izy no Andriamanitra, dia miverina amin’ny habeny marina ny tahotsika. Anio, mijanòna kely. Miainà lalina. Lazao moramora hoe: « Ianao no Andriamanitra. » Avy eo tohizo amin’ny fiadanana ny andronao. Izay mahay mitsahatra eo anatrehan’Andriamanitra dia afaka mandroso amim-pitokiana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, apprends-moi à m’arrêter devant toi et à reconnaître que tu es Dieu ; que la prière continue de tout changer en moi. Amen.",
+        "mg": "Tompo ô, ampianaro aho hitsahatra eo anatrehanao sy hahafantatra fa Ianao no Andriamanitra; aoka ny vavaka hanova ny zava-drehetra ato anatiko hatrany. Amena."
+      }
+    }
+  ]
+}

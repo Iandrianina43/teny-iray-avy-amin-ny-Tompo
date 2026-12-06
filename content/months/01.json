@@ -1,0 +1,641 @@
+{
+  "month": 1,
+  "theme": {
+    "fr": "Un nouveau départ avec Dieu",
+    "mg": "Fiandohana vaovao miaraka amin’Andriamanitra"
+  },
+  "days": [
+    {
+      "date": "01-01",
+      "ref": {
+        "book": "EPH",
+        "chapter": 5,
+        "verseStart": 10
+      },
+      "title": {
+        "fr": "Chercher ce qui plaît au Seigneur",
+        "mg": "Mamantatra izay ankasitrahan’ny Tompo"
+      },
+      "toriteny": {
+        "fr": "Le premier matin de l’année, beaucoup de familles malgaches se rassemblent : on se souhaite une bonne année, on partage le repas, on fait des projets. Chacun se demande : que vais-je faire de cette nouvelle année ? Paul nous propose une question plus belle encore : « Examinez ce qui est agréable au Seigneur. » Voilà le fil de ce livre et de chaque jour qui vient. L’essentiel n’est pas de réussir, d’impressionner ou de plaire aux autres, mais de chercher ce qui réjouit le cœur de Dieu. Cela demande de l’attention : lire sa Parole, écouter son Esprit, regarder nos choix à sa lumière. Aujourd’hui, avant d’écrire tes résolutions, pose cette question simple : « Seigneur, qu’est-ce qui te ferait plaisir dans ma vie cette année ? » Commence l’année avec ce désir, et Dieu lui-même te guidera pas à pas.",
+        "mg": "Amin’ny maraina voalohany amin’ny taona, mivory ny fianakaviana malagasy maro: mifampiarahaba hoe « Tratry ny taona! », miara-misakafo, manao drafitra. Samy manontany tena ny tsirairay hoe: inona no hataoko amin’ity taona vaovao ity? Fanontaniana tsara kokoa aza no atolotr’i Paoly: « mamantatra izay ankasitrahan’ny Tompo. » Izany no tadin’ity boky ity sy ny andro tsirairay ho avy. Tsy ny hahomby, na ny hahagaga ny olona, na ny hahafaly azy no tena zava-dehibe, fa ny mitady izay mahafaly ny fon’Andriamanitra. Mitaky fifantohana izany: mamaky ny Teniny, mihaino ny Fanahy Masina, mandinika ny safidintsika amin’ny fahazavany. Anio, alohan’ny hanoratanao ny fanapahan-kevitrao, apetraho ity fanontaniana tsotra ity: « Tompo ô, inona no ho sitrakao amin’ny fiainako amin’ity taona ity? » Atombohy amin’izany faniriana izany ny taona, fa Andriamanitra mihitsy no hitarika anao dingana tsirairay."
+      },
+      "vavaka": {
+        "fr": "Seigneur, au seuil de cette nouvelle année, je te confie mon cœur et mes projets ; apprends-moi chaque jour à chercher ce qui te plaît. Amen.",
+        "mg": "Tompo ô, eto am-piandohan’ity taona vaovao ity dia atolotro Anao ny foko sy ny drafitro; ampianaro aho isan’andro hitady izay sitrakao. Amena."
+      }
+    },
+    {
+      "date": "01-02",
+      "ref": {
+        "book": "ISA",
+        "chapter": 43,
+        "verseStart": 18,
+        "verseEnd": 19
+      },
+      "title": {
+        "fr": "Dieu fait une chose nouvelle",
+        "mg": "Manao zava-baovao Andriamanitra"
+      },
+      "toriteny": {
+        "fr": "Après la saison sèche, quand tombent les premières pluies, les rizières reprennent vie : la terre craquelée devient verte en quelques semaines. Dieu aime faire renaître. Par Ésaïe, il dit à son peuple, encore marqué par l’exil : « Ne pensez plus aux événements passés… Voici, je vais faire une chose nouvelle. » Il promet un chemin dans le désert et des fleuves dans la solitude. Peut-être que l’année écoulée a laissé en toi des zones arides : une déception, un échec, une grande fatigue. Dieu ne te demande pas de faire comme si rien n’était arrivé, mais de ne pas y rester enfermé. Il est déjà à l’œuvre, sa nouveauté est « sur le point d’arriver ». Aujourd’hui, ouvre les yeux : remarque une petite chose nouvelle que Dieu fait autour de toi, et remercie-le. Le Dieu qui fait jaillir des fleuves peut aussi renouveler ta vie.",
+        "mg": "Rehefa lasa ny main-tany ka tonga ny orana voalohany, dia velona indray ny tanimbary: lasa maitso ao anatin’ny herinandro vitsivitsy ny tany nikatsoka. Tia mamelona indray Andriamanitra. Tamin’ny alalan’i Isaia no nitenenany tamin’ny vahoakany mbola voadonan’ny fahababoana: « Aza mahatsiaro ny lasa… Indro, Izaho efa hanao zava-baovao. » Mampanantena lalana any an-efitra sy ony any amin’ny tany karankaina Izy. Angamba nametraka faritra maina tao anatinao ny taona lasa: fahadisoam-panantenana, tsy fahombiazana, harerahana lalina. Tsy angatahin’Andriamanitra hanao toy ny hoe tsy nisy na inona na inona ianao, fa aza mijanona ho voahidy ao amin’izany. Efa miasa Izy, ary « efa miposaka » ny zava-baovao ataony. Anio, sokafy ny masonao: tsikaritro ny zavatra vaovao kely iray ataon’Andriamanitra manodidina anao, ary misaora Azy. Andriamanitra izay mampisy ony any an-efitra dia afaka manavao ny fiainanao koa."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je ne veux plus rester prisonnier du passé ; ouvre mes yeux pour voir la chose nouvelle que tu prépares pour moi cette année. Amen.",
+        "mg": "Tompo ô, tsy te hijanona ho babon’ny lasa intsony aho; ampahiratina ny masoko hahita ny zava-baovao omanao ho ahy amin’ity taona ity. Amena."
+      }
+    },
+    {
+      "date": "01-03",
+      "ref": {
+        "book": "2CO",
+        "chapter": 4,
+        "verseStart": 16
+      },
+      "title": {
+        "fr": "Renouvelé de jour en jour",
+        "mg": "Havaozina isan’andro"
+      },
+      "toriteny": {
+        "fr": "Les années passent et le miroir nous le rappelle : quelques cheveux blancs, un dos qui se fatigue plus vite, des forces qui diminuent. Au début d’une nouvelle année, on peut ressentir ce poids du temps. Paul, lui, avait connu les coups, les voyages épuisants, la prison. Pourtant il écrit : « Nous ne perdons pas courage. Et lors même que notre homme extérieur se détruit, notre homme intérieur se renouvelle de jour en jour. » Le corps s’use, mais Dieu travaille au-dedans, chaque jour, sans relâche. Sa grâce n’est pas une provision faite une fois pour toutes ; elle se renouvelle chaque matin. Hier, tu as peut-être été découragé ou fatigué. Aujourd’hui, Dieu veut te renouveler de l’intérieur. Commence ta journée en lui disant : « Seigneur, renouvelle-moi aujourd’hui. » Ne perds pas courage : ton Dieu n’a pas fini son œuvre en toi.",
+        "mg": "Mandalo ny taona ary ny fitaratra no mampahatsiahy izany antsika: volo fotsy vitsivitsy, lamosina mora reraka, hery mihena. Eto am-piandohan’ny taona vaovao, mety hahatsapa izany lanjan’ny fotoana izany isika. I Paoly kosa efa niaritra kapoka, dia nandreraka ary fonja. Kanefa hoy izy: « Ary tsy ketraka izahay; fa na dia mihalevona aza ny toetray ivelany, dia havaozina isan’andro isan’andro kosa ny toetray anatiny. » Mihalany ny vatana, fa miasa ao anatintsika isan’andro Andriamanitra, tsy mitsahatra. Tsy tahiry natao indray mandeha ny fahasoavany; havaozina isa-maraina izy. Angamba omaly ianao kivy na sasatra. Anio, te hanavao anao ao anatinao Andriamanitra. Atombohy amin’ity teny ity ny andronao: « Tompo ô, havaozy aho anio. » Aza ketraka: mbola tsy vitan’Andriamanitrao ny asany ao anatinao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, quand mes forces diminuent, renouvelle mon être intérieur ; donne-moi aujourd’hui un courage neuf pour te servir avec joie. Amen.",
+        "mg": "Tompo ô, rehefa mihena ny heriko, havaozy ny toetro anatiny; omeo herim-po vaovao aho anio hanompoako Anao amim-pifaliana. Amena."
+      }
+    },
+    {
+      "date": "01-04",
+      "ref": {
+        "book": "PSA",
+        "chapter": 90,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "Compter nos jours avec sagesse",
+        "mg": "Mahay manisa ny andro"
+      },
+      "toriteny": {
+        "fr": "Un nouveau calendrier vient d’être accroché au mur : plus de trois cents cases vides, chacune comme une page blanche. Moïse, à qui ce psaume est attribué, savait que la vie est courte, semblable à l’herbe qui fleurit le matin et se fane le soir. Alors il prie : « Enseigne-nous à bien compter nos jours, afin que nous appliquions notre cœur à la sagesse. » Compter ses jours, ce n’est pas vivre dans la peur ; c’est reconnaître que chaque jour est un cadeau à ne pas gaspiller. Combien d’heures perdues l’année dernière en disputes inutiles, devant les écrans ou dans l’inquiétude ? Aujourd’hui, regarde ton emploi du temps avec Dieu. Réserve un moment pour lui, un moment pour ta famille, un moment pour faire du bien à quelqu’un. Une vie sage se construit jour après jour, et Dieu est prêt à t’enseigner.",
+        "mg": "Vao nahantona teo amin’ny rindrina ny kalandrie vaovao: efitra banga maherin’ny telonjato, samy toy ny pejy fotsy. Fantatr’i Mosesy, izay heverina ho nanoratra ity salamo ity, fa fohy ny fiainana, toy ny ahitra maniry maraina ka malazo hariva. Koa nivavaka izy hoe: « Mampianara anay hanisa ny andronay, hahazoanay fo hendry. » Tsy fiainana amin’ny tahotra ny fanisana ny andro, fa fanekena fa fanomezana tsy tokony hosimbaina ny andro tsirairay. Ora firy no very foana tamin’ny taona lasa tamin’ny ady hevitra tsy misy dikany, teo anoloan’ny efijery, na tamin’ny fanahiana? Anio, diniho miaraka amin’Andriamanitra ny fandaharam-potoananao. Mitokàna fotoana ho Azy, fotoana ho an’ny fianakavianao, ary fotoana hanaovana soa amin’olona. Andro aman’andro no anorenana fiainana feno fahendrena, ary vonona hampianatra anao Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, apprends-moi à compter mes jours et à ne pas gaspiller le temps que tu me donnes ; donne-moi un cœur sage pour cette année. Amen.",
+        "mg": "Tompo ô, ampianaro hanisa ny androko aho ka tsy handany foana ny fotoana omenao ahy; omeo fo hendry aho amin’ity taona ity. Amena."
+      }
+    },
+    {
+      "date": "01-05",
+      "ref": {
+        "book": "ROM",
+        "chapter": 12,
+        "verseStart": 1
+      },
+      "title": {
+        "fr": "Toute ma vie offerte à Dieu",
+        "mg": "Fanatitra velona ho an’Andriamanitra"
+      },
+      "toriteny": {
+        "fr": "Dans nos villages, pour une grande fête, on apporte ce qu’on a de meilleur : le plus beau poulet, le riz de la meilleure récolte. On n’offre pas les restes. Paul nous exhorte, à cause des compassions de Dieu, à offrir nos corps « comme un sacrifice vivant, saint, agréable à Dieu ». Dieu ne veut pas seulement notre dimanche matin, mais toute notre vie : nos mains au travail, nos paroles à la maison, nos yeux devant l’écran, nos pieds sur les chemins. C’est cela, le vrai culte. Se consacrer à Dieu au début de l’année n’est pas l’émotion d’un jour, c’est un don qui se renouvelle. Aujourd’hui, prends un moment pour lui dire : « Mes mains, ma bouche, mon temps, mon argent t’appartiennent. » Puis vis ta journée comme une offrande. Une vie donnée à Dieu n’est jamais perdue.",
+        "mg": "Any ambanivohitra, rehefa misy fety lehibe, dia ny tsara indrindra no entina: ny akoho tsara indrindra, ny vary avy amin’ny vokatra tsara indrindra. Tsy ny sisa no atolotra. Mangataka amintsika i Paoly, noho ny famindram-pon’Andriamanitra, mba hanolotra ny tenantsika « ho fanatitra velona, masìna, sitrak’Andriamanitra ». Tsy ny alahady maraina ihany no tadiavin’Andriamanitra, fa ny fiainantsika manontolo: ny tanantsika any am-piasana, ny teny avoakantsika ao an-tokantrano, ny masontsika eo anoloan’ny efijery, ny tongotsika eny an-dalana. Izany no tena fanompoam-panahy. Tsy fientanentanana indray andro ny fanolorantena amin’Andriamanitra eto am-piandohan’ny taona, fa fanomezana havaozina isan’andro. Anio, makà fotoana hilazana Aminy hoe: « Anao ny tanako, ny vavako, ny fotoanako, ny volako. » Avy eo, iaino ho fanatitra ho Azy ny andronao. Tsy very mihitsy ny fiainana natolotra an’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, à cause de ta grande miséricorde, je t’offre aujourd’hui mon corps, mon temps et mes forces ; fais de toute ma vie une offrande qui te plaise. Amen.",
+        "mg": "Tompo ô, noho ny famindram-ponao lehibe dia atolotro Anao anio ny tenako, ny fotoanako ary ny heriko; ataovy fanatitra sitrakao ny fiainako manontolo. Amena."
+      }
+    },
+    {
+      "date": "01-06",
+      "ref": {
+        "book": "PRO",
+        "chapter": 16,
+        "verseStart": 3
+      },
+      "title": {
+        "fr": "Remettre ses projets à Dieu",
+        "mg": "Ankino amin’i Jehovah ny asanao"
+      },
+      "toriteny": {
+        "fr": "En janvier, chacun a ses projets : réussir un examen, agrandir un petit commerce, construire une maison, se marier, trouver du travail. Il est bon de faire des plans. Mais le livre des Proverbes nous donne une clé : « Recommande à l’Éternel tes œuvres, et tes projets réussiront. » Le mot hébreu évoque l’idée de « rouler » son fardeau sur Dieu, comme on décharge un lourd sac de riz sur une charrette. Recommander ses projets à Dieu, c’est les lui présenter, accepter qu’il les corrige, et travailler avec confiance plutôt qu’avec angoisse. Cela ne remplace pas l’effort, mais cela change l’esprit dans lequel on travaille. Aujourd’hui, écris tes trois projets principaux pour l’année et prie pour chacun d’eux. Demande à Dieu de les bénir ou de les réorienter. Ce qui est remis entre ses mains est en sécurité.",
+        "mg": "Amin’ny volana janoary, samy manana ny drafiny ny tsirairay: hahomby amin’ny fanadinana, hanitatra varotra madinika, hanorina trano, hanambady, hahita asa. Tsara ny manao drafitra. Saingy manome fanalahidy ny bokin’ny Ohabolana: « Ankino amin’i Jehovah ny asanao, dia ho lavorary izay kasainao. » Ny teny hebreo dia manondro ny fanakodiavana entana mavesatra ho eo amin’Andriamanitra, toy ny fampidinana gony vary mavesatra eo amin’ny sarety. Ny fanankinana ny drafitra amin’Andriamanitra dia midika hoe manolotra izany Aminy, manaiky raha Izy no hanitsy azy, ary miasa amim-pitokisana fa tsy amim-panahiana. Tsy manolo ny ezaka izany, fa manova ny toe-tsaina iasantsika. Anio, soraty ny drafitra lehibe telo ho anao amin’ity taona ity, ary vavaho tsirairay avy. Angataho Andriamanitra hitahy azy ireo na hanova ny lalan’izy ireo. Voaaro tsara izay zavatra apetraka eo an-tanany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je remets entre tes mains mes projets pour cette année ; bénis ce qui vient de toi, corrige ce qui doit l’être, et garde-moi de l’inquiétude. Amen.",
+        "mg": "Tompo ô, ankiniko eo an-tananao ny drafitro amin’ity taona ity; tahio izay avy Aminao, ahitsio izay tokony hahitsy, ary arovy amin’ny fanahiana aho. Amena."
+      }
+    },
+    {
+      "date": "01-07",
+      "ref": {
+        "book": "JOS",
+        "chapter": 3,
+        "verseStart": 5
+      },
+      "title": {
+        "fr": "Se préparer aux merveilles de Dieu",
+        "mg": "Manamasìna ny tena"
+      },
+      "toriteny": {
+        "fr": "La veille d’un grand jour, comme un mariage ou une rentrée scolaire, on se prépare : on repasse les vêtements, on range la maison, on se couche tôt. Israël se trouvait au bord du Jourdain, prêt à entrer dans la terre promise. Josué dit au peuple : « Sanctifiez-vous, car demain l’Éternel fera des prodiges au milieu de vous. » Avant le miracle, il y avait une préparation du cœur. Se sanctifier, c’est se mettre à part pour Dieu : renoncer à ce qui nous éloigne de lui, régler ce qui doit l’être, se rendre disponible. En ce début d’année, Dieu veut agir dans ta vie, ta famille, ton église. Es-tu prêt ? Aujourd’hui, identifie une chose à abandonner – une mauvaise habitude, une rancune, une compagnie nuisible – et remets-la à Dieu. Un cœur préparé verra les merveilles du Seigneur.",
+        "mg": "Ny andro alohan’ny andro lehibe iray, toy ny fanambadiana na ny fidirana an-tsekoly, dia miomana ny olona: manitsy akanjo, manadio trano, matory aloha. Teo amoron’i Jordana ny Isiraely, vonona hiditra ao amin’ny tany nampanantenaina. Hoy Josoa tamin’ny olona: « Manamasìna ny tenanareo: fa rahampitso dia hanao fahagagana eo aminareo Jehovah. » Talohan’ny fahagagana dia nisy fanomanana ny fo. Ny manamasìna ny tena dia ny manokana ny tena ho an’Andriamanitra: mahafoy izay mampanalavitra Azy, mandamina izay tokony halamina, ary manome toerana ho Azy. Eto am-piandohan’ity taona ity, te hiasa amin’ny fiainanao, ny fianakavianao ary ny fiangonanao Andriamanitra. Vonona ve ianao? Anio, fantaro zavatra iray tokony hafoinao — fahazarana ratsy, lolompo, na namana mitarika amin’ny ratsy — ka atolory an’Andriamanitra. Hahita ny fahagagan’ny Tompo ny fo efa voaomana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je veux me mettre à part pour toi ; purifie mon cœur de ce qui t’attriste et prépare-moi à voir tes merveilles cette année. Amen.",
+        "mg": "Tompo ô, te hanokana ny tenako ho Anao aho; diovy amin’izay mampalahelo Anao ny foko, ary omano aho hahita ny fahagaganao amin’ity taona ity. Amena."
+      }
+    },
+    {
+      "date": "01-08",
+      "ref": {
+        "book": "PHI",
+        "chapter": 3,
+        "verseStart": 13,
+        "verseEnd": 14
+      },
+      "title": {
+        "fr": "Oublier ce qui est derrière",
+        "mg": "Manadino izay ao aoriana"
+      },
+      "toriteny": {
+        "fr": "Un coureur qui regarde sans cesse derrière lui perd de la vitesse et risque de tomber. Pour avancer, il doit fixer la ligne d’arrivée. L’apôtre Paul avait un passé lourd : il avait persécuté l’Église. Il avait aussi des succès dont il aurait pu se vanter. Mais il écrit : « Je fais une chose : oubliant ce qui est en arrière et me portant vers ce qui est en avant, je cours vers le but. » Oublier ne veut pas dire nier ce qui s’est passé, mais refuser que le passé, bon ou mauvais, nous empêche de courir. Les regrets peuvent nous paralyser, les anciennes victoires peuvent nous endormir. Aujourd’hui, nomme devant Dieu ce qui te retient en arrière, et décide de le laisser à ses pieds. Lève les yeux vers Jésus : le prix de l’appel céleste est devant toi. Continue de courir !",
+        "mg": "Ny mpihazakazaka izay mitodika foana any aoriana dia mihena hafainganana ary mety ho lavo. Raha te handroso izy dia tsy maintsy mibanjina ny tsipika fiafarana. Nanana lasa mavesatra ny Apostoly Paoly: nanenjika ny fiangonana izy. Nanana fahombiazana azony nireharehana koa izy. Kanefa hoy izy: « zavatra iray loha no ataoko; manadino izay zavatra ao aoriana ka miezaka hanatratra izay zavatra eo aloha. » Tsy midika hoe mandà izay nitranga ny manadino, fa tsy mamela ny lasa, na tsara na ratsy, hanakana antsika tsy hihazakazaka. Mety hampitoetra antsika an-toerana ny nenina, ary mety hampatory antsika ny fandresena taloha. Anio, tononinao eo anatrehan’Andriamanitra izay mitazona anao any aoriana, ary tapaho ny hametraka izany eo an-tongony. Andrandrao i Jesosy: eo alohanao ny lokan’ny fiantsoana avy any ambony. Aza mitsahatra mihazakazaka!"
+      },
+      "vavaka": {
+        "fr": "Seigneur, je dépose à tes pieds mes regrets et mes vieilles gloires ; aide-moi à regarder en avant et à courir vers le but que tu m’as fixé. Amen.",
+        "mg": "Tompo ô, apetrako eo an-tongotrao ny neniko sy ny voninahitro taloha; ampio aho hijery ny eo aloha sy hihazakazaka hanatratra ny marika napetrakao ho ahy. Amena."
+      }
+    },
+    {
+      "date": "01-09",
+      "ref": {
+        "book": "ISA",
+        "chapter": 43,
+        "verseStart": 25
+      },
+      "title": {
+        "fr": "Dieu ne s’en souvient plus",
+        "mg": "Tsy hotsarovany intsony"
+      },
+      "toriteny": {
+        "fr": "Dans certains quartiers, une erreur ne s’oublie jamais : des années plus tard, on la rappelle encore au marché ou lors des réunions de famille. Les hommes ont parfois la mémoire longue pour les fautes des autres. Dieu, lui, déclare : « C’est moi, moi qui efface tes transgressions pour l’amour de moi, et je ne me souviendrai plus de tes péchés. » Remarque : il pardonne « pour l’amour de moi », non parce que nous le méritons, mais parce qu’aimer est dans sa nature. Et quand Dieu pardonne, il choisit de ne plus s’en souvenir. Il ne te regarde plus à travers ton passé. Pourquoi continuerais-tu alors à te définir par ce que Dieu a effacé ? Aujourd’hui, quand le souvenir d’une faute pardonnée revient, réponds : « Mon Dieu ne s’en souvient plus. » Puis avance, libre, vers ce qu’il prépare pour toi.",
+        "mg": "Any amin’ny faritra sasany, tsy hadino mihitsy ny fahadisoana iray: na taona maro aza no lasa, mbola tsiahivina eny an-tsena na amin’ny fihaonan’ny fianakaviana izany. Lava fitadidiana indraindray ny olona raha ny amin’ny fahadisoan’ny hafa. Andriamanitra kosa manambara hoe: « Izaho dia Izaho no mamono ny fahadisoanao noho ny amin’ny tenako, ary tsy hotsarovako ny fahotanao. » Mariho fa mamela heloka « noho ny amin’ny tenako » Izy, tsy noho isika mendrika, fa satria fitiavana no toetrany. Ary rehefa mamela heloka Andriamanitra, dia misafidy ny tsy hahatsiaro izany intsony Izy. Tsy jereny amin’ny alalan’ny lasanao intsony ianao. Nahoana ary ianao no mbola hamaritra ny tenanao amin’izay efa novonoin’Andriamanitra? Anio, raha tonga indray ny fahatsiarovana fahadisoana efa voavela, valio hoe: « Tsy tsarovan’Andriamanitro intsony izany. » Dia mandrosoa, afaka, mankany amin’izay omaniny ho anao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci d’effacer mes fautes et de ne plus t’en souvenir ; aide-moi à cesser de me condamner pour ce que tu as déjà pardonné. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho fa mamono ny fahadisoako Ianao ka tsy mahatsiaro izany intsony; ampio aho tsy hanameloka ny tenako intsony noho izay efa navelanao. Amena."
+      }
+    },
+    {
+      "date": "01-10",
+      "ref": {
+        "book": "PSA",
+        "chapter": 51,
+        "verseStart": 4
+      },
+      "title": {
+        "fr": "Lave-moi complètement",
+        "mg": "Sasao madio aho"
+      },
+      "toriteny": {
+        "fr": "Après une journée dans les rizières, on ne s’assoit pas à table avec les pieds couverts de boue : on va d’abord se laver. Le péché aussi salit l’âme, et inutile de le cacher. Après sa grande chute, le roi David ne cherche plus d’excuses. Il prie simplement : « Lave-moi complètement de mon iniquité, et purifie-moi de mon péché. » Il ne demande pas un nettoyage de surface, mais une purification totale. Il sait qu’il ne peut pas se rendre propre lui-même ; seul Dieu le peut. Confesser, c’est appeler le péché par son nom, sans détour, et venir à Dieu avec confiance. Aujourd’hui, prends un moment de silence. Demande à l’Esprit de te montrer ce qui doit être confessé, puis reprends la prière de David avec tes propres mots. Relève-toi le cœur léger : Dieu lave ceux qui viennent à lui.",
+        "mg": "Rehefa avy niasa tany an-tanimbary isika, dia tsy mipetraka eo amin’ny latabatra feno fotaka ny tongotra: manasa tongotra aloha. Mandoto ny fanahy koa ny ota, ary tsy misy ilana azy ny manafina azy. Taorian’ny fahalavoany lehibe, tsy nitady fialan-tsiny intsony i Davida mpanjaka. Nivavaka tsotra izy hoe: « Sasao madio aho mba ho afa-keloka, ary diovy aho mba ho afa-pahotana. » Tsy fanadiovana ambonimbony no angatahiny, fa fanadiovana tanteraka. Fantany fa tsy afaka manadio ny tenany izy; Andriamanitra irery ihany no mahavita izany. Ny miaiky dia ny manonona ny ota amin’ny anarany, tsy misy fiolahana, ary manatona an’Andriamanitra amim-pitokisana. Anio, makà fotoana mangina. Angataho ny Fanahy Masina hampiseho izay tokony hekenao, ary avereno amin’ny teninao manokana ny vavak’i Davida. Mitsangàna maivam-po: manasa izay manatona Azy Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je reconnais devant toi mes fautes sans les cacher ; lave-moi complètement et purifie mon cœur par le sang de Jésus. Amen.",
+        "mg": "Tompo ô, ekeko eo anatrehanao ny heloko fa tsy afeniko; sasao madio tanteraka aho, ary diovy amin’ny ran’i Jesosy ny foko. Amena."
+      }
+    },
+    {
+      "date": "01-11",
+      "ref": {
+        "book": "ISA",
+        "chapter": 38,
+        "verseStart": 17
+      },
+      "title": {
+        "fr": "Jetés derrière son dos",
+        "mg": "Narianao teo ivohonao"
+      },
+      "toriteny": {
+        "fr": "Quand on jette un vieux sac derrière son dos, on ne le voit plus ; on avance sans le regarder. Le roi Ézéchias avait été gravement malade, au bord de la mort. Guéri par Dieu, il chante sa reconnaissance : « Tu as pris plaisir à retirer mon âme de la fosse du néant, car tu as jeté derrière toi tous mes péchés. » Quelle image ! Dieu ne garde pas nos fautes pardonnées devant ses yeux pour nous les reprocher. Il les met derrière lui, hors de sa vue. Ézéchias découvre même que ses souffrances sont devenues un chemin de salut. Peut-être portes-tu encore la honte d’une faute déjà confessée. Aujourd’hui, rappelle-toi : Dieu ne la regarde plus. Ne la remets pas devant toi chaque matin. Remercie-le pour son amour qui sauve, et marche le cœur libre.",
+        "mg": "Rehefa ariana ao ivohon’ny tena ny gony tonta iray, dia tsy hita intsony izy; mandroso isika ka tsy mijery azy. Narary mafy i Hezekia mpanjaka, efa saika maty. Rehefa nositranin’Andriamanitra izy, dia nihira fisaorana hoe: « ny fitiavanao no namonjenao ny fanahiko tsy hankany amin’ny lavaka fahalevonana; fa narianao teo ivohonao ny fahotako rehetra. » Endrey ity sary ity! Tsy tehirizin’Andriamanitra eo anoloan’ny masony ny fahotantsika voavela mba hanomezany tsiny antsika. Apetrany ao ivohony izany, tsy hitany intsony. Hitan’i Hezekia mihitsy aza fa lasa fiadanana ny fahoriana nanjo azy. Angamba mbola mitondra ny henatry ny fahadisoana efa nekenao ianao. Anio, tsarovy: tsy jeren’Andriamanitra intsony izany. Aza averinao eo anoloanao isa-maraina. Misaora Azy noho ny fitiavany mamonjy, ary mandehana amin’ny fo afaka."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci d’avoir jeté mes péchés derrière toi ; délivre-moi de la honte du passé et fais-moi marcher dans la liberté de ton amour. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho fa narianao teo ivohonao ny fahotako; afaho amin’ny henatry ny lasa aho, ary ampandehano amin’ny fahafahan’ny fitiavanao. Amena."
+      }
+    },
+    {
+      "date": "01-12",
+      "ref": {
+        "book": "ISA",
+        "chapter": 44,
+        "verseStart": 22
+      },
+      "title": {
+        "fr": "Comme un nuage qui se dissipe",
+        "mg": "Levona tahaka ny zavona"
+      },
+      "toriteny": {
+        "fr": "Sur les Hautes Terres, les matins de saison fraîche, un épais brouillard couvre souvent les rizières. On ne voit plus le village voisin. Puis le soleil se lève, et en quelques minutes la brume disparaît sans laisser de trace. Dieu choisit cette image : « J’efface tes transgressions comme un nuage, et tes péchés comme une nuée ; reviens à moi, car je t’ai racheté. » Le pardon de Dieu dissipe ce qui nous empêchait de voir clair. Et remarque l’ordre : Dieu efface d’abord, puis il appelle : « Reviens à moi. » Il ne dit pas : « Change d’abord, ensuite je pardonnerai. » Il a déjà payé le prix : « Je t’ai racheté. » Si tu t’es éloigné de Dieu l’année passée, ce verset est pour toi. Aujourd’hui, reviens simplement vers lui dans la prière. Le soleil de sa grâce est déjà levé.",
+        "mg": "Any amin’ny Faritra Afovoany, amin’ny maraina mangatsiaka, matetika misy zavona matevina manarona ny tanimbary. Tsy hita intsony ny tanàna mifanila. Avy eo miposaka ny masoandro, ary ao anatin’ny minitra vitsy dia levona ny zavona ka tsy misy soritra. Io sary io no nofidin’Andriamanitra: « Izaho efa nandevona ny fahadisoanao tahaka ny fandevona ny zavona, ary ny fahotanao tahaka ny rahona; koa miverena amiko, fa efa nanavotra anao Aho. » Mandevona izay nanakana antsika tsy hahita mazava ny famelan-kelok’Andriamanitra. Ary mariho ny filaharana: mandevona aloha Andriamanitra, vao miantso hoe: « Miverena amiko. » Tsy hoe: « Miovà aloha, dia hamela heloka Aho. » Efa naloany ny vidiny: « Efa nanavotra anao Aho. » Raha nanalavitra an’Andriamanitra ianao tamin’ny taona lasa, ho anao ity andininy ity. Anio, miverena Aminy fotsiny amin’ny vavaka. Efa niposaka ny masoandron’ny fahasoavany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, tu as dissipé mes péchés comme un nuage et tu m’as racheté ; me voici, je reviens à toi de tout mon cœur. Amen.",
+        "mg": "Tompo ô, nolevoninao tahaka ny zavona ny fahotako ary efa nanavotra ahy Ianao; indro aho, miverina Aminao amin’ny foko rehetra. Amena."
+      }
+    },
+    {
+      "date": "01-13",
+      "ref": {
+        "book": "ISA",
+        "chapter": 55,
+        "verseStart": 7,
+        "cut": {
+          "fr": {
+            "from": "Qu’il retourne à l’Éternel"
+          },
+          "mg": {
+            "from": "aoka hiverina ho amin’ i Jehovah"
+          }
+        }
+      },
+      "title": {
+        "fr": "Un Dieu qui pardonne largement",
+        "mg": "Hamela heloka tokoa Izy"
+      },
+      "toriteny": {
+        "fr": "Un chauffeur de taxi-be qui s’est trompé de route ne gagne rien à accélérer : il doit faire demi-tour. Ésaïe parle de ce demi-tour : « Que le méchant abandonne sa voie, et l’homme d’iniquité ses pensées ; qu’il retourne à l’Éternel, qui aura pitié de lui, à notre Dieu, qui ne se lasse pas de pardonner. » La repentance, c’est cela : quitter un chemin, changer aussi de pensées, puis revenir vers Dieu. Et au bout du demi-tour, ce n’est pas un juge sévère qui attend, mais un Dieu qui a pitié et qui pardonne en abondance. Son pardon est toujours plus grand que nos fautes. Y a-t-il une route que tu sais mauvaise, mais que tu continues à suivre ? Aujourd’hui, fais demi-tour. Il n’est jamais trop tard pour revenir vers un Dieu qui pardonne largement.",
+        "mg": "Ny mpamily taxi-be diso lalana dia tsy hahazo na inona na inona amin’ny fanafainganana: tsy maintsy miodina izy. Io fiodinana io no lazain’i Isaia: « Aoka ny ratsy fanahy hahafoy ny lalany, ary ny tsy marina hahafoy ny heviny; ary aoka hiverina ho amin’i Jehovah ireny, fa hamindra fo aminy Izy, eny, ho amin’Andriamanitsika, fa hamela heloka dia hamela heloka tokoa Izy. » Izany no fibebahana: mahafoy lalana iray, manova ny fisainana koa, ary miverina amin’Andriamanitra. Ary any amin’ny faran’ny fiodinana, tsy mpitsara masiaka no miandry, fa Andriamanitra mamindra fo sy mamela heloka be dia be. Lehibe noho ny fahadisoantsika foana ny famelan-keloka omeny. Misy lalana fantatrao fa ratsy ve nefa mbola arahinao? Anio, miodina. Tsy tara mihitsy ny hiverina amin’Andriamanitra izay mamela heloka tokoa."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je veux quitter les chemins qui m’éloignent de toi ; reçois-moi dans ta miséricorde, toi qui ne te lasses pas de pardonner. Amen.",
+        "mg": "Tompo ô, te hahafoy ny lalana mampanalavitra Anao aho; raiso amin’ny famindram-ponao aho, Ianao izay mamela heloka dia mamela heloka tokoa. Amena."
+      }
+    },
+    {
+      "date": "01-14",
+      "ref": {
+        "book": "1PE",
+        "chapter": 4,
+        "verseStart": 8
+      },
+      "title": {
+        "fr": "L’amour couvre beaucoup de fautes",
+        "mg": "Manarona fahotana maro ny fitiavana"
+      },
+      "toriteny": {
+        "fr": "Dans une grande famille, il y a toujours des tensions : un héritage mal partagé, une parole blessante lors d’une réunion de famille, un frère qui n’a pas remboursé sa dette. Le fihavanana est précieux, mais il se brise vite quand l’amour se refroidit. Pierre écrit : « Avant tout, ayez les uns pour les autres une ardente charité, car la charité couvre une multitude de péchés. » Couvrir ne veut pas dire approuver le mal. Cela veut dire refuser d’exposer, de ressasser et de colporter les fautes des autres ; choisir de pardonner plutôt que de tenir des comptes. C’est ainsi que Dieu nous a aimés en Christ. Aujourd’hui, pense à une personne que tu n’as pas encore pardonnée. Prie pour elle, cesse de parler contre elle et, si possible, fais un pas vers elle. L’amour ouvre la porte d’une année nouvelle.",
+        "mg": "Ao anatin’ny fianakaviana lehibe dia misy foana ny fifanolanana: lova tsy voazara tsara, teny maharary nolazaina tamin’ny fihaonan’ny fianakaviana, rahalahy tsy nandoa trosa. Sarobidy ny fihavanana, nefa mora tapaka izy rehefa mangatsiaka ny fitiavana. Hoy i Petera: « Ary mihoatra noho ny zavatra rehetra, mifankatiava tsara; fa ny fitiavana manarona fahotana maro. » Tsy midika hoe manaiky ny ratsy na manafina ny tsy rariny ny manarona. Midika kosa izany hoe tsy manaparitaka, tsy mamerimberina ary tsy mitatitra ny fahadisoan’ny hafa; misafidy ny hamela heloka fa tsy hitahiry lisitry ny ratsy natao. Toy izany no nitiavan’Andriamanitra antsika tao amin’i Kristy. Anio, eritrereto olona iray mbola tsy navelanao heloka. Vavaho izy, aza miteny ratsy azy intsony, ary raha azo atao, manaova dingana iray hanatonana azy. Manokatra ny varavaran’ny taona vaovao ny fitiavana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, tu m’as tant pardonné ; donne-moi un amour ardent qui couvre les fautes des autres et ramène la paix dans mes relations. Amen.",
+        "mg": "Tompo ô, efa be dia be ny namelanao ny heloko; omeo fitiavana mafana aho hanarona ny fahadisoan’ny hafa sy hamerina ny fiadanana amin’ny fifandraisako. Amena."
+      }
+    },
+    {
+      "date": "01-15",
+      "ref": {
+        "book": "PSA",
+        "chapter": 51,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "Crée en moi un cœur pur",
+        "mg": "Amorony fo madio aho"
+      },
+      "toriteny": {
+        "fr": "Quand un vieux mur de terre est trop fissuré, le maçon ne se contente plus de boucher les trous : il faut reconstruire. Il y a des moments où nos petites réparations intérieures ne suffisent plus. David l’a compris après son péché. Il ne demande pas à Dieu de l’améliorer un peu ; il prie : « Ô Dieu ! Crée en moi un cœur pur, renouvelle en moi un esprit bien disposé. » Le verbe « créer » est celui de la Genèse : seul Dieu peut faire du neuf. Les blessures, l’amertume et le péché peuvent endurcir le cœur peu à peu. Mais Dieu peut créer en nous un cœur nouveau, pur, sensible à sa voix. Après ces jours consacrés au pardon, laisse Dieu achever son œuvre. Aujourd’hui, fais tienne la prière de David. Ce que nos résolutions ne peuvent faire, l’Esprit de Dieu le fait.",
+        "mg": "Rehefa be loatra ny triatra amin’ny rindrin-tany efa antitra, dia tsy mitampina lavaka fotsiny intsony ny mpanao trano: tsy maintsy manorina indray izy. Misy fotoana tsy ampy intsony ny fanamboarana kely ataontsika ao anatintsika. Takatr’i Davida izany taorian’ny fahotany. Tsy nangataka an’Andriamanitra hanatsara azy kely izy, fa nivavaka hoe: « Amorony fo madio aho, Andriamanitra ô; ary havaozy hiorina marina ny fanahiko ato anatiko. » Ny teny hoe « mamorona » dia ilay ao amin’ny Genesisy: Andriamanitra irery no mahavita zava-baovao. Ny ratra, ny lolom-po ary ny ota dia mety hanamafy ny fo tsikelikely. Nefa afaka mamorona fo vaovao sy madio ao anatintsika Andriamanitra, fo mora mihaino ny feony. Taorian’ireo andro natokana ho an’ny famelan-keloka ireo, avelao hamita ny asany Izy. Anio, ataovy vavakao manokana ny vavak’i Davida. Izay tsy vitan’ny fanapahan-kevitsika dia vitan’ny Fanahin’Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, crée en moi un cœur pur et renouvelle en moi un esprit bien disposé, sensible à ta voix et plein d’amour pour les autres. Amen.",
+        "mg": "Tompo ô, amorony fo madio aho, ary havaozy ho marina ny fanahiko, mba ho mora mihaino ny feonao sy ho feno fitiavana ny hafa. Amena."
+      }
+    },
+    {
+      "date": "01-16",
+      "ref": {
+        "book": "PSA",
+        "chapter": 119,
+        "verseStart": 105
+      },
+      "title": {
+        "fr": "Une lampe pour mes pas",
+        "mg": "Fanilon’ny tongotro"
+      },
+      "toriteny": {
+        "fr": "Pendant les coupures d’électricité, on cherche vite une bougie ou la lampe du téléphone. Sans lumière, on se cogne aux meubles et on trébuche. Le psalmiste dit à Dieu : « Ta parole est une lampe à mes pieds, et une lumière sur mon sentier. » Une lampe n’éclaire pas toute la route jusqu’au bout ; elle éclaire le prochain pas. Ainsi la Parole de Dieu nous guide jour après jour dans les décisions concrètes : comment parler, comment travailler, comment aimer. Mais une lampe éteinte ne sert à rien : il faut l’allumer. Cette semaine, parlons de nouvelles habitudes. La première est simple : ouvrir la Bible chaque jour. Choisis aujourd’hui un moment fixe – le matin avant le travail ou le soir avant de dormir – et lis au moins un chapitre. Pas à pas, sa lumière éclairera ton année.",
+        "mg": "Rehefa maty jiro, dia mitady labozia na ny jiron’ny finday haingana isika. Raha tsy misy fahazavana, mifanehatra amin’ny fanaka sy tafintohina isika. Hoy ny mpanao salamo tamin’Andriamanitra: « Fanilon’ny tongotro sy fanazavana ny lalako ny teninao. » Tsy manazava ny lalana rehetra hatramin’ny farany ny fanilo; ny dingana manaraka no hazavainy. Toy izany koa ny Tenin’Andriamanitra mitarika antsika isan’andro amin’ny fanapahan-kevitra azo tsapain-tanana: ny fomba firesaka, ny fomba fiasa, ny fomba fitiavana. Kanefa tsy misy ilana azy ny fanilo maty: tsy maintsy arehitra izy. Amin’ity herinandro ity dia hiresaka momba ny fahazarana vaovao isika. Tsotra ny voalohany: manokatra ny Baiboly isan’andro. Mifidiana fotoana raikitra anio — maraina alohan’ny asa na hariva alohan’ny hatory — ary mamakia toko iray farafahakeliny. Dingana tsirairay, hanazava ny taonanao ny fahazavany."
+      },
+      "vavaka": {
+        "fr": "Seigneur, que ta Parole soit chaque jour la lampe de mes pieds ; donne-moi la fidélité de la lire et la sagesse de la suivre. Amen.",
+        "mg": "Tompo ô, aoka ny Teninao ho fanilon’ny tongotro isan’andro; omeo fahatokiana aho hamaky azy sy fahendrena hanaraka azy. Amena."
+      }
+    },
+    {
+      "date": "01-17",
+      "ref": {
+        "book": "PSA",
+        "chapter": 1,
+        "verseStart": 2
+      },
+      "title": {
+        "fr": "Savourer la Parole",
+        "mg": "Ny lalàn’i Jehovah no sitrany"
+      },
+      "toriteny": {
+        "fr": "Il y a une différence entre manger parce qu’il le faut et savourer un bon romazava préparé avec amour. Le Psaume 1 décrit l’homme heureux comme celui « qui trouve son plaisir dans la loi de l’Éternel, et qui la médite jour et nuit ». La Bible n’est pas d’abord un devoir religieux, mais une nourriture à savourer. Méditer, c’est comme ruminer : reprendre un verset, le répéter, le retourner dans son cœur jusqu’à ce qu’il nourrisse notre vie. On peut le faire dans le taxi-be, en marchant vers le marché, en travaillant aux champs. Aujourd’hui, choisis un verset court – celui de ce jour, par exemple – et répète-le plusieurs fois dans la journée. Demande à Dieu : « Que veux-tu me dire par ces mots ? » Peu à peu, la lecture deviendra un plaisir, et ta vie portera du fruit.",
+        "mg": "Samy hafa ny misakafo satria tsy maintsy manao izany sy ny mankafy romazava matsiro nomanina tamim-pitiavana. Ny Salamo 1 dia milaza fa sambatra ny olona izay « ny lalàn’i Jehovah no sitrany; eny ny lalàny no saintsaininy andro aman’alina ». Tsy adidy ara-pivavahana aloha ny Baiboly, fa hanina tokony ankafizina. Ny misaintsaina dia toy ny mitsakotsako: mamerina andininy iray, mamerimberina azy, mandinika azy ao am-po mandra-pamelony ny fiainantsika. Azo atao ao anaty taxi-be izany, eny an-dalana mankany an-tsena, na mandritra ny asa any an-tsaha. Anio, mifidiana andininy fohy iray — ny an’androany, ohatra — ka avereno imbetsaka mandritra ny andro. Anontanio Andriamanitra hoe: « Inona no tianao holazaina amiko amin’ireo teny ireo? » Tsikelikely dia ho lasa fahafinaretana ny famakiana, ary hamoa ny fiainanao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, fais que ta Parole devienne mon plaisir et non une corvée ; apprends-moi à la méditer jour et nuit pour qu’elle porte du fruit en moi. Amen.",
+        "mg": "Tompo ô, ataovy fahafinaretako ny Teninao fa tsy enta-mavesatra; ampianaro aho hisaintsaina azy andro aman’alina mba hamoa ao anatiko izy. Amena."
+      }
+    },
+    {
+      "date": "01-18",
+      "ref": {
+        "book": "PSA",
+        "chapter": 63,
+        "verseStart": 2
+      },
+      "title": {
+        "fr": "Mon âme a soif de toi",
+        "mg": "Mangetaheta Anao ny fanahiko"
+      },
+      "toriteny": {
+        "fr": "En saison sèche, dans le Sud, certains marchent des kilomètres pour trouver un puits. Quand on a vraiment soif, on ne pense qu’à l’eau. David, réfugié dans le désert de Juda, écrit : « Ô Dieu ! Tu es mon Dieu, je te cherche ; mon âme a soif de toi, mon corps soupire après toi, dans une terre aride, desséchée, sans eau. » La prière commence là : reconnaître que nous avons besoin de Dieu plus que de tout. Ce n’est pas une obligation à cocher, c’est une soif à étancher. Beaucoup de Malgaches se lèvent tôt pour aller au marché ou prendre le premier bus. Et si nous donnions aussi à Dieu les premières minutes de la journée ? Aujourd’hui, prévois un moment fixe pour prier demain matin. Cherche Dieu comme on cherche l’eau en saison sèche : lui seul désaltère vraiment.",
+        "mg": "Amin’ny main-tany any atsimo, misy mandeha kilometatra maro vao mahita fantsakana. Rehefa tena mangetaheta isika, dia ny rano ihany no eritreretina. Nandositra tany an-efitr’i Joda i Davida, ary nanoratra hoe: « Andriamanitra ô, Andriamanitro Hianao; mitady Anao fatratra aho; mangetaheta Anao ny fanahiko, maniry Anao ny nofoko, eto amin’ny tany maina sy mangentana tsy misy rano. » Eo no iandohan’ny vavaka: ny fanekena fa mila an’Andriamanitra mihoatra noho ny zavatra rehetra isika. Tsy adidy tokony hotanterahina fotsiny izany, fa hetaheta mila hovonjena. Malagasy maro no mifoha maraina be mba hankany an-tsena na handray ny fiara voalohany. Ahoana raha omentsika an’Andriamanitra koa ny minitra voalohany amin’ny andro? Anio, mametraha fotoana raikitra hivavahana rahampitso maraina. Tadiavo Andriamanitra toy ny fitadiavana rano amin’ny main-tany: Izy irery no tena mahafa-hetaheta."
+      },
+      "vavaka": {
+        "fr": "Seigneur, mon âme a soif de toi ; apprends-moi à te chercher chaque matin avant toute autre chose, et rassasie-moi de ta présence. Amen.",
+        "mg": "Tompo ô, mangetaheta Anao ny fanahiko; ampianaro aho hitady Anao isa-maraina mialoha ny zavatra rehetra, ary vokiso amin’ny fanatrehanao aho. Amena."
+      }
+    },
+    {
+      "date": "01-19",
+      "ref": {
+        "book": "PSA",
+        "chapter": 62,
+        "verseStart": 9
+      },
+      "title": {
+        "fr": "Répandre son cœur devant Dieu",
+        "mg": "Aidino eo anatrehany ny fo"
+      },
+      "toriteny": {
+        "fr": "Quand une marmite est trop pleine sur le feu, la pression monte jusqu’à ce que tout déborde. Nos cœurs aussi se remplissent : soucis d’argent, tensions familiales, peurs pour l’avenir. Le psalmiste donne un conseil précieux : « En tout temps, peuples, confiez-vous en lui, répandez vos cœurs en sa présence ! Dieu est notre refuge. » Répandre son cœur, c’est tout dire à Dieu, sans filtre et sans belles phrases : les larmes, les colères, les questions. Dieu n’est pas choqué par notre sincérité ; il est un refuge sûr. Jésus nous invite à le faire dans le lieu secret, seul devant le Père. Trouve un coin tranquille : une chambre, un banc sous un manguier, un moment de calme. Aujourd’hui, prends dix minutes pour vider ton cœur devant Dieu, puis reste un instant en silence. Tu repartiras plus léger.",
+        "mg": "Rehefa feno loatra eo ambony afo ny vilany, dia miakatra ny tsindry mandra-pihoaran’ny ao anatiny. Toy izany koa ny fontsika: feno ahiahy momba ny vola, fifanolanana ao an-tokantrano, tahotra ny ho avy. Manome toro-hevitra sarobidy ny mpanao salamo: « Matokia Azy mandrakariva ianareo, ry olona; loary eo anatrehany ny fonareo; Andriamanitra no aro ho antsika. » Ny mandoatra ny fo dia milaza ny zavatra rehetra amin’Andriamanitra, tsy misy sivana na teny kanto: ny ranomaso, ny hatezerana, ny fanontaniana. Tsy taitra amin’ny fahatsoran’ny fontsika Andriamanitra; aro azo antoka Izy. Manasa antsika i Jesosy hanao izany ao amin’ny mangingina, irery eo anatrehan’ny Ray. Mitadiava zoro mangina: efitrano, dabilio eo ambanin’ny hazo manga, fotoana tony. Anio, makà folo minitra handoarana ny fonao eo anatrehan’Andriamanitra, ary mijanòna mangina kely avy eo. Hiverina maivam-po ianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je répands devant toi tout ce qui pèse sur mon cœur ; sois mon refuge aujourd’hui et donne-moi ta paix. Amen.",
+        "mg": "Tompo ô, aidiko eo anatrehanao izay rehetra mavesatra ato am-poko; aoka ho aroko anio Ianao, ary omeo ny fiadananao aho. Amena."
+      }
+    },
+    {
+      "date": "01-20",
+      "ref": {
+        "book": "NEH",
+        "chapter": 2,
+        "verseStart": 4
+      },
+      "title": {
+        "fr": "Une prière éclair",
+        "mg": "Vavaka fohy eo afovoan’ny asa"
+      },
+      "toriteny": {
+        "fr": "Néhémie était échanson du roi de Perse. Un jour, le roi remarque sa tristesse et lui demande : « Que demandes-tu ? » Moment décisif : une seule phrase peut tout changer pour Jérusalem. Néhémie n’a pas le temps de s’agenouiller ni de faire un long discours. Le texte dit simplement : « Je priai le Dieu des cieux », puis il répondit au roi. Une prière éclair, silencieuse, au cœur de l’action. Cette prière n’était pas isolée : Néhémie priait depuis des mois. Celui qui prie régulièrement apprend aussi à prier à chaque instant. C’est cela, prier sans cesse : vivre en conversation continue avec Dieu. On peut prier en attendant le taxi-be, avant un examen, avant de répondre à un patron. Aujourd’hui, avant chaque conversation importante, lance vers Dieu une courte prière : « Seigneur, aide-moi. » Il entend même les prières les plus brèves.",
+        "mg": "Mpitondra kapoaky ny mpanjakan’i Persia i Nehemia. Indray andro, hitan’ny mpanjaka fa malahelo izy, ka nanontaniany hoe: « Inona ary no angatahinao? » Fotoana manan-danja izany: fehezanteny iray monja dia mety hanova ny zava-drehetra ho an’i Jerosalema. Tsy nanam-potoana handohalika na hanao lahateny lava i Nehemia. Hoy fotsiny ny Soratra Masina: « Dia nivavaka tamin’Andriamanitry ny lanitra aho aloha », vao namaly ny mpanjaka izy. Vavaka fohy, mangina, teo afovoan’ny asa. Tsy vavaka mitokana anefa izany: efa volana maro no nivavahan’i Nehemia. Izay mivavaka tsy tapaka no mianatra mivavaka isaky ny fotoana koa. Izany no fivavahana tsy mitsahatra: miaina amin’ny firesahana tsy tapaka amin’Andriamanitra. Azo atao ny mivavaka eo am-piandrasana taxi-be, alohan’ny fanadinana, alohan’ny hamaliana ny lehiben’ny asa. Anio, alohan’ny resaka manan-danja tsirairay, alefaso any amin’Andriamanitra ny vavaka fohy hoe: « Tompo ô, ampio aho. » Henony na dia ny vavaka fohy indrindra aza."
+      },
+      "vavaka": {
+        "fr": "Seigneur, apprends-moi à me tourner vers toi à chaque instant, même au milieu de l’action, et à te confier chaque parole que je dois dire. Amen.",
+        "mg": "Tompo ô, ampianaro aho hitodika Aminao isaky ny fotoana, na dia eo afovoan’ny asa aza, ary hanankina Aminao ny teny rehetra tsy maintsy lazaiko. Amena."
+      }
+    },
+    {
+      "date": "01-21",
+      "ref": {
+        "book": "ACT",
+        "chapter": 17,
+        "verseStart": 11
+      },
+      "title": {
+        "fr": "Examiner chaque jour les Écritures",
+        "mg": "Mandinika ny Soratra Masina isan’andro"
+      },
+      "toriteny": {
+        "fr": "Au marché, une ménagère avisée ne croit pas tout ce que dit le vendeur : elle examine les fruits, compare les prix, pèse la marchandise. Les Juifs de Bérée faisaient de même avec la prédication de Paul. Luc raconte qu’« ils reçurent la parole avec beaucoup d’empressement, et ils examinaient chaque jour les Écritures, pour voir si ce qu’on leur disait était exact ». Deux attitudes vont ensemble : l’enthousiasme pour la Parole et l’étude attentive. Ils ne se contentaient pas d’écouter le jour du culte ; ils ouvraient les Écritures chaque jour. Aujourd’hui, beaucoup de messages circulent sur les réseaux sociaux, parfois au nom de Dieu. Le meilleur moyen de discerner est de connaître sa Bible. Après ta lecture, note un verset et ce qu’il t’apprend, puis demande-toi ce que tu vas en faire. Une foi nourrie chaque jour devient solide et sage.",
+        "mg": "Eny an-tsena, tsy mino izay rehetra lazain’ny mpivarotra ny renim-pianakaviana hendry: jereny tsara ny voankazo, ampitahainy ny vidiny, lanjainy ny entana. Toy izany koa no nataon’ny Jiosy tany Beria tamin’ny toritenin’i Paoly. Hoy i Lioka: « nandray ny teny tamin’ny zotom-po indrindra ireo ka nandinika ny Soratra Masina isan’andro, na marina izany, na tsia. » Toetra roa no miaraka: ny zotom-po amin’ny Teny sy ny fandinihana tsara. Tsy afa-po tamin’ny fihainoana tamin’ny andro fivoriana fotsiny izy ireo; nosokafany isan’andro ny Soratra Masina. Ankehitriny, hafatra maro no mivezivezy eny amin’ny tambajotra sosialy, indraindray amin’ny anaran’Andriamanitra. Ny fahafantarana ny Baiboly no fomba tsara indrindra hanavahana. Rehefa avy mamaky ianao, soraty ny andininy iray sy izay ampianariny anao, ary anontanio ny tenanao izay hataonao amin’izany. Lasa matanjaka sy hendry ny finoana omena sakafo isan’andro."
+      },
+      "vavaka": {
+        "fr": "Seigneur, donne-moi l’empressement des Béréens pour ta Parole ; aide-moi à l’examiner chaque jour et à la mettre en pratique avec fidélité. Amen.",
+        "mg": "Tompo ô, omeo zotom-po toy ny an’ireo tany Beria aho amin’ny Teninao; ampio aho handinika azy isan’andro sy hampihatra azy amim-pahatokiana. Amena."
+      }
+    },
+    {
+      "date": "01-22",
+      "ref": {
+        "book": "ACT",
+        "chapter": 2,
+        "verseStart": 42
+      },
+      "title": {
+        "fr": "Persévérer ensemble",
+        "mg": "Naharitra niaraka izy ireo"
+      },
+      "toriteny": {
+        "fr": "Une brindille seule se casse facilement ; un fagot bien lié résiste. Les premiers chrétiens l’avaient compris. Luc raconte : « Ils persévéraient dans l’enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain, et dans les prières. » Quatre habitudes simples, vécues ensemble et avec constance : écouter la Parole, partager la vie, célébrer le Seigneur, prier. Le mot clé est « persévéraient » : ce n’était pas un élan de quelques semaines, mais un mode de vie. En janvier, beaucoup prennent de bonnes résolutions, puis s’essoufflent en février. La persévérance devient plus facile quand on n’est pas seul. Aujourd’hui, rapproche-toi d’autres croyants : un groupe de prière, une chorale, une étude biblique de ton église, ou simplement un ami avec qui prier chaque semaine. Ensemble, on tient plus longtemps.",
+        "mg": "Mora tapaka ny rantsankazo tokana; fa ny fehezina mafy tsara dia mahatanty. Efa takatry ny Kristiana voalohany izany. Hoy i Lioka: « Ary izy ireo naharitra tamin’ny fampianaran’ny Apostoly sy ny fiombonana sy ny famakiana ny mofo ary ny fivavahana. » Fahazarana tsotra efatra, niainana niaraka sy tsy niova: mihaino ny Teny, mizara ny fiainana, mankalaza ny Tompo, mivavaka. Ny teny lehibe dia hoe « naharitra »: tsy fientanentanana herinandro vitsivitsy izany, fa fomba fiaina. Amin’ny volana janoary, maro no manao fanapahan-kevitra tsara, nefa reraka rehefa tonga febroary. Mora kokoa ny maharitra rehefa tsy irery. Anio, manatòna mpino hafa: vondrona mpivavaka, antoko mpihira, fianarana Baiboly ao amin’ny fiangonanao, na namana iray hiarahanao mivavaka isan-kerinandro. Rehefa miaraka, dia maharitra kokoa."
+      },
+      "vavaka": {
+        "fr": "Seigneur, donne-moi de persévérer avec mes frères et sœurs dans ta Parole, la communion et la prière, afin que ma foi ne s’essouffle pas. Amen.",
+        "mg": "Tompo ô, ataovy maharitra miaraka amin’ireo rahalahy sy anabaviko ao amin’ny Teninao, ny fiombonana ary ny vavaka aho, mba tsy ho reraka ny finoako. Amena."
+      }
+    },
+    {
+      "date": "01-23",
+      "ref": {
+        "book": "HEB",
+        "chapter": 10,
+        "verseStart": 24,
+        "verseEnd": 25
+      },
+      "title": {
+        "fr": "Ne pas abandonner l’assemblée",
+        "mg": "Aza mahafoy ny fiarahana miangona"
+      },
+      "toriteny": {
+        "fr": "Un charbon retiré du feu s’éteint vite ; remis au milieu des autres, il rougeoie à nouveau. La foi aussi a besoin de la chaleur des autres. L’épître aux Hébreux le dit : « Veillons les uns sur les autres, pour nous exciter à la charité et aux bonnes œuvres. N’abandonnons pas notre assemblée… mais exhortons-nous réciproquement. » Aller à l’église, ce n’est pas seulement recevoir ; c’est aussi encourager. Dimanche prochain, quelqu’un aura besoin de ton sourire, de ta prière, de ta parole. Il est tentant de rester à la maison quand on est fatigué ou déçu. Mais c’est justement là que l’on risque de se refroidir. Aujourd’hui, pense à un frère ou une sœur qui s’est éloigné de l’église. Envoie-lui un message, invite-le, encourage-le. Ta fidélité peut rallumer un feu.",
+        "mg": "Maty haingana ny vainafo nesorina tamin’ny afo; fa rehefa naverina teo afovoan’ny hafa, dia mirehitra indray. Mila ny hafanan’ny hafa koa ny finoana. Hoy ny epistily ho an’ny Hebreo: « ary aoka isika hifampandinika hampandroso ny fitiavana sy ny asa tsara; aza mahafoy ny fiarahantsika miangona… fa mifananara kosa. » Tsy fandraisana fotsiny ny fankanesana any am-piangonana; fampaherezana koa izany. Amin’ny alahady ho avy, hisy olona mila ny tsikinao, ny vavakao, ny teninao. Mahasarika ny mijanona ao an-trano rehefa sasatra na diso fanantenana. Nefa eo indrindra no mety hampangatsiaka antsika. Anio, eritrereto rahalahy na anabavy iray efa lasa lavitra ny fiangonana. Andefaso hafatra izy, asao izy, ampaherezo. Mety hampirehitra afo indray ny fahatokianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, garde-moi fidèle à l’assemblée de ton peuple ; fais de moi quelqu’un qui encourage les autres à aimer et à faire le bien. Amen.",
+        "mg": "Tompo ô, ataovy mahatoky amin’ny fiangonan’ny olonao aho; ataovy olona mampahery ny hafa hitia sy hanao soa aho. Amena."
+      }
+    },
+    {
+      "date": "01-24",
+      "ref": {
+        "book": "1TI",
+        "chapter": 4,
+        "verseStart": 7,
+        "verseEnd": 8
+      },
+      "title": {
+        "fr": "S’entraîner à la piété",
+        "mg": "Fanazarana ara-panahy isan’andro"
+      },
+      "toriteny": {
+        "fr": "En janvier, les terrains de sport se remplissent : on court au stade, on fait des pompes, on décide de perdre quelques kilos. C’est une bonne chose ! Paul l’écrit d’ailleurs à Timothée : « l’exercice corporel est utile à peu de chose » – utile, mais limité. Mais il ajoute : « Exerce-toi à la piété… la piété est utile à tout, ayant la promesse de la vie présente et de celle qui est à venir. » La vie avec Dieu se fortifie comme un muscle : par l’exercice régulier. Lire, prier, louer, servir, jeûner parfois : ce sont des entraînements spirituels. Le secret n’est pas l’intensité d’un jour, mais la régularité. Aujourd’hui, fais le point sur tes nouvelles habitudes. Laquelle tiens-tu déjà ? Laquelle faut-il reprendre ? Persévère : chaque petit effort compte pour l’éternité.",
+        "mg": "Amin’ny volana janoary, feno olona ny kianja: misy mihazakazaka, misy manao fanazarana, misy manapa-kevitra hampihena lanja. Zavatra tsara izany! Hoy mihitsy aza i Paoly tamin’i Timoty: « mahasoa kely ihany ny fampiasana ny tena » — mahasoa, nefa voafetra. Ary hoy koa izy: « mampiasà ny tenanao ho amin’ny toe-panahy araka an’Andriamanitra », satria « ny toe-panahy araka an’Andriamanitra no mahasoa amin’ny zavatra rehetra ka manana ny teny fikasana ny amin’ny fiainana ankehitriny sy ny ho avy koa. » Mihatanjaka toy ny hozatra ny fiainana miaraka amin’Andriamanitra: amin’ny fanazarana tsy tapaka. Mamaky Baiboly, mivavaka, midera, manompo, mifady hanina indraindray: fanazarana ara-panahy ireo. Tsy ny hafanam-po indray andro no tsiambaratelo, fa ny faharetana. Anio, diniho ireo fahazarana vaovao noraisinao. Iza no efa tanao? Iza no tokony haverina? Mahareta: manan-danja mandrakizay ny ezaka kely tsirairay."
+      },
+      "vavaka": {
+        "fr": "Seigneur, donne-moi la discipline de m’exercer chaque jour à la piété, avec patience et régularité, pour grandir dans ta présence. Amen.",
+        "mg": "Tompo ô, omeo fahaiza-mifehy tena aho hanazatra ny tenako isan’andro ho amin’ny toe-panahy araka Anao, amim-paharetana, mba hitombo eo anatrehanao. Amena."
+      }
+    },
+    {
+      "date": "01-25",
+      "ref": {
+        "book": "MIC",
+        "chapter": 6,
+        "verseStart": 8
+      },
+      "title": {
+        "fr": "Marcher humblement avec Dieu",
+        "mg": "Manaraka an’Andriamanitra amim-panetren-tena"
+      },
+      "toriteny": {
+        "fr": "Beaucoup se demandent : « Qu’est-ce que Dieu attend vraiment de moi ? » Ils imaginent des choses compliquées. Le prophète Michée répond avec une clarté étonnante : « Ce que l’Éternel demande de toi, c’est que tu pratiques la justice, que tu aimes la miséricorde, et que tu marches humblement avec ton Dieu. » Trois chemins pour une seule marche. Pratiquer la justice : être honnête au travail, payer le juste prix, ne pas profiter du faible. Aimer la miséricorde : avoir un cœur qui pardonne et qui aide. Marcher humblement : avancer chaque jour à côté de Dieu, sans orgueil, en dépendant de lui. Nous entrons dans la dernière partie de ce mois : marcher chaque jour avec Dieu. Aujourd’hui, choisis un acte de justice et un geste de bonté concrets. C’est ainsi que l’on marche avec Dieu, pas à pas.",
+        "mg": "Maro no manontany tena hoe: « Inona marina no andrasan’Andriamanitra amiko? » Zavatra sarotra no eritreretin’izy ireo. Mazava tsara kosa ny valin’i Mika mpaminany: « Ry olombelona, efa naseho anao izay tsara sy izay ilain’i Jehovah aminao, dia izao ihany: ny hanao ny marina sy ny ho tia famindram-po ary ny hanaraka an’Andriamanitrao amin’ny fanetren-tena. » Lalana telo ho an’ny dia iray ihany. Manao ny marina: mahitsy any am-piasana, mandoa ny vidiny marina, tsy manararaotra ny malemy. Tia famindram-po: manana fo mamela heloka sy manampy. Manaraka amin’ny fanetren-tena: mandeha isan’andro eo anilan’Andriamanitra, tsy amin’ny avonavona, fa miankina Aminy. Miditra amin’ny ampahany farany amin’ity volana ity isika: ny fiaraha-mandeha amin’Andriamanitra isan’andro. Anio, mifidiana asa marina iray sy fanaovan-tsoa iray azo tsapain-tanana. Toy izany no fiaraha-mandeha amin’Andriamanitra, dingana tsirairay."
+      },
+      "vavaka": {
+        "fr": "Seigneur, apprends-moi à pratiquer la justice, à aimer la miséricorde et à marcher humblement avec toi chaque jour de cette année. Amen.",
+        "mg": "Tompo ô, ampianaro aho hanao ny marina, ho tia famindram-po, ary hanaraka Anao amim-panetren-tena isan’andro amin’ity taona ity. Amena."
+      }
+    },
+    {
+      "date": "01-26",
+      "ref": {
+        "book": "GEN",
+        "chapter": 5,
+        "verseStart": 24
+      },
+      "title": {
+        "fr": "Hénoc marcha avec Dieu",
+        "mg": "Niara-nandeha tamin’Andriamanitra i Enoka"
+      },
+      "toriteny": {
+        "fr": "Dans la longue liste des ancêtres de la Genèse, presque chaque nom se termine par la même phrase : « puis il mourut ». Mais pour un homme, le texte change : « Hénoc marcha avec Dieu ; puis il ne fut plus, parce que Dieu le prit. » On ne sait presque rien de ses exploits ; on retient seulement sa relation avec Dieu. Marcher avec quelqu’un, c’est aller au même rythme, dans la même direction, en parlant en chemin. Hénoc l’a fait pendant des années, au milieu d’une génération qui oubliait Dieu. Quel beau témoignage : « Il marcha avec Dieu » ! Ce n’est pas réservé aux grands héros ; c’est possible pour une mère au foyer, un étudiant, un cultivateur. Aujourd’hui, invite Dieu dans chaque activité ordinaire : « Seigneur, marche avec moi dans ce que je fais. » Ta vie aussi peut porter cette signature.",
+        "mg": "Ao amin’ny lisitra lavan’ny razana ao amin’ny Genesisy, saika mifarana amin’ny teny mitovy avokoa ny anarana tsirairay: « dia maty izy ». Kanefa ho an’ny lehilahy iray, miova ny teny: « Ary niara-nandeha tamin’Andriamanitra Enoka; ka tsy hita izy, fa nentin’Andriamanitra. » Saika tsy fantatra ny zava-bitany; ny fifandraisany tamin’Andriamanitra ihany no tadidy. Ny miara-mandeha amin’olona dia mandeha mitovy gadona, mitovy lalana, ary miresaka eny an-dalana. Nanao izany nandritra ny taona maro i Enoka, teo afovoan’ny taranaka nanadino an’Andriamanitra. Endrey ny hatsaran’izany fijoroana vavolombelona izany: « Niara-nandeha tamin’Andriamanitra izy »! Tsy natokana ho an’ny mahery fo malaza ihany izany; azon’ny reny mpikarakara tokantrano, ny mpianatra, ny mpamboly atao koa. Anio, asao hiaraka aminao Andriamanitra amin’ny asa tsotra rehetra: « Tompo ô, miaraha amiko amin’izay ataoko. » Mety hitondra izany marika izany koa ny fiainanao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, comme Hénoc, je veux marcher avec toi chaque jour ; reste à mes côtés dans mes tâches ordinaires et garde-moi à ton pas. Amen.",
+        "mg": "Tompo ô, tahaka an’i Enoka, te hiara-mandeha Aminao isan’andro aho; aoka ho eo anilako amin’ny asako andavanandro Ianao, ary ampandehano mitovy dingana Aminao aho. Amena."
+      }
+    },
+    {
+      "date": "01-27",
+      "ref": {
+        "book": "GAL",
+        "chapter": 5,
+        "verseStart": 25
+      },
+      "title": {
+        "fr": "Marcher au pas de l’Esprit",
+        "mg": "Mandeha araka ny Fanahy"
+      },
+      "toriteny": {
+        "fr": "Pour le défilé du 26 juin, les élèves s’entraînent pendant des semaines à marcher au même pas, en suivant le rythme du tambour. Un seul qui marche à sa guise suffit à désordonner la file. Paul écrit : « Si nous vivons par l’Esprit, marchons aussi selon l’Esprit. » Le Saint-Esprit nous a donné la vie nouvelle ; il veut maintenant diriger nos pas. Marcher selon l’Esprit, c’est écouter sa voix intérieure, se laisser corriger, suivre son rythme plutôt que nos impulsions. Quand la colère monte, quand la tentation se présente, quand l’égoïsme nous pousse, l’Esprit nous rappelle l’amour, la patience, la douceur. Aujourd’hui, avant chaque décision importante, prends une seconde pour demander : « Saint-Esprit, que veux-tu ? » Puis obéis avec confiance. Celui qui t’a donné la vie sait aussi te conduire.",
+        "mg": "Ho an’ny filaharana amin’ny 26 jona, miofana mandritra ny herinandro maro ny mpianatra mba handeha mitovy dingana, manaraka ny gadon’ny amponga. Ampy hanakorontana ny filaharana ny iray mandeha araka ny sitrapony. Hoy i Paoly: « Raha velon’ny Fanahy isika, dia aoka handeha araka ny Fanahy. » Ny Fanahy Masina no nanome antsika fiainana vaovao; te hitarika ny dingantsika Izy izao. Ny mandeha araka ny Fanahy dia mihaino ny feony ao anatintsika, manaiky ho ahitsiny, manaraka ny gadony fa tsy ny fitarihan’ny filantsika. Rehefa misondrotra ny hatezerana, rehefa tonga ny fakam-panahy, rehefa manosika antsika ny fitiavan-tena, dia mampahatsiahy ny fitiavana, ny faharetana ary ny fahalemem-panahy ny Fanahy. Anio, alohan’ny fanapahan-kevitra lehibe tsirairay, makà fotoana fohy hanontaniana hoe: « Ry Fanahy Masina, inona no sitrakao? » Dia mankatoava amim-pitokisana. Izay nanome anao fiainana dia mahay mitarika anao koa."
+      },
+      "vavaka": {
+        "fr": "Seigneur, que ton Saint-Esprit conduise mes pas aujourd’hui ; apprends-moi à écouter sa voix et à marcher à son rythme plutôt qu’au mien. Amen.",
+        "mg": "Tompo ô, aoka ny Fanahy Masinao hitarika ny diako anio; ampianaro aho hihaino ny feony sy handeha araka ny gadony fa tsy araka ny ahy. Amena."
+      }
+    },
+    {
+      "date": "01-28",
+      "ref": {
+        "book": "COL",
+        "chapter": 2,
+        "verseStart": 6
+      },
+      "title": {
+        "fr": "Continuer comme on a commencé",
+        "mg": "Mandehana ao Aminy"
+      },
+      "toriteny": {
+        "fr": "Le jour du mariage, tout le monde est ému ; mais c’est dans les années qui suivent, jour après jour, que l’amour se construit. La foi aussi commence par un oui, puis se vit dans la durée. Paul écrit : « Comme vous avez reçu le Seigneur Jésus-Christ, marchez en lui. » Nous avons reçu Jésus par grâce, avec un cœur simple et confiant. Nous sommes appelés à continuer de la même manière : non par nos seuls efforts, mais en restant attachés à lui, enracinés en lui. La fin de janvier approche, et les élans du début d’année risquent de retomber. Mais marcher en Christ n’est pas un sprint, c’est un long chemin. Aujourd’hui, souviens-toi du jour où tu as dit oui à Jésus, ou renouvelle ce oui maintenant. Puis fais un pas de plus avec lui. Celui qui a commencé l’œuvre la poursuivra.",
+        "mg": "Amin’ny andro fanambadiana, samy voahetsika ny rehetra; nefa ao anatin’ny taona manaraka, andro aman’andro, no anorenana ny fitiavana. Toy izany koa ny finoana: manomboka amin’ny hoe « eny » izy, dia iainana amin’ny faharetana. Hoy i Paoly: « Koa tahaka ny nandraisanareo an’i Kristy Jesosy Tompo, dia mandehana ao aminy araka izany koa. » Noraisintsika tamin’ny fahasoavana i Jesosy, tamin’ny fo tsotra sy matoky. Antsoina hanohy toy izany koa isika: tsy amin’ny ezaka ataontsika irery, fa amin’ny fikambanana Aminy sy ny fiorenana ao Aminy. Efa ho tapitra ny volana janoary, ary mety hihena ny hafanam-po tamin’ny fiandohan’ny taona. Nefa tsy hazakazaka fohy ny fandehanana ao amin’i Kristy, fa dia lavitra. Anio, tsarovy ny andro nilazanao hoe « eny » tamin’i Jesosy, na havaozy izany « eny » izany izao. Dia manaova dingana iray hafa miaraka Aminy. Izay nanomboka ny asa no hanohy azy."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, je t’ai reçu par grâce ; aide-moi à marcher en toi avec la même confiance, chaque jour, sans me lasser. Amen.",
+        "mg": "Jesosy ô, noraisiko tamin’ny fahasoavana Ianao; ampio aho handeha ao Aminao amin’izany fitokisana izany ihany, isan’andro, tsy ho reraka. Amena."
+      }
+    },
+    {
+      "date": "01-29",
+      "ref": {
+        "book": "1TH",
+        "chapter": 4,
+        "verseStart": 1
+      },
+      "title": {
+        "fr": "Plaire à Dieu, de progrès en progrès",
+        "mg": "Mitombo bebe kokoa"
+      },
+      "toriteny": {
+        "fr": "Un jeune plant de riz repiqué ne devient pas épi en un jour. Il grandit doucement, semaine après semaine, jusqu’à la moisson. Paul félicite les chrétiens de Thessalonique : ils ont appris « comment vous devez vous conduire et plaire à Dieu », et ils le font déjà. Pourtant il ajoute : marchez « de progrès en progrès ». Plaire à Dieu n’est pas une étape franchie une fois pour toutes ; c’est une croissance continue. Il n’y a pas de retraite dans la vie spirituelle ! Cela ne doit pas nous décourager, mais nous motiver : Dieu se réjouit de chaque pas en avant. Ce mois-ci, tu as peut-être commencé à lire la Bible, à prier le matin, à pardonner. Bravo ! Aujourd’hui, choisis un domaine où tu veux progresser encore un peu. Avec Dieu, le meilleur est toujours devant.",
+        "mg": "Tsy tonga dia mamoa ao anatin’ny indray andro ny ketsa vao nafindra. Mitombo moramora izy, isan-kerinandro, mandra-pahatongan’ny fijinjana. Midera ny Kristiana tany Tesalonika i Paoly: efa noraisin’izy ireo « izay mety handehananareo sy hanaovanareo ny sitrapon’Andriamanitra », ary efa manao izany izy ireo. Kanefa nampiany hoe: « no hitomboanareo bebe kokoa. » Tsy dingana iray vita indray mandeha ho mandrakizay ny fanaovana ny sitrapon’Andriamanitra; fitomboana tsy mitsahatra izany. Tsy misy fisotroan-dronono ao amin’ny fiainana ara-panahy! Tsy tokony hampahakivy antsika izany, fa hampahery antsika: faly Andriamanitra amin’ny dingana tsirairay mandroso. Tamin’ity volana ity, angamba nanomboka namaky Baiboly ianao, nivavaka maraina, namela heloka. Arahabaina! Anio, mifidiana sehatra iray tianao hitomboana bebe kokoa. Miaraka amin’Andriamanitra, eo aloha foana ny tsara indrindra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci pour chaque pas accompli ce mois-ci ; fais-moi grandir encore, de progrès en progrès, pour te plaire toujours davantage. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho noho ny dingana tsirairay vita tamin’ity volana ity; ampitomboy bebe kokoa aho mba hankasitrahanao hatrany. Amena."
+      }
+    },
+    {
+      "date": "01-30",
+      "ref": {
+        "book": "LUK",
+        "chapter": 9,
+        "verseStart": 23
+      },
+      "title": {
+        "fr": "Chaque jour, porter sa croix",
+        "mg": "Mitondra ny hazo fijaliana isan’andro"
+      },
+      "toriteny": {
+        "fr": "Le cultivateur ne va pas à la rizière une seule fois dans l’année : il y retourne chaque matin, même sous la pluie, même fatigué. Suivre Jésus ressemble à cela. Il dit à tous : « Si quelqu’un veut venir après moi, qu’il renonce à lui-même, qu’il se charge chaque jour de sa croix, et qu’il me suive. » Remarque les mots « chaque jour ». Être disciple n’est pas une décision isolée, mais un choix renouvelé chaque matin. Renoncer à soi-même, c’est dire non à l’orgueil, à la paresse, à l’égoïsme, pour dire oui à Jésus. Porter sa croix, c’est accepter le prix de la fidélité : un sacrifice, une moquerie, un renoncement. Mais nous ne marchons pas seuls : nous suivons Celui qui a porté la croix avant nous. Aujourd’hui, dis-lui de nouveau : « Je te suis. »",
+        "mg": "Tsy indray mandeha monja isan-taona no mankany an-tanimbary ny mpamboly: miverina any isa-maraina izy, na dia avy aza ny orana, na dia sasatra aza izy. Toy izany koa ny fanarahana an’i Jesosy. Hoy Izy tamin’ny rehetra: « Raha misy ta-hanaraka Ahy, aoka izy handà ny tenany, dia hitondra ny hazo fijaliany isan’andro ka hanaraka Ahy. » Mariho ny teny hoe « isan’andro ». Tsy fanapahan-kevitra indray mandeha ny maha-mpianatra, fa safidy havaozina isa-maraina. Ny mandà ny tena dia milaza hoe « tsia » amin’ny avonavona, ny hakamoana, ny fitiavan-tena, mba hilazana hoe « eny » amin’i Jesosy. Ny mitondra ny hazo fijaliana dia manaiky ny vidin’ny fahatokiana: sorona, fanesoana, fahafoizana. Nefa tsy mandeha irery isika: manaraka Ilay efa nitondra ny hazo fijaliana nialoha antsika. Anio, lazao Aminy indray hoe: « Manaraka Anao aho. »"
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, aujourd’hui encore je choisis de te suivre ; donne-moi la force de renoncer à moi-même et de porter ma croix avec amour. Amen.",
+        "mg": "Jesosy ô, anio indray dia mifidy ny hanaraka Anao aho; omeo hery aho handà ny tenako sy hitondra ny hazo fijaliako amim-pitiavana. Amena."
+      }
+    },
+    {
+      "date": "01-31",
+      "ref": {
+        "book": "COL",
+        "chapter": 1,
+        "verseStart": 10
+      },
+      "title": {
+        "fr": "Une vie digne du Seigneur",
+        "mg": "Mandeha miendrika ny Tompo"
+      },
+      "toriteny": {
+        "fr": "En ce dernier jour de janvier, regardons le chemin parcouru. Nous avons commencé en cherchant ce qui plaît au Seigneur ; nous avons laissé le passé, reçu et donné le pardon, pris de nouvelles habitudes, appris à marcher avec Dieu. Paul résume ce chemin dans sa prière pour les Colossiens : « pour marcher d’une manière digne du Seigneur et lui être entièrement agréables, portant des fruits en toutes sortes de bonnes œuvres et croissant par la connaissance de Dieu ». Voilà le programme des onze mois à venir : marcher, plaire, porter du fruit, grandir. Comme un manguier qui donne ses fruits saison après saison, ta vie peut nourrir ceux qui t’entourent. Aujourd’hui, remercie Dieu pour ce mois et confie-lui la suite. Le nouveau départ continue : chaque jour est une occasion de lui plaire.",
+        "mg": "Amin’ity andro farany amin’ny volana janoary ity, andeha hojerentsika ny lalana efa nodiavina. Nanomboka tamin’ny fitadiavana izay ankasitrahan’ny Tompo isika; namela ny lasa, nandray sy nanome famelan-keloka, nanana fahazarana vaovao, nianatra niara-nandeha tamin’Andriamanitra. Mamintina izany lalana izany i Paoly ao amin’ny vavaka nataony ho an’ny Kolosiana: « mba handehananareo miendrika ny Tompo, hanaovana ny sitrapony amin’ny zavatra rehetra, dia mahavokatra amin’ny asa tsara rehetra sady mitombo amin’ny fahalalana tsara an’Andriamanitra. » Izany no fandaharana ho an’ny iraika ambin’ny folo volana ho avy: mandeha, manao ny sitrapony, mamoa, mitombo. Tahaka ny hazo manga mamoa isaky ny vanim-potoana, afaka mamelona ireo manodidina anao ny fiainanao. Anio, misaora an’Andriamanitra noho ity volana ity ary ankino Aminy ny manaraka. Mitohy ny fiandohana vaovao: fotoana hahafaliana Azy ny andro tsirairay."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci pour ce mois de nouveau départ ; aide-moi à marcher d’une manière digne de toi, à porter du fruit et à te plaire en toutes choses. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho noho ity volana fiandohana vaovao ity; ampio aho handeha miendrika Anao, hamoa ary hanao izay sitrakao amin’ny zavatra rehetra. Amena."
+      }
+    }
+  ]
+}

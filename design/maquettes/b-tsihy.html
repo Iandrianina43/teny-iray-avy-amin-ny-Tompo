@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="mg">
+<head>
+<meta charset="utf-8">
+<title>B · Tsihy</title>
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff}
+  .phone{width:390px;height:844px;position:relative;overflow:hidden;background:#FFFFFF;color:#1F2A63;font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 14px}
+  .brand{display:flex;align-items:center;gap:10px;font:700 17px "Familjen Grotesk"}
+  .lang{font:600 13px "Familjen Grotesk";color:#1F2A63;border:1.5px solid #1F2A63;border-radius:10px;padding:7px 11px}
+  /* bande tressée : deux rangs de lanières décalés */
+  .weave{height:13px;background:
+     repeating-linear-gradient(90deg,#9C3D74 0 16px,transparent 16px 22px,#1F2A63 22px 38px,transparent 38px 44px) 0 8px/100% 5px repeat-x,
+     repeating-linear-gradient(90deg,#1F2A63 0 16px,transparent 16px 22px,#9C3D74 22px 38px,transparent 38px 44px) 0 0/100% 5px repeat-x}
+  .head{padding:22px 24px 0;display:flex;justify-content:space-between;align-items:flex-end}
+  .date{font:700 28px/1.05 "Familjen Grotesk";margin:0;letter-spacing:-.02em}
+  .day{font:600 13px "Familjen Grotesk";color:#9C3D74;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
+  .badge{font:600 12px "Familjen Grotesk";background:#F3E6EE;color:#7E2E5D;border-radius:999px;padding:6px 10px}
+  .theme{margin:8px 24px 0;font-size:14px;color:#4A556B}
+  .verse{margin:22px 24px 0;padding:0 0 0 0}
+  .title{font:600 14px "Familjen Grotesk";color:#9C3D74;margin:0 0 10px}
+  .vtext{font:italic 400 24px/1.42 "Literata";margin:0;color:#16213B}
+  .ref{display:inline-block;margin-top:14px;font:700 14px "Familjen Grotesk";color:#1F2A63;border-bottom:2px solid #9C3D74;padding-bottom:2px}
+  .steps{margin:26px 16px 0;border:1px solid #E3E6EF;border-radius:18px;overflow:hidden}
+  .step{display:flex;gap:14px;align-items:center;padding:16px 18px;border-top:1px solid #E3E6EF}
+  .step:first-child{border-top:0}
+  .num{width:30px;height:30px;flex:none;border-radius:8px;display:grid;place-items:center;font:700 14px "Familjen Grotesk";color:#fff;background:#1F2A63}
+  .step:nth-child(2) .num{background:#9C3D74}
+  .step:nth-child(3) .num{background:#fff;color:#1F2A63;border:1.5px solid #1F2A63}
+  .st{flex:1}
+  .st b{display:block;font:700 16px "Familjen Grotesk"}
+  .st span{font-size:13.5px;color:#4A556B}
+  .chev{width:20px;height:20px;fill:none;stroke:#7A8599;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .share{margin:14px 16px 0;display:flex;gap:10px}
+  .btn{flex:1;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font:600 15px "Familjen Grotesk";border:1.5px solid #1F2A63;background:#fff;color:#1F2A63}
+  .btn.main{background:#1F2A63;color:#fff}
+  .tabs{position:absolute;left:0;right:0;bottom:0;height:78px;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-top:1px solid #E3E6EF;padding-bottom:10px}
+  .tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:600 11.5px "Familjen Grotesk";color:#7A8599;position:relative}
+  .tab.on{color:#1F2A63}
+  .tab.on::before{content:"";position:absolute;top:0;width:36px;height:3px;background:#9C3D74;border-radius:0 0 3px 3px}
+  svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div class="phone">
+  <div class="top">
+    <div class="brand">
+      <svg viewBox="40 12 176 224" width="18" height="23" aria-hidden="true"><path fill="#1F2A63" d="M98 22H122V100H98ZM98 134H122V226H98ZM134 22H158V66H134ZM134 100H158V226H134Z"/><path fill="#9C3D74" d="M50 72H92V94H50ZM128 72H206V94H128ZM50 106H128V128H50ZM164 106H206V128H164Z"/></svg>
+      Teny iray
+    </div>
+    <span class="lang">MG</span>
+  </div>
+  <svg width="390" height="16" aria-hidden="true" style="display:block"><defs><pattern id="w" width="32" height="16" patternUnits="userSpaceOnUse"><rect x="2" y="3" width="13" height="4" fill="#9C3D74"/><rect x="2" y="9" width="13" height="4" fill="#9C3D74"/><rect x="19" y="2" width="4" height="12" fill="#1F2A63"/><rect x="26" y="2" width="4" height="12" fill="#1F2A63"/></pattern></defs><rect width="390" height="16" fill="url(#w)"/></svg>
+
+  <div class="head">
+    <div>
+      <p class="day">Alahady</p>
+      <h1 class="date">6 Desambra</h1>
+    </div>
+    <span class="badge">Anio</span>
+  </div>
+  <p class="theme">Volana : Ny fanantenana sy ny fiavian'ny Mpamonjy</p>
+
+  <figure class="verse">
+    <p class="title">Solofo eo amin'ny fototra taloha</p>
+    <blockquote class="vtext">« Ary hisy Solofo mitsimoka eo amin' ny fototr' i Jese, ary hisy mitrebona avy eo amin' ny fakany »</blockquote>
+    <span class="ref">Isaia 11:1</span>
+  </figure>
+
+  <div class="steps">
+    <div class="step"><span class="num">1</span><div class="st"><b>Toriteny</b><span>Kininina antitra notapahina… · 2 min</span></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div>
+    <div class="step"><span class="num">2</span><div class="st"><b>Vavaka</b><span>Tompo ô, eo amin'izay tsy ahitako…</span></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div>
+    <div class="step"><span class="num">3</span><div class="st"><b>Vita, novakiako</b><span>Andro 12 nifanesy</span></div><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></div>
+  </div>
+
+  <div class="share">
+    <button class="btn main"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>Zarao</button>
+    <button class="btn"><svg class="i" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Adikao</button>
+  </div>
+
+  <nav class="tabs">
+    <a class="tab on"><svg class="i" viewBox="0 0 24 24"><path d="M3 17h18"/><path d="M7 17a5 5 0 0 1 10 0"/><path d="M12 5v3"/><path d="M5 10l1.6 1.6"/><path d="M19 10l-1.6 1.6"/></svg>Anio</a>
+    <a class="tab"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Tetiandro</a>
+    <a class="tab"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Fikirakirana</a>
+  </nav>
+</div>
+</body>
+</html>

@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+!.env.example
+
+# textes bibliques téléchargés (npm run bibles)
+/scripts/bible-src/
+
+# abonnements enregistrés en local (tests sans Supabase)
+/.data/
+build.log

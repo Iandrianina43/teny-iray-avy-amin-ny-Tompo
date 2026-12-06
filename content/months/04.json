@@ -1,0 +1,639 @@
+{
+  "month": 4,
+  "theme": {
+    "fr": "La croix et la vie nouvelle",
+    "mg": "Ny hazofijaliana sy ny fiainana vaovao"
+  },
+  "days": [
+    {
+      "date": "04-01",
+      "ref": {
+        "book": "ISA",
+        "chapter": 53,
+        "verseStart": 5
+      },
+      "title": {
+        "fr": "Blessé à notre place",
+        "mg": "Voalefona ho solontsika"
+      },
+      "toriteny": {
+        "fr": "Quand un enfant casse la vitre du voisin, il arrive que son père paie la réparation de sa poche, sans un mot de reproche. L’enfant rentre libre, mais le père porte le prix. Des siècles à l’avance, Ésaïe décrit un Serviteur qui fait bien plus : il est blessé pour nos péchés, brisé pour nos iniquités. Le châtiment qui nous donne la paix tombe sur lui, et ses meurtrissures deviennent notre guérison. Ce mois-ci, nous regardons la croix de Jésus. Elle n’est pas d’abord un bijou ou une décoration, mais le lieu où quelqu’un a payé ce que nous devions. Aujourd’hui, prends un moment de silence et dis simplement : « C’était pour moi. » Laisse la reconnaissance remplir ton cœur. Celui qui a porté tes fautes peut aussi guérir les blessures que tu caches.",
+        "mg": "Indraindray, rehefa misy zaza mamaky ny varavarankelin’ ny mpifanolo-bodirindrina, ny rainy no mandoa ny fanamboarana amin’ ny volany, tsy misy teny fanakianana akory. Afaka ny zaza, fa ny ray no mitondra ny vidiny. Taonjato maro mialoha, i Isaia dia efa nilaza ny amin’ ny Mpanompo iray manao mihoatra lavitra noho izany: voalefona noho ny fahadisoantsika Izy, notorotoroina noho ny helotsika. Taminy no nianjeran’ ny fampijaliana nahazoantsika fihavanana, ary ny dian-kapoka taminy no nahasitranana antsika. Amin’ ity volana ity, dia hibanjina ny hazofijalian’ i Jesosy isika. Tsy haingo fotsiny izy io, fa toerana nandoavan’ Olona iray ny trosantsika. Androany, mangina kely ary lazao hoe: « Ho ahy izany. » Avelao hameno ny fonao ny fisaorana. Izay nitondra ny helokao dia mahasitrana koa ny fery afeninao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, merci d’avoir été blessé à ma place ; apprends-moi à ne jamais oublier le prix de ma paix et guéris les blessures que je cache. Amen.",
+        "mg": "Jesosy ô, misaotra Anao aho fa voalefona ho solovako Ianao; ampianaro aho tsy hanadino ny vidin’ ny fiadanako, ary sitrano ny fery afeniko. Amena."
+      }
+    },
+    {
+      "date": "04-02",
+      "ref": {
+        "book": "ROM",
+        "chapter": 5,
+        "verseStart": 8
+      },
+      "title": {
+        "fr": "Aimé quand j’étais encore loin",
+        "mg": "Notiavina fony mbola lavitra"
+      },
+      "toriteny": {
+        "fr": "Nous aimons facilement ceux qui nous rendent service, qui sont polis, qui méritent notre affection. Mais aimer quelqu’un qui nous a blessés, ignorés ou trahis, c’est une autre histoire. Paul écrit que Dieu prouve son amour d’une manière unique : lorsque nous étions encore des pécheurs, Christ est mort pour nous. Il n’a pas attendu que nous soyons meilleurs, propres ou dignes. Il est venu nous chercher tout en bas. Cela change tout : tu n’as pas à gagner l’amour de Dieu, tu peux seulement le recevoir. Aujourd’hui, si tu te sens indigne, rappelle-toi que la croix a été dressée pour des gens comme toi. Puis pense à une personne difficile autour de toi : comment lui montrer un peu de cet amour gratuit ? Tu es aimé, non parce que tu es parfait, mais parce que Dieu est amour.",
+        "mg": "Mora ny tia izay manao soa amintsika, izay manaja antsika, izay mendrika ny fitiavantsika. Fa ny tia olona nandratra antsika, nanao tsinontsinona antsika na namadika antsika, zavatra hafa tanteraka izany. Hoy i Paoly: Andriamanitra mampiseho ny fitiavany antsika, satria fony mbola mpanota isika, dia maty hamonjy antsika Kristy. Tsy niandry antsika ho tsara kokoa, na ho madio, na ho mendrika Izy. Tonga nitady antsika tany amin’ ny farany ambany indrindra Izy. Manova ny zava-drehetra izany: tsy mila mitady ho mendrika ny fitiavan’ Andriamanitra ianao, fa raiso fotsiny izany. Androany, raha mahatsapa ho tsy mendrika ianao, tsarovy fa ho an’ ny olona tahaka anao no nanorenana ny hazofijaliana. Eritrereto koa ny olona sarotra manodidina anao: ahoana no hanehoanao aminy izany fitiavana maimaimpoana izany? Tiana ianao, tsy noho ianao tonga lafatra, fa satria fitiavana Andriamanitra."
+      },
+      "vavaka": {
+        "fr": "Père, merci de m’avoir aimé quand j’étais encore loin de toi ; aide-moi à aimer aujourd’hui ceux qui me semblent difficiles à aimer. Amen.",
+        "mg": "Ray ô, misaotra Anao aho fa tia ahy Ianao fony mbola lavitra Anao aho; ampio aho ho tia androany ireo olona heveriko ho sarotra tiavina. Amena."
+      }
+    },
+    {
+      "date": "04-03",
+      "ref": {
+        "book": "JOH",
+        "chapter": 15,
+        "verseStart": 13
+      },
+      "title": {
+        "fr": "Le plus grand amour",
+        "mg": "Fitiavana tsy manam-paharoa"
+      },
+      "toriteny": {
+        "fr": "Imagine : pendant une inondation, un jeune homme se jette à l’eau pour sauver un enfant qu’il ne connaît même pas. Donner sa vie, ou même la risquer, pour quelqu’un d’autre nous bouleverse, parce que c’est rare. Jésus dit : il n’y a pas de plus grand amour que de donner sa vie pour ses amis. Ce n’était pas une théorie : quelques heures plus tard, il marchait vers la croix. Et c’est nous qu’il appelle ses amis ! Sa mort n’était pas un accident, mais un don volontaire. Aujourd’hui, l’amour de Jésus t’invite à donner un peu de toi-même : ton temps à un malade, ton écoute à un ami découragé, ton aide à un voisin. On ne donne pas toujours sa vie d’un seul coup ; on peut aussi la donner par petits morceaux, chaque jour.",
+        "mg": "Alaivo sary hoe: nandritra ny tondra-drano, nisy tovolahy iray nitsambikina tao anaty rano hamonjy zaza tsy fantany akory. Mampihetsi-po antsika ny olona manolotra ny ainy, na manao vivery ny ainy, ho an’ ny hafa, satria tsy fahita matetika izany. Hoy Jesosy: Tsy misy manana fitiavana lehibe noho izao, dia ny manolotra ny ainy hamonjy ny sakaizany. Tsy teny fotsiny izany, fa ora vitsy taorian’ izay dia nandeha ho any amin’ ny hazofijaliana Izy. Ary isika no antsoiny hoe sakaizany! Tsy loza tsy nampoizina ny fahafatesany, fa fanomezana natolony an-tsitrapo. Androany, ny fitiavan’ i Jesosy dia manentana anao hanome kely amin’ ny tenanao: ny fotoananao ho an’ ny marary, ny sofinao ho an’ ny namana kivy, ny tananao ho an’ ny mpifanolo-bodirindrina. Tsy voatery atolotra indray mandeha ny aina; azo atolotra tsikelikely isan’ andro koa izany."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, toi qui as donné ta vie pour tes amis, apprends-moi à offrir aujourd’hui un peu de mon temps et de mon cœur à ceux qui en ont besoin. Amen.",
+        "mg": "Jesosy ô, Ianao izay nanolotra ny ainao ho an’ ny sakaizanao, ampianaro aho hanolotra androany kely amin’ ny fotoanako sy ny foko ho an’ izay mila izany. Amena."
+      }
+    },
+    {
+      "date": "04-04",
+      "ref": {
+        "book": "1PE",
+        "chapter": 2,
+        "verseStart": 24
+      },
+      "title": {
+        "fr": "Morts au péché, vivants pour le bien",
+        "mg": "Maty ny amin’ ny ota, velona ho an’ ny marina"
+      },
+      "toriteny": {
+        "fr": "Le zébu qui tire la charrette porte tout le poids, tandis que le paysan marche à côté, les mains libres. Pierre nous dit que Jésus a porté lui-même nos péchés en son corps sur le bois. Tout le poids de nos fautes, il l’a pris sur lui. Mais Pierre ajoute un but : afin que, morts aux péchés, nous vivions pour la justice. La croix ne nous libère pas seulement d’un fardeau ; elle nous ouvre une nouvelle direction. Si Jésus a porté ce péché-là, pourquoi le remettre sur nos épaules ? Aujourd’hui, identifie une habitude qui t’alourdit : un mensonge facile, une colère, une dépendance. Dis-lui non au nom de Celui qui l’a porté pour toi, et choisis une action juste à la place. Par ses meurtrissures tu as été guéri : tu peux marcher comme une personne libre.",
+        "mg": "Ny omby misintona sarety no mitondra ny lanjany rehetra, fa ny tantsaha kosa mandeha eo anilany, malalaka ny tanany. Hoy i Petera: Jesosy no nitondra ny fahotantsika tamin’ ny tenany teo ambonin’ ny hazo. Noraisiny ho azy avokoa ny lanjan’ ny helotsika rehetra. Nefa nampian’ i Petera ny tanjona: mba ho faty ny amin’ ny ota isika, fa ho velona ny amin’ ny fahamarinana. Tsy fanafahana amin’ ny entana mavesatra fotsiny no omen’ ny hazofijaliana, fa lalana vaovao koa. Raha efa nentin’ i Jesosy io ota io, nahoana isika no hilanja azy indray? Androany, tadiavo ny fahazarana iray mampavesatra anao: lainga mora atao, hatezerana, fiankinan-doha. Laviro izany amin’ ny anaran’ Ilay nitondra azy ho anao, ary safidio ny hanao zavatra marina ho solony. Ny dian-kapoka taminy no nahasitranana anao: afaka mandeha ho olona afaka tokoa ianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, tu as porté mes péchés sur le bois ; donne-moi la force de ne pas les reprendre et de vivre aujourd’hui pour ce qui est juste. Amen.",
+        "mg": "Jesosy ô, Ianao no nitondra ny fahotako teo ambonin’ ny hazo; omeo hery aho tsy hilanja azy indray, fa ho velona androany ho an’ ny marina. Amena."
+      }
+    },
+    {
+      "date": "04-05",
+      "ref": {
+        "book": "LUK",
+        "chapter": 23,
+        "verseStart": 42,
+        "verseEnd": 43
+      },
+      "title": {
+        "fr": "Souviens-toi de moi",
+        "mg": "Tsarovy aho"
+      },
+      "toriteny": {
+        "fr": "Sur une colline, trois croix. À côté de Jésus, un brigand qui n’a plus rien à offrir : ni bonnes œuvres, ni temps pour réparer ses fautes, ni réputation. Il ne lui reste qu’une prière simple : « Souviens-toi de moi, quand tu viendras dans ton règne. » Et Jésus, au milieu de sa propre souffrance, lui répond : « Aujourd’hui tu seras avec moi dans le paradis. » Pas de longue liste de conditions, pas de période d’essai : la grâce, immédiatement. Cet homme est le premier à recevoir le fruit de la croix. Peut-être penses-tu qu’il est trop tard pour toi, ou que tu as trop gâché ta vie. Cette scène te dit le contraire. Aujourd’hui, fais la même prière, avec tes mots. Jésus ne repousse jamais celui qui se tourne vers lui, même à la dernière heure.",
+        "mg": "Teo amin’ ny havoana iray, nisy hazofijaliana telo. Teo anilan’ i Jesosy, nisy jiolahy iray tsy nanana na inona na inona hatolotra intsony: tsy nanana asa tsara, tsy nanana fotoana hanonerana, tsy nanana laza tsara. Vavaka tsotra iray ihany no sisa nananany: « Jesosy ô, tsarovy aho, rehefa avy amin’ ny fanjakanao Hianao. » Ary i Jesosy, na dia teo am-pijaliana aza, dia namaly azy hoe: « Anio no hihaonanao amiko any Paradisa. » Tsy nisy fepetra maro, tsy nisy fotoam-panandramana: fahasoavana avy hatrany. Io lehilahy io no voalohany nandray ny vokatry ny hazofijaliana. Angamba ianao mihevitra fa tara loatra ho anao, na efa nosimbanao loatra ny fiainanao. Io tantara io dia milaza ny mifanohitra amin’ izany. Androany, ataovy izany vavaka izany, amin’ ny teninao. Tsy mandroaka izay mitodika Aminy mihitsy i Jesosy, na dia amin’ ny ora farany aza."
+      },
+      "vavaka": {
+        "fr": "Jésus, souviens-toi de moi dans ta grâce, et aide-moi à croire qu’il n’est jamais trop tard pour revenir à toi. Amen.",
+        "mg": "Jesosy ô, tsarovy aho amin’ ny fahasoavanao, ary ampio aho hino fa tsy misy tara mihitsy ny hiverina Aminao. Amena."
+      }
+    },
+    {
+      "date": "04-06",
+      "ref": {
+        "book": "1CO",
+        "chapter": 1,
+        "verseStart": 18
+      },
+      "title": {
+        "fr": "La folie qui sauve",
+        "mg": "Fahadalana mamonjy"
+      },
+      "toriteny": {
+        "fr": "Pour certains, prier avant un examen, aller au culte le dimanche ou pardonner au lieu de se venger paraît naïf, voire ridicule. Ce n’est pas nouveau. Paul écrivait déjà que la prédication de la croix est une folie pour ceux qui périssent. Un Messie crucifié semblait absurde aux sages de son époque. Mais Paul ajoute : pour nous qui sommes sauvés, elle est une puissance de Dieu. Ce qui paraît faible aux yeux du monde est précisément ce qui transforme les vies, guérit les familles et relève les désespérés. N’aie donc pas honte de ta foi au travail, à l’école ou parmi tes amis. Tu n’as pas besoin de grands discours : laisse simplement la puissance de la croix se voir dans ta douceur, ton honnêteté et ta paix. Ce que le monde appelle folie est ta plus grande force.",
+        "mg": "Ho an’ ny sasany, ny mivavaka alohan’ ny fanadinana, ny mankany am-piangonana isaky ny alahady, na ny mamela heloka toy izay mamaly faty, dia toa hadalana sy zavatra mampihomehy. Tsy zava-baovao izany. Efa nanoratra i Paoly fa ny teny ny amin’ ny hazofijaliana dia fahadalana amin’ izay ho very. Mesia nohomboana: toa tsy nisy dikany izany tamin’ ny olon-kendry tamin’ izany andro izany. Nefa hoy i Paoly: herin’ Andriamanitra kosa izany amintsika izay hovonjena. Ny zavatra hita ho malemy eo imason’ izao tontolo izao no tena manova fiainana, manasitrana fianakaviana ary manarina ny kivy. Koa aza menatra ny finoanao any am-piasana, any am-pianarana na eo amin’ ny namanao. Tsy mila kabary lehibe ianao: avelao hiseho amin’ ny halemem-panahinao, ny fahamarinanao ary ny fiadananao ny herin’ ny hazofijaliana. Izay antsoin’ izao tontolo izao hoe hadalana no herinao lehibe indrindra."
+      },
+      "vavaka": {
+        "fr": "Seigneur, délivre-moi de la honte de ma foi et fais que la puissance de ta croix se voie aujourd’hui dans mes paroles et dans mes actes. Amen.",
+        "mg": "Tompo ô, afaho amin’ ny fahamenarana ny finoako aho, ary ataovy hiseho androany amin’ ny teniko sy ny asako ny herin’ ny hazofijalianao. Amena."
+      }
+    },
+    {
+      "date": "04-07",
+      "ref": {
+        "book": "EPH",
+        "chapter": 2,
+        "verseStart": 8
+      },
+      "title": {
+        "fr": "Un cadeau, pas un salaire",
+        "mg": "Fanomezana fa tsy karama"
+      },
+      "toriteny": {
+        "fr": "À la fin du mois, le salaire arrive parce qu’on a travaillé : on l’a mérité. Un cadeau d’anniversaire, lui, ne se mérite pas ; on le reçoit avec gratitude. Paul affirme que notre salut appartient à la seconde catégorie : c’est par la grâce que vous êtes sauvés, par le moyen de la foi, et cela ne vient pas de vous, c’est le don de Dieu. Beaucoup de chrétiens vivent pourtant comme des employés inquiets, cherchant à gagner la faveur de Dieu par leurs efforts. La croix nous dit : tout est déjà payé. Nos bonnes œuvres ne sont pas le prix du salut, mais la réponse d’un cœur reconnaissant. Aujourd’hui, dépose la peur de ne jamais en faire assez. Reçois la grâce comme un enfant reçoit un cadeau, et laisse ta joie déborder en service.",
+        "mg": "Isaky ny faran’ ny volana dia tonga ny karama satria niasa isika: vokatry ny asantsika izany. Fa ny fanomezana amin’ ny tsingerin-taona kosa tsy azo amin’ ny asa; raisina amin’ ny tsiky sy ny fisaorana izany. Hoy i Paoly fa amin’ ny karazana faharoa no misy ny famonjena antsika: fahasoavana no namonjena anareo amin’ ny finoana, ary tsy avy aminareo izany, fa fanomezana avy amin’ Andriamanitra. Maro anefa ny Kristianina miaina toy ny mpiasa manahy, mitady hahazo ny fankasitrahan’ Andriamanitra amin’ ny ezaka ataony. Ny hazofijaliana kosa milaza hoe: efa voaloa ny zavatra rehetra. Tsy vidin’ ny famonjena ny asa tsara ataontsika, fa valin’ ny fo feno fisaorana. Androany, apetraho ny tahotra sao tsy ampy mihitsy ny ataonao. Raiso ny fahasoavana tahaka ny fandraisan’ ny zaza fanomezana, ary avelao hipoitra ho fanompoana ny fifalianao."
+      },
+      "vavaka": {
+        "fr": "Père, merci pour le don gratuit de ton salut ; libère-moi de l’angoisse de devoir le mériter et fais de ma vie une réponse joyeuse à ta grâce. Amen.",
+        "mg": "Ray ô, misaotra Anao aho noho ny famonjena nomenao maimaimpoana; afaho amin’ ny fanahiana ny hitady ho mendrika azy aho, ary ataovy ho valim-pifaliana ho an’ ny fahasoavanao ny fiainako. Amena."
+      }
+    },
+    {
+      "date": "04-08",
+      "ref": {
+        "book": "GAL",
+        "chapter": 2,
+        "verseStart": 20
+      },
+      "title": {
+        "fr": "Christ vit en moi",
+        "mg": "Kristy no velona ato anatiko"
+      },
+      "toriteny": {
+        "fr": "Quand on greffe une bonne variété de manguier sur un jeune plant, l’arbre garde ses racines, mais c’est la nouvelle branche qui donne désormais les bons fruits. Paul décrit quelque chose de semblable : j’ai été crucifié avec Christ ; et si je vis, ce n’est plus moi qui vis, c’est Christ qui vit en moi. Le vieil homme orgueilleux et égoïste a été cloué à la croix avec Jésus. Ce qui vit maintenant en Paul, c’est la vie même du Fils de Dieu, qui l’a aimé et s’est livré pour lui. Aujourd’hui, avant chaque décision, demande-toi : « Comment Christ, qui vit en moi, agirait-il ici ? » Tu n’as pas à produire seul une vie sainte ; laisse-le vivre à travers toi. Celui qui t’a aimé jusqu’à la croix habite maintenant ton cœur.",
+        "mg": "Rehefa ampitsofohina amin’ ny zana-manga tanora ny sampana manga tsara karazana, mitoetra ihany ny fakan’ ny hazo, fa ny sampana vaovao no mamoa voankazo tsara manomboka izay. Toy izany koa no lazain’ i Paoly: Voahombo miaraka amin’ i Kristy amin’ ny hazofijaliana aho, ary tsy izaho intsony no velona, fa Kristy no velona ato anatiko. Ny toetra taloha feno avonavona sy fitiavan-tena dia nohomboana niaraka tamin’ i Jesosy. Ny velona ao amin’ i Paoly ankehitriny dia ny fiainan’ ny Zanak’ Andriamanitra, Izay tia azy ka nanolotra ny tenany hamonjy azy. Androany, alohan’ ny fanapahan-kevitra rehetra, anontanio ny tenanao hoe: « Ahoana no hataon’ i Kristy, Izay velona ato anatiko, eto? » Tsy irery ianao no tsy maintsy mamokatra fiainana masina; avelao Izy ho velona amin’ ny alalanao. Ilay tia anao hatramin’ ny hazofijaliana no monina ao am-ponao ankehitriny."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, toi qui m’as aimé et qui t’es livré pour moi, vis en moi aujourd’hui et guide chacune de mes décisions. Amen.",
+        "mg": "Jesosy ô, Ianao izay tia ahy ka nanolotra ny tenanao hamonjy ahy, mba ho velona ato anatiko androany anie Ianao ka hitarika ny fanapahan-kevitro rehetra. Amena."
+      }
+    },
+    {
+      "date": "04-09",
+      "ref": {
+        "book": "LUK",
+        "chapter": 23,
+        "verseStart": 34,
+        "cut": {
+          "fr": {
+            "to": "ce qu’ils font."
+          },
+          "mg": {
+            "to": "izay ataony."
+          }
+        }
+      },
+      "title": {
+        "fr": "Pardonner depuis la croix",
+        "mg": "Famelan-keloka teo amin’ ny hazofijaliana"
+      },
+      "toriteny": {
+        "fr": "Imagine : les clous, la foule qui se moque, les soldats qui se partagent tes vêtements en tirant au sort. Qui n’aurait pas crié sa colère ? Pourtant, la première parole de Jésus sur la croix rapportée par Luc est une prière : « Père, pardonne-leur, car ils ne savent ce qu’ils font. » Il intercède pour ceux-là mêmes qui le font souffrir. Ce pardon ouvre la porte au nôtre : si Jésus a pardonné à ses bourreaux, aucune faute n’est hors de portée de sa grâce. Nous entrons maintenant dans le thème du pardon. Commence par recevoir celui que Jésus t’offre. Puis pense à quelqu’un qui t’a blessé sans vraiment mesurer le mal qu’il faisait. Prie pour lui aujourd’hui, comme Jésus l’a fait. Le chemin du pardon commence souvent par une simple prière.",
+        "mg": "Alaivo sary: ny fantsika, ny vahoaka maneso, ny miaramila manao loka hizara ny fitafianao. Iza no tsy hiantsoantso noho ny hatezerana? Kanefa, araka ny Lioka, ny teny voalohany nolazain’ i Jesosy teo amin’ ny hazofijaliana dia vavaka: « Raiko ô, mamelà ny helony, fa tsy fantany izay ataony. » Nifona ho an’ ireo nampijaly Azy mihitsy Izy. Io famelan-keloka io no manokatra ny varavarana ho an’ ny famelana ny helotsika: raha namela ireo namono Azy i Jesosy, dia tsy misy ota tsy tratry ny fahasoavany. Miditra amin’ ny lohahevitra momba ny famelan-keloka isika izao. Atombohy amin’ ny fandraisana ny famelan-keloka atolotr’ i Jesosy anao. Avy eo, eritrereto ny olona nandratra anao nefa tsy nahatsapa tsara ny ratsy nataony. Ivavaho izy androany, tahaka ny nataon’ i Jesosy. Matetika dia vavaka tsotra no fiandohan’ ny lalan’ ny famelan-keloka."
+      },
+      "vavaka": {
+        "fr": "Père, merci pour le pardon que Jésus a demandé depuis la croix ; aide-moi à prier aujourd’hui pour ceux qui m’ont blessé et à leur pardonner. Amen.",
+        "mg": "Ray ô, misaotra Anao aho noho ny famelan-keloka nangatahin’ i Jesosy teo amin’ ny hazofijaliana; ampio aho hivavaka androany ho an’ izay nandratra ahy sy hamela ny helony. Amena."
+      }
+    },
+    {
+      "date": "04-10",
+      "ref": {
+        "book": "COL",
+        "chapter": 2,
+        "verseStart": 14
+      },
+      "title": {
+        "fr": "La dette clouée à la croix",
+        "mg": "Nohomboana ny trosa"
+      },
+      "toriteny": {
+        "fr": "Dans certains villages, l’épicier garde un cahier où sont notées les dettes de chacun : un kapoaka de riz, un peu d’huile, un savon. Tant que le nom est écrit, la dette pèse. Paul utilise une image semblable : il existait contre nous un acte, une liste d’ordonnances qui nous condamnaient. Mais Jésus a effacé cet acte et l’a détruit en le clouant à la croix. La page n’est pas seulement mise de côté : elle est annulée, clouée, terminée. Peut-être que l’ennemi te rappelle souvent tes fautes passées pour te décourager. Ce matin, réponds-lui avec foi : « Cette dette est clouée à la croix. » Tu n’as plus à vivre sous le poids de l’accusation. Relève la tête : en Christ, ton compte est réglé, et tu peux avancer libre.",
+        "mg": "Any amin’ ny tanàna sasany dia mbola manana kahie ny mpivarotra enti-mitana ny trosan’ ny tsirairay: kapoaka vary iray, menaka kely, savony. Raha mbola voasoratra eo ny anarana, dia mavesatra ny trosa. Sary mitovy amin’ izany no ampiasain’ i Paoly: nisy sora-tanana niampanga antsika, didy maro nanameloka antsika. Fa novonoin’ i Jesosy izany, nesoriny tsy ho eo mihitsy, ary nohomboany tamin’ ny hazofijaliana. Tsy natokana fotsiny ilay pejy, fa nofoanana, nohomboana, vita. Mety ho matetika ny fahavalo no mampahatsiahy anao ny fahadisoanao taloha mba hampahakivy anao. Ity maraina ity, valio amin’ ny finoana izy hoe: « Efa nohomboana tamin’ ny hazofijaliana io trosa io. » Tsy mila miaina ambanin’ ny lanjan’ ny fiampangana intsony ianao. Atsangano ny lohanao: ao amin’ i Kristy, efa voaloa ny trosanao, ka afaka mandroso malalaka ianao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, merci d’avoir cloué à la croix tout ce qui m’accusait ; quand mon passé veut m’écraser, rappelle-moi que ma dette est effacée. Amen.",
+        "mg": "Jesosy ô, misaotra Anao aho fa nohomboanao tamin’ ny hazofijaliana izay rehetra niampanga ahy; rehefa te hanorotoro ahy ny lasa, ampahatsiahivo aho fa voafafa ny trosako. Amena."
+      }
+    },
+    {
+      "date": "04-11",
+      "ref": {
+        "book": "1JO",
+        "chapter": 1,
+        "verseStart": 9
+      },
+      "title": {
+        "fr": "Avouer pour être purifié",
+        "mg": "Miaiky mba hodiovina"
+      },
+      "toriteny": {
+        "fr": "Une petite blessure qu’on cache sous un pansement sale finit par s’infecter. Il faut l’ouvrir, la laver, même si cela pique un peu, pour qu’elle guérisse vraiment. Le péché caché fonctionne de la même manière : il ronge en silence. Jean nous donne une promesse simple et solide : si nous confessons nos péchés, Dieu est fidèle et juste pour nous les pardonner et nous purifier de toute iniquité. Il ne dit pas « peut-être », ni « si tu as assez pleuré ». Il est fidèle, parce qu’il tient sa parole ; il est juste, parce que Jésus a déjà payé à la croix. Aujourd’hui, prends un moment pour nommer devant Dieu ce que tu as gardé dans l’ombre. Puis crois sa promesse et laisse partir la culpabilité. Le Père aime t’entendre dire la vérité.",
+        "mg": "Ny ratra kely afenina ao ambanin’ ny lamba maloto dia mamay sy mihasimba amin’ ny farany. Tsy maintsy sokafana sy sasana izy, na dia manaintaina kely aza, vao sitrana tokoa. Toy izany koa ny ota afenina: manimba mangina izy. Mampanantena zavatra tsotra sady mafy orina amintsika i Jaona: raha miaiky ny fahotantsika isika, dia mahatoky sy marina Andriamanitra ka mamela ny fahotantsika sy manadio antsika ho afaka amin’ ny tsi-fahamarinana rehetra. Tsy hoe « angamba » izy no milaza, na « raha efa ampy ny ranomasonao ». Mahatoky Izy, satria tanany ny teniny; marina Izy, satria efa nandoa teo amin’ ny hazofijaliana i Jesosy. Androany, makà fotoana hanononana eo anatrehan’ Andriamanitra izay notazominao tao amin’ ny maizina. Avy eo, minoa ny fampanantenany ary avelao handeha ny fahatsapana ho meloka. Faly ny Ray mihaino anao milaza ny marina."
+      },
+      "vavaka": {
+        "fr": "Père, je dépose devant toi ce que j’ai caché ; merci d’être fidèle et juste pour me pardonner et me purifier entièrement. Amen.",
+        "mg": "Ray ô, apetrako eo anatrehanao izay nafeniko; misaotra Anao aho fa mahatoky sy marina Ianao ka mamela ny heloko sy manadio ahy tanteraka. Amena."
+      }
+    },
+    {
+      "date": "04-12",
+      "ref": {
+        "book": "PSA",
+        "chapter": 32,
+        "verseStart": 5
+      },
+      "title": {
+        "fr": "Le soulagement de l’aveu",
+        "mg": "Fanamaivanana entin’ ny fiaikena"
+      },
+      "toriteny": {
+        "fr": "Tu as peut-être déjà porté un secret trop lourd : une dette cachée à ton conjoint, une parole blessante jamais regrettée, une faute que personne ne connaît. On dort mal, on sourit moins, le cœur se serre. David a connu cela. Dans ce psaume, il raconte le moment où tout a changé : « Je t’ai fait connaître mon péché, je n’ai pas caché mon iniquité. » Et la réponse de Dieu est immédiate : « Tu as effacé la peine de mon péché. » Le soulagement ne vient pas de l’oubli ni des excuses, mais de l’aveu sincère devant un Dieu qui pardonne. Aujourd’hui, ose ouvrir ton cœur. Parle à Dieu sans détour, et, si c’est nécessaire, va aussi demander pardon à la personne que tu as blessée. La vérité dite devant Dieu ouvre la porte de la paix.",
+        "mg": "Mety ho efa nitondra tsiambaratelo mavesatra loatra ianao: trosa nafenina tamin’ ny vadinao, teny nandratra tsy mbola nenenina, fahadisoana tsy fantatry ny olona. Tsy mahita tory tsara ianao, mihena ny tsikinao, tery ny fonao. Nahalala izany i Davida. Ato amin’ ity salamo ity no itantarany ny fotoana niovan’ ny zava-drehetra: « Ny fahotako nambarako taminao, ary ny heloko tsy mba nafeniko. » Avy hatrany ny valin’ Andriamanitra: « Hianao dia namela ny heloky ny fahotako. » Tsy avy amin’ ny fanadinoana na ny fialan-tsiny no ahazoana fanamaivanana, fa avy amin’ ny fiaikena amin’ ny fo marina eo anatrehan’ Andriamanitra mamela heloka. Androany, sahia manokatra ny fonao. Mitenena amin’ Andriamanitra tsy misy fiolahana, ary raha ilaina, mandehana koa hangataka famelan-keloka amin’ ny olona nandratrainao. Ny marina lazaina eo anatrehan’ Andriamanitra no manokatra ny varavaran’ ny fiadanana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je ne veux plus cacher mes fautes ; je te les avoue avec confiance et je te remercie d’en effacer la peine. Amen.",
+        "mg": "Tompo ô, tsy te hanafina ny fahadisoako intsony aho; ambarako Aminao amin’ ny fitokisana izany, ary misaotra Anao aho fa mamela ny heloko Ianao. Amena."
+      }
+    },
+    {
+      "date": "04-13",
+      "ref": {
+        "book": "ISA",
+        "chapter": 1,
+        "verseStart": 18
+      },
+      "title": {
+        "fr": "Blanc comme la neige",
+        "mg": "Ho fotsy tahaka ny oram-panala"
+      },
+      "toriteny": {
+        "fr": "Les mamans qui lavent le linge à la rivière savent qu’une tache rouge de terre ou de sauce résiste longtemps. On frotte, mais la marque reste. Dieu, lui, propose bien plus qu’un bon savon. Par la bouche d’Ésaïe, il invite son peuple : « Venez et plaidons ! » Puis il promet : si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige ; s’ils sont rouges comme la pourpre, ils deviendront comme la laine. Aucune tache n’est trop profonde pour lui. Ce que nos efforts ne peuvent effacer, la grâce de Dieu le rend pur, grâce au sang versé à la croix. Aujourd’hui, accepte l’invitation : viens à Dieu tel que tu es, sans attendre d’être propre. Il ne te demande pas de te laver toi-même, mais de lui confier ta tache.",
+        "mg": "Fantatry ny reny manasa lamba any amoron’ ny renirano fa sarotra esorina ny pentina mena avy amin’ ny tany na ny laoka. Kosehina, nefa mijanona ihany ny marika. Andriamanitra kosa manolotra zavatra mihoatra noho ny savony tsara. Tamin’ ny alalan’ i Isaia no nanasany ny olony hoe: « Avia ary hifandahatra isika. » Dia nampanantena Izy: na dia tahaka ny jaky aza ny fahotanareo, dia ho fotsy tahaka ny oram-panala; na dia mangatrakatraka tahaka ny sily aza, dia ho tahaka ny volon’ ondry fotsy. Tsy misy pentina lalina loatra ho Azy. Izay tsy voafafan’ ny ezaka ataontsika dia diovin’ ny fahasoavan’ Andriamanitra, noho ny ra nalatsaka teo amin’ ny hazofijaliana. Androany, ekeo ny fanasany: mankanesa aty Aminy toy izay misy anao, aza miandry ny ho madio aloha. Tsy hoe manasa ny tenanao no angatahiny, fa ny hanolotra Azy ny pentinao."
+      },
+      "vavaka": {
+        "fr": "Seigneur, je viens à toi tel que je suis, avec mes taches profondes ; lave-moi par ta grâce et rends mon cœur blanc comme la neige. Amen.",
+        "mg": "Tompo ô, manatona Anao toy izay misy ahy aho, miaraka amin’ ny pentina lalina ato amiko; sasao amin’ ny fahasoavanao aho, ary ataovy ho fotsy tahaka ny oram-panala ny foko. Amena."
+      }
+    },
+    {
+      "date": "04-14",
+      "ref": {
+        "book": "PSA",
+        "chapter": 103,
+        "verseStart": 12
+      },
+      "title": {
+        "fr": "Aussi loin que l’orient",
+        "mg": "Lavitra toy ny atsinanana"
+      },
+      "toriteny": {
+        "fr": "Le matin, le soleil se lève du côté de l’océan Indien ; le soir, il se couche loin à l’ouest, derrière les collines. Ces deux points ne se rencontrent jamais. Le psalmiste choisit justement cette image pour parler du pardon : autant l’orient est éloigné de l’occident, autant Dieu éloigne de nous nos transgressions. Il ne les range pas dans un tiroir pour les ressortir plus tard. Il les met hors de portée, définitivement. Pourtant, nous avons souvent tendance à aller rechercher nos vieilles fautes pour nous accuser encore. Si Dieu les a éloignées, pourquoi les rappeler ? Aujourd’hui, regarde le lever ou le coucher du soleil et souviens-toi de cette promesse. Remercie Dieu pour la distance infinie qu’il a mise entre toi et ton péché. Vis comme quelqu’un de réellement pardonné.",
+        "mg": "Amin’ ny maraina, miposaka avy any amin’ ny lafiny Ranomasimbe Indiana ny masoandro; amin’ ny hariva, milentika lavitra any andrefana izy, any ambadiky ny havoana. Tsy mifanena mihitsy ireo toerana roa ireo. Io sary io indrindra no nofidin’ ny mpanao salamo hilazana ny famelan-keloka: tahaka ny halavitry ny atsinanana amin’ ny andrefana no halavitry ny anesoran’ Andriamanitra ny fahotantsika amintsika. Tsy apetrany ao anaty vata hoesorina indray any aoriana izany. Atsipiny lavitra, tsy ho tratra intsony, mandrakizay. Kanefa matetika isika no mitady indray ny fahadisoantsika taloha hiampangana ny tenantsika. Raha nampanalavitra azy Andriamanitra, nahoana isika no mbola hampahatsiahy azy? Androany, jereo ny fiposahan’ ny masoandro na ny filentehany, ary tsarovy ity fampanantenana ity. Misaora an’ Andriamanitra noho ny halavirana tsy hita fetra napetrany teo aminao sy ny fahotanao. Miainà toy ny olona tena voavela heloka."
+      },
+      "vavaka": {
+        "fr": "Père, merci d’avoir éloigné mes péchés aussi loin que l’orient l’est de l’occident ; aide-moi à ne plus aller les rechercher. Amen.",
+        "mg": "Ray ô, misaotra Anao aho fa nampanalavitra ny fahotako tahaka ny halavitry ny atsinanana amin’ ny andrefana Ianao; ampio aho tsy hitady azy indray. Amena."
+      }
+    },
+    {
+      "date": "04-15",
+      "ref": {
+        "book": "MIC",
+        "chapter": 7,
+        "verseStart": 19
+      },
+      "title": {
+        "fr": "Au fond de la mer",
+        "mg": "Any amin’ ny ranomasina lalina"
+      },
+      "toriteny": {
+        "fr": "Les pêcheurs de Morondava ou de Tuléar le savent : ce qui tombe au large, dans les eaux profondes, ne revient pas. On ne le retrouve plus. Le prophète Michée utilise cette image pour parler de la miséricorde de Dieu : il aura encore compassion de nous, il mettra sous ses pieds nos iniquités, et il jettera au fond de la mer tous nos péchés. Dieu ne se contente pas de tolérer nos fautes ; il les écrase et les engloutit. Remarque le mot « encore » : sa compassion n’est pas épuisée par nos rechutes. Aujourd’hui, si tu te sens découragé parce que tu es retombé dans la même faute, reviens à lui avec humilité. Sa miséricorde est plus profonde que l’océan. Et souviens-toi : ce que Dieu a jeté à la mer, ne va pas le repêcher.",
+        "mg": "Fantatry ny mpanjono any Morondava na any Toliara fa izay latsaka any an-dranomasina, any amin’ ny rano lalina, dia tsy miverina intsony. Tsy hita intsony izany. Io sary io no ampiasain’ ny mpaminany Mika hilazana ny famindram-pon’ Andriamanitra: hamindra fo amintsika indray Izy, hanitsakitsaka ny fahotantsika, ary hariany any amin’ ny ranomasina lalina ny fahotantsika rehetra. Tsy hoe mandefitra fotsiny amin’ ny fahadisoantsika Andriamanitra; tsenehiny sy alentiny izany. Mariho ny teny hoe « indray »: tsy lany noho ny fiverenantsika amin’ ny ota ny famindram-pony. Androany, raha kivy ianao satria latsaka indray tamin’ ilay ota ihany, miverena Aminy amin’ ny fanetren-tena. Lalina noho ny ranomasina ny famindram-pony. Ary tsarovy: izay narian’ Andriamanitra tany an-dranomasina dia aza alaina indray."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci pour ta compassion qui ne s’épuise pas ; je te confie mes rechutes et je crois que tu jettes mes péchés au fond de la mer. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho noho ny famindram-ponao tsy mety lany; atolotro Anao ny fianjerako indray, ary mino aho fa arianao any amin’ ny ranomasina lalina ny fahotako. Amena."
+      }
+    },
+    {
+      "date": "04-16",
+      "ref": {
+        "book": "EPH",
+        "chapter": 4,
+        "verseStart": 32
+      },
+      "title": {
+        "fr": "Pardonnés, donc pardonnants",
+        "mg": "Voavela heloka ka mamela heloka"
+      },
+      "toriteny": {
+        "fr": "Dans une famille, une parole de travers au repas peut créer des jours de silence. Chacun attend que l’autre fasse le premier pas, et le fihavanana s’abîme peu à peu. Paul montre une autre voie : soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ. Tout est dans ce « comme ». Nous avons reçu un pardon immense, gratuit, immérité ; c’est la source de laquelle nous pouvons puiser pour pardonner à notre tour. Pardonner ne veut pas dire que le mal n’était pas grave, mais que nous renonçons à la vengeance, comme Dieu l’a fait pour nous. Aujourd’hui, fais un geste concret envers quelqu’un avec qui la relation est tendue : un message, un salut, une parole douce. Le pardon reçu à la croix devient pardon donné dans la maison.",
+        "mg": "Ao amin’ ny fianakaviana, teny diso iray teo am-pisakafoana dia mety hiteraka fahanginana andro maromaro. Samy miandry ny hafa hanao ny dingana voalohany, ka simba tsikelikely ny fihavanana. Lalana hafa no asehon’ i Paoly: aoka samy halemy fanahy amin’ ny namany avy ianareo, ka hifampiantra sy hifamela heloka, tahaka ny namelan’ Andriamanitra ny helokareo ao amin’ i Kristy. Ao amin’ ilay hoe « tahaka » no misy ny zava-drehetra. Nahazo famelan-keloka lehibe sy maimaimpoana isika, nefa tsy mendrika izany; izany no loharano hanovozantsika ny hery hamelana ny hafa koa. Tsy midika ho tsy lehibe ny ratsy natao ny famelan-keloka, fa midika fa tsy mamaly faty intsony isika, tahaka ny nataon’ Andriamanitra tamintsika. Androany, manaova zavatra mazava ho an’ olona iray mifanenjana aminao: hafatra fohy, fiarahabana, teny malefaka. Ny famelan-keloka noraisina teo amin’ ny hazofijaliana dia tonga famelan-keloka omena ao an-trano."
+      },
+      "vavaka": {
+        "fr": "Père, toi qui m’as tant pardonné en Christ, donne-moi un cœur bon et compatissant pour faire aujourd’hui le premier pas vers celui qui m’a offensé. Amen.",
+        "mg": "Ray ô, Ianao izay namela ny heloko be dia be tao amin’ i Kristy, omeo fo malemy sy miantra aho mba hanao androany ny dingana voalohany manatona izay nanafintohina ahy. Amena."
+      }
+    },
+    {
+      "date": "04-17",
+      "ref": {
+        "book": "LUK",
+        "chapter": 24,
+        "verseStart": 5,
+        "cut": {
+          "fr": {
+            "from": "Pourquoi cherchez-vous"
+          },
+          "mg": {
+            "from": "Nahoana no ato"
+          }
+        }
+      },
+      "title": {
+        "fr": "Il est vivant !",
+        "mg": "Velona Izy!"
+      },
+      "toriteny": {
+        "fr": "Les femmes arrivent au tombeau très tôt, les bras chargés d’aromates, le cœur lourd de chagrin. Elles viennent honorer un mort. Mais deux hommes en vêtements resplendissants leur posent une question qui renverse tout : « Pourquoi cherchez-vous parmi les morts celui qui est vivant? » Jésus n’est pas un héros du passé dont on entretient le souvenir. Il est vivant ! Nous commençons à contempler la résurrection, cœur de notre espérance. Combien de fois cherchons-nous la vie là où elle n’est pas : dans l’argent, la réputation, les vieux regrets ou les habitudes qui nous enferment ? Aujourd’hui, entends cette question pour toi. Cesse de chercher la vie parmi les choses mortes. Tourne-toi vers le Christ vivant, parle-lui comme à quelqu’un de présent, car il l’est. Ton Sauveur n’est pas dans un tombeau : il marche avec toi.",
+        "mg": "Maraina be no tonga teo amin’ ny fasana ireo vehivavy, nitondra zava-manitra, sady nalahelo mafy. Hanaja maty no nahatongavany. Nefa lehilahy roa nitafy akanjo manjelatra no nanontany azy zavatra nampivadika ny zava-drehetra: « Nahoana no ato amin’ ny maty no itadiavanareo ny velona? » Tsy maherifo taloha tsarovana fotsiny i Jesosy. Velona Izy! Manomboka mibanjina ny fitsanganana tamin’ ny maty isika izao, ilay fototry ny fanantenantsika. Impiry isika no mitady fiainana any amin’ izay tsy misy azy: amin’ ny vola, ny laza, ny nenina taloha, na ny fahazarana mamatotra antsika? Androany, henoy ho anao io fanontaniana io. Aza mitady ny fiainana eo amin’ ny zavatra maty intsony. Mitodiha amin’ i Kristy velona, ary mitenena aminy toy ny olona eo anilanao, satria eo tokoa Izy. Tsy ao am-pasana ny Mpamonjinao: miara-mandeha aminao Izy."
+      },
+      "vavaka": {
+        "fr": "Jésus vivant, mon cœur se réjouit : tu es ressuscité ! Remplis de ta joie cette journée qui commence, et marche avec moi dans tout ce que je ferai. Amen.",
+        "mg": "Jesosy velona ô, ravoravo ny foko fa efa nitsangana tamin’ ny maty Ianao! Fenoy ny fifalianao ity andro manomboka ity, ary miaraha amiko amin’ izay rehetra hataoko. Amena."
+      }
+    },
+    {
+      "date": "04-18",
+      "ref": {
+        "book": "MAT",
+        "chapter": 28,
+        "verseStart": 6
+      },
+      "title": {
+        "fr": "Comme il l’avait dit",
+        "mg": "Araka izay nolazainy"
+      },
+      "toriteny": {
+        "fr": "Quand un ami te promet de passer te voir et qu’il vient vraiment, ta confiance en lui grandit. Au matin de la résurrection, l’ange dit aux femmes : « Il n’est point ici ; il est ressuscité, comme il l’avait dit. Venez, voyez le lieu où il était couché. » Trois petits mots changent tout : « comme il l’avait dit ». Jésus avait annoncé sa mort et sa résurrection, et il a tenu parole, même face à la mort. Si sa promesse la plus incroyable s’est réalisée, alors toutes ses autres promesses sont dignes de confiance : sa présence, son pardon, la vie éternelle. Aujourd’hui, souviens-toi d’une promesse de Dieu qui te semble lointaine. Le tombeau vide te dit qu’il est fidèle. Va, comme les femmes, voir et ensuite raconter : le Seigneur tient toujours ce qu’il dit.",
+        "mg": "Rehefa mampanantena ny hamangy anao ny namanao iray ary tonga tokoa izy, dia mitombo ny fitokisanao azy. Tamin’ ny marain’ ny fitsanganana tamin’ ny maty, hoy ny anjely tamin’ ireo vehivavy: « Tsy ato Izy, fa efa nitsangana araka izay nolazainy. Avia, ka jereo, fa tao no nandrian’ ny Tompo. » Teny vitsy no manova ny zava-drehetra: « araka izay nolazainy ». Efa nilaza mialoha ny fahafatesany sy ny fitsanganany i Jesosy, ary notanany ny teniny, na dia teo anoloan’ ny fahafatesana aza. Raha tanteraka ny fampanantenany sarotra inoana indrindra, dia azo itokisana koa ny fampanantenany rehetra: ny fanatrehany, ny famelany heloka, ny fiainana mandrakizay. Androany, tsarovy ny fampanantenan’ Andriamanitra iray toa mbola lavitra aminao. Ny fasana foana dia milaza aminao fa mahatoky Izy. Mandehana, tahaka ireo vehivavy, mijery ary avy eo mitantara: tanan’ ny Tompo mandrakariva izay lazainy."
+      },
+      "vavaka": {
+        "fr": "Seigneur ressuscité, tu as tenu parole face à la mort ; fortifie ma confiance dans chacune de tes promesses, même celles qui me paraissent encore lointaines. Amen.",
+        "mg": "Tompo nitsangana tamin’ ny maty ô, notananao ny teninao na dia teo anoloan’ ny fahafatesana aza; hamafiso ny fitokisako amin’ ny fampanantenanao rehetra, na dia ireo toa mbola lavitra aza. Amena."
+      }
+    },
+    {
+      "date": "04-19",
+      "ref": {
+        "book": "ACT",
+        "chapter": 2,
+        "verseStart": 24
+      },
+      "title": {
+        "fr": "La mort n’a pas pu le retenir",
+        "mg": "Tsy nahatana Azy ny fahafatesana"
+      },
+      "toriteny": {
+        "fr": "Une graine de riz enfouie dans la boue de la rizière semble perdue. Pourtant, quelques jours plus tard, une pousse verte perce la surface : la vie était plus forte que la terre qui la recouvrait. Le jour de la Pentecôte, Pierre proclame : Dieu a ressuscité Jésus, en le délivrant des liens de la mort, parce qu’il n’était pas possible qu’il soit retenu par elle. La mort, qui retient tous les hommes, n’a pas pu garder le Prince de la vie. Cette victoire nous concerne : les chaînes qui te paraissent définitives, la peur, le deuil, l’échec, ne sont pas plus fortes que Celui qui a vaincu la mort. Aujourd’hui, nomme une chose qui te tient prisonnier et confie-la au Ressuscité. Ce qui n’a pas pu retenir Jésus ne pourra pas te retenir pour toujours.",
+        "mg": "Ny voa vary nalevina tao anaty fotaky ny tanimbary dia toa very. Kanefa, andro vitsy taty aoriana, nisy tsiry maitso nitsiry nivoaka: natanjaka noho ny tany nanarona azy ny fiainana. Tamin’ ny andro Pentekosta, nitory tamin-kerim-po i Petera: Andriamanitra nanangana an’ i Jesosy, rehefa nahafaka ny fanaintainan’ ny fahafatesana, satria tsy azo natao ny hihazonan’ izany Azy. Ny fahafatesana izay mihazona ny olona rehetra dia tsy nahatana ny Tompon’ ny fiainana. Ho antsika koa izany fandresena izany: ny rojo toa tsy ho afaka intsony aminao, toy ny tahotra, ny fisaonana, ny tsy fahombiazana, dia tsy matanjaka noho Ilay nandresy ny fahafatesana. Androany, tononinao ny zavatra iray mamabo anao, ary atolory an’ Ilay nitsangana tamin’ ny maty izany. Izay tsy nahatana an’ i Jesosy dia tsy hahatana anao mandrakizay koa."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, toi que la mort n’a pas pu retenir, brise les liens qui m’enferment encore et fais-moi goûter la liberté de ta résurrection. Amen.",
+        "mg": "Jesosy ô, Ianao izay tsy azon’ ny fahafatesana nohazonina, tapaho ny gadra mbola mamatotra ahy, ary ampanandramo ahy ny fahafahana avy amin’ ny fitsanganananao tamin’ ny maty. Amena."
+      }
+    },
+    {
+      "date": "04-20",
+      "ref": {
+        "book": "JOH",
+        "chapter": 11,
+        "verseStart": 25
+      },
+      "title": {
+        "fr": "La résurrection et la vie",
+        "mg": "Fananganana ny maty sy fiainana"
+      },
+      "toriteny": {
+        "fr": "Lors d’un enterrement, chacun ressent combien la mort reste un mystère douloureux. Marthe aussi pleurait son frère Lazare, mort depuis quatre jours. C’est à elle, dans son deuil, que Jésus adresse une des plus grandes paroles : « Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort. » Jésus ne dit pas seulement qu’il donne la résurrection ; il dit qu’il l’est. Là où il est présent, la mort n’a pas le dernier mot. Si tu pleures quelqu’un, cette parole est pour toi : ceux qui sont morts dans la foi vivront. Et si tu as peur de ta propre mort, regarde à celui qui l’a vaincue. Comme Marthe, réponds-lui : « Oui, Seigneur, je crois. » Cette foi console et porte dans les jours de larmes.",
+        "mg": "Rehefa misy fandevenana, dia samy mahatsapa isika fa mbola zava-miafina mampahory ny fahafatesana. I Marta koa nitomany ny anadahiny Lazarosy, efa efatra andro maty. Taminy, tao anatin’ ny fisaonany, no nilazan’ i Jesosy ny iray amin’ ireo teny lehibe indrindra: « Izaho no fananganana ny maty sy fiainana; izay mino Ahy, na dia maty aza, dia ho velona indray. » Tsy hoe manome ny fitsanganana fotsiny i Jesosy, fa Izy mihitsy no izany. Any amin’ izay misy Azy, tsy ny fahafatesana no manana ny teny farany. Raha misaona olona ianao, ho anao ity teny ity: ho velona ireo maty tao amin’ ny finoana. Ary raha matahotra ny fahafatesanao manokana ianao, jereo Ilay nandresy azy. Tahaka an’ i Marta, valio hoe: « Eny, Tompoko, mino aho. » Io finoana io no mampionona sy manohana amin’ ny andro feno ranomaso."
+      },
+      "vavaka": {
+        "fr": "Jésus, toi qui es la résurrection et la vie, console ceux qui pleurent aujourd’hui et affermis en moi la foi qui ne craint plus la mort. Amen.",
+        "mg": "Jesosy ô, Ianao no fananganana ny maty sy fiainana, ampionony izay misaona androany, ary hamafiso ato amiko ny finoana tsy matahotra ny fahafatesana intsony. Amena."
+      }
+    },
+    {
+      "date": "04-21",
+      "ref": {
+        "book": "REV",
+        "chapter": 1,
+        "verseStart": 18,
+        "cut": {
+          "fr": {
+            "from": "J’étais mort"
+          },
+          "mg": {
+            "from": "efa maty Aho"
+          }
+        }
+      },
+      "title": {
+        "fr": "Celui qui tient les clefs",
+        "mg": "Ilay manana ny fanalahidy"
+      },
+      "toriteny": {
+        "fr": "Dans une maison, celui qui tient les clefs décide qui entre et qui sort. Jean, exilé sur l’île de Patmos, voit le Christ glorieux qui lui dit : « J’étais mort ; et voici, je suis vivant aux siècles des siècles. Je tiens les clefs de la mort et du séjour des morts. » Celui qui a connu la mort de l’intérieur en est maintenant le maître. Ni la maladie, ni le danger, ni l’avenir inconnu ne sont hors de son autorité. C’est pourquoi Jean entend aussi : « Ne crains point. » Aujourd’hui, si une peur te serre le cœur, rappelle-toi qui tient les clefs. Ta vie et ta mort sont entre les mains de Jésus vivant. Avance sans crainte, il garde la porte.",
+        "mg": "Ao an-trano, izay mitana ny fanalahidy no manapaka hoe iza no miditra sy mivoaka. I Jaona, natao sesitany tany amin’ ny nosy Patmosy, dia nahita an’ i Kristy feno voninahitra nilaza taminy hoe: « Efa maty Aho, nefa, indro, velona mandrakizay mandrakizay sady manana ny fanalahidin’ ny fahafatesana sy ny fiainan-tsi-hita. » Ilay nandalo ny fahafatesana no tompony ankehitriny. Na ny aretina, na ny loza, na ny ho avy tsy fantatra, dia samy ao ambanin’ ny fahefany avokoa. Izany no nandrenesan’ i Jaona koa hoe: « Aza matahotra. » Androany, raha misy tahotra manery ny fonao, tsarovy hoe iza no mitana ny fanalahidy. Eo an-tanan’ i Jesosy velona ny fiainanao sy ny fahafatesanao. Mandrosoa tsy matahotra, fa Izy no miambina ny varavarana."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, toi qui tiens les clefs de la mort, chasse mes peurs et apprends-moi à remettre chaque jour ma vie entre tes mains. Amen.",
+        "mg": "Jesosy ô, Ianao izay manana ny fanalahidin’ ny fahafatesana, roahy ny tahotro, ary ampianaro aho hanolotra ny aiko eo an-tananao isan’ andro. Amena."
+      }
+    },
+    {
+      "date": "04-22",
+      "ref": {
+        "book": "JOH",
+        "chapter": 20,
+        "verseStart": 29
+      },
+      "title": {
+        "fr": "Heureux sans avoir vu",
+        "mg": "Sambatra na tsy nahita aza"
+      },
+      "toriteny": {
+        "fr": "Thomas voulait des preuves. Il avait dit : « Si je ne vois pas les marques des clous, je ne croirai point. » Nous lui ressemblons parfois, quand la prière semble sans réponse. Jésus est venu vers Thomas avec patience et lui a montré ses blessures. Puis il a prononcé une parole qui nous concerne : « Parce que tu m’as vu, tu as cru. Heureux ceux qui n’ont pas vu, et qui ont cru ! » Nous ne verrons pas les mains percées de Jésus de nos yeux, mais nous pouvons connaître sa présence par sa Parole, par son Esprit et par l’Église. Jésus appelle cette foi un bonheur. Aujourd’hui, si tes doutes reviennent, ne les cache pas : apporte-les au Seigneur, comme Thomas. Il ne rejette pas celui qui cherche sincèrement. Ta foi, même fragile, lui fait plaisir.",
+        "mg": "Naniry porofo i Tomasy. Efa nilaza izy hoe: « Raha tsy hitako ny dian’ ny fantsika, dia tsy hino mihitsy aho. » Tahaka azy koa isika indraindray, rehefa toa tsy voavaly ny vavaka. Nanatona an’ i Tomasy tamin’ ny faharetana i Jesosy ka naneho taminy ny ratrany. Avy eo dia nilaza teny mikasika antsika mivantana Izy: « Satria nahita Ahy ianao, dia nino; sambatra kosa izay tsy nahita, nefa nino. » Tsy ho hitantsika amin’ ny masontsika ny tanan’ i Jesosy voatombo, nefa afaka mahalala ny fanatrehany isika amin’ ny alalan’ ny Teniny, ny Fanahiny ary ny fiangonana. Antsoin’ i Jesosy hoe fahasambarana izany finoana izany. Androany, raha miverina ny fisalasalanao, aza afenina: ento eo amin’ ny Tompo, tahaka an’ i Tomasy. Tsy mandà izay mitady amin’ ny fo marina Izy. Ankasitrahany ny finoanao, na dia mbola malemy aza."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, je ne t’ai pas vu, mais je veux croire ; reçois mes doutes avec patience et fortifie ma foi en ta présence vivante. Amen.",
+        "mg": "Jesosy ô, tsy mbola nahita Anao aho, nefa te hino; raiso amin’ ny faharetana ny fisalasalako, ary hamafiso ny finoako ny fanatrehanao velona. Amena."
+      }
+    },
+    {
+      "date": "04-23",
+      "ref": {
+        "book": "1CO",
+        "chapter": 15,
+        "verseStart": 57
+      },
+      "title": {
+        "fr": "La victoire nous est donnée",
+        "mg": "Omena antsika ny fandresena"
+      },
+      "toriteny": {
+        "fr": "Après un match de football, ce sont souvent les supporters qui chantent le plus fort dans les rues, alors qu’ils n’ont pas joué une minute. La victoire de leur équipe devient leur joie. Paul, après avoir parlé longuement de la résurrection, éclate en louange : « Grâces soient rendues à Dieu, qui nous donne la victoire par notre Seigneur Jésus-Christ ! » Ce n’est pas nous qui avons vaincu le péché et la mort ; c’est Jésus. Mais Dieu nous donne sa victoire, comme un cadeau. Nous ne combattons donc pas pour gagner, mais à partir d’une victoire déjà acquise. Aujourd’hui, face à une tentation, un découragement ou une peur, rappelle-toi que tu es du côté du vainqueur. Commence ta journée par un merci, comme Paul. La reconnaissance est le chant de ceux qui savent que Christ a déjà gagné.",
+        "mg": "Rehefa vita ny lalao baolina kitra, matetika ny mpankafy no mihira mafy indrindra eny an-dalambe, nefa tsy nilalao na dia iray minitra aza izy ireo. Lasa fifaliany ny fandresen’ ny ekipany. I Paoly, rehefa niresaka lava momba ny fitsanganana tamin’ ny maty, dia nidera hoe: « Isaorana anie Andriamanitra, Izay manome antsika ny fandresena amin’ ny alalan’ i Jesosy Kristy Tompontsika. » Tsy isika no nandresy ny ota sy ny fahafatesana, fa i Jesosy. Nefa omen’ Andriamanitra antsika ho fanomezana ny fandreseny. Koa tsy miady mba handresy isika, fa miainga avy amin’ ny fandresena efa azo. Androany, manoloana fakam-panahy, fahakiviana na tahotra, tsarovy fa eo anilan’ Ilay mpandresy ianao. Atombohy amin’ ny fisaorana ny andronao, tahaka an’ i Paoly. Ny fisaorana no hiran’ izay mahalala fa efa nandresy i Kristy."
+      },
+      "vavaka": {
+        "fr": "Père, merci de me donner la victoire par Jésus-Christ ; aide-moi à affronter cette journée non dans la peur, mais dans la joie de celui qui a déjà vaincu. Amen.",
+        "mg": "Ray ô, misaotra Anao aho fa omenao ahy ny fandresena amin’ ny alalan’ i Jesosy Kristy; ampio aho hiatrika ity andro ity tsy amin’ ny tahotra, fa amin’ ny fifalian’ ny olona efa nandresy. Amena."
+      }
+    },
+    {
+      "date": "04-24",
+      "ref": {
+        "book": "1PE",
+        "chapter": 1,
+        "verseStart": 3
+      },
+      "title": {
+        "fr": "Une espérance vivante",
+        "mg": "Fanantenana velona"
+      },
+      "toriteny": {
+        "fr": "Il existe des espérances mortes : un billet de loterie, une promesse électorale oubliée, un projet qui s’effondre. On y croit un moment, puis tout s’éteint. Pierre, lui, bénit Dieu qui, selon sa grande miséricorde, nous a régénérés pour une espérance vivante, par la résurrection de Jésus-Christ d’entre les morts. Notre espérance est vivante parce que celui sur qui elle repose est vivant. Elle ne dépend ni de l’économie, ni de la santé, ni des circonstances. Elle est enracinée dans un tombeau vide. Pierre dit aussi que Dieu nous a fait naître de nouveau : la résurrection de Jésus est le début de notre vie nouvelle. Aujourd’hui, si tes espoirs humains se sont brisés, ne laisse pas mourir ton espérance. Lève les yeux vers le Christ ressuscité. Avec lui, l’avenir reste ouvert, et le meilleur est encore devant toi.",
+        "mg": "Misy fanantenana maty: tapakila loteria, fampanantenana ara-politika hadino, tetikasa nirodana. Inoana mandritra ny fotoana fohy izy, dia maty avokoa avy eo. I Petera kosa misaotra an’ Andriamanitra, Izay niteraka antsika indray araka ny haben’ ny famindram-pony ho amin’ ny fanantenana velona tamin’ ny nitsanganan’ i Jesosy Kristy tamin’ ny maty. Velona ny fanantenantsika satria velona Ilay iorenany. Tsy miankina amin’ ny toe-karena, na ny fahasalamana, na ny toe-javatra izany. Mipaka ao amin’ ny fasana foana izy. Milaza koa i Petera fa niteraka antsika indray Andriamanitra: ny fitsanganan’ i Jesosy tamin’ ny maty no fiandohan’ ny fiainantsika vaovao. Androany, raha rava ny fanantenanao araka ny maha-olombelona, aza avela ho faty ny fanantenanao an’ Andriamanitra. Atopazy any amin’ i Kristy nitsangana tamin’ ny maty ny masonao. Miaraka Aminy, mbola misokatra ny ho avy, ary mbola eo alohanao ny tsara indrindra."
+      },
+      "vavaka": {
+        "fr": "Père, béni sois-tu pour l’espérance vivante que tu me donnes par la résurrection de Jésus ; quand mes projets s’effondrent, garde mon regard fixé sur lui. Amen.",
+        "mg": "Ray ô, isaorana anie Ianao noho ny fanantenana velona omenao ahy amin’ ny fitsanganan’ i Jesosy tamin’ ny maty; rehefa rava ny tetikasako, ataovy mibanjina Azy foana ny masoko. Amena."
+      }
+    },
+    {
+      "date": "04-25",
+      "ref": {
+        "book": "2CO",
+        "chapter": 5,
+        "verseStart": 17
+      },
+      "title": {
+        "fr": "Une nouvelle créature",
+        "mg": "Olom-baovao"
+      },
+      "toriteny": {
+        "fr": "Après la saison des pluies, les collines desséchées se couvrent soudain de vert. Les mêmes terres, mais une vie toute nouvelle. Paul affirme : si quelqu’un est en Christ, il est une nouvelle créature ; les choses anciennes sont passées, voici, toutes choses sont devenues nouvelles. La croix et la résurrection ne servent pas seulement à effacer notre passé ; elles font de nous des personnes nouvelles. Ton histoire, tes blessures, ce que les autres disent de toi ne sont plus ta véritable identité. En Christ, tu as un nouveau départ. Aujourd’hui, identifie une étiquette ancienne que tu portes encore : « paresseux », « raté », « incapable ». Remplace-la par la vérité de Dieu : « Je suis une nouvelle créature en Christ. » Marche dans cette identité, avec confiance.",
+        "mg": "Rehefa lasa ny fotoam-pahavaratra, dia rakotra maitso tampoka ireo havoana maina. Tany ihany ireo, fa fiainana vaovao tanteraka. Hoy i Paoly: raha misy olona ao amin’ i Kristy, dia olom-baovao izy; efa lasa ny zavatra taloha, indreo, efa tonga vaovao ireo. Tsy hamafa ny lasantsika fotsiny no anton’ ny hazofijaliana sy ny fitsanganana tamin’ ny maty; fa hanao antsika ho olona vaovao koa. Ny tantaranao, ny ratranao, ny lazain’ ny hafa momba anao, dia tsy izany intsony no tena maha-ianao. Ao amin’ i Kristy, manana fiandohana vaovao ianao. Androany, tadiavo ny anarana ratsy taloha mbola itondranao: « kamo », « tsy mahomby », « tsy mahavita ». Soloy ny fahamarinan’ Andriamanitra izany: « Olom-baovao ao amin’ i Kristy aho. » Mandehana amin’ izany maha-izy anao izany, amin’ ny fahatokiana."
+      },
+      "vavaka": {
+        "fr": "Seigneur, merci de faire de moi une nouvelle créature en Christ ; aide-moi à rejeter les vieilles étiquettes et à vivre aujourd’hui selon ce que tu dis de moi. Amen.",
+        "mg": "Tompo ô, misaotra Anao aho fa nataonao olom-baovao ao amin’ i Kristy; ampio aho handà ireo anarana ratsy taloha, ary hiaina androany araka izay lazainao momba ahy. Amena."
+      }
+    },
+    {
+      "date": "04-26",
+      "ref": {
+        "book": "ROM",
+        "chapter": 6,
+        "verseStart": 4
+      },
+      "title": {
+        "fr": "Marcher en nouveauté de vie",
+        "mg": "Mandeha amin’ ny fiainam-baovao"
+      },
+      "toriteny": {
+        "fr": "Un jeune qui vient de se marier ne vit plus comme un célibataire : ses horaires, son budget, ses priorités changent, parce qu’il appartient maintenant à une autre personne. Paul rappelle que, par le baptême, nous avons été ensevelis avec Christ dans sa mort, afin que, comme Christ est ressuscité des morts par la gloire du Père, nous aussi nous marchions en nouveauté de vie. Le baptême n’est pas seulement un souvenir d’enfance : il marque un changement d’appartenance. Nous sommes morts à l’ancienne vie et ressuscités pour une vie nouvelle. Remarque le verbe « marcher » : la vie nouvelle se voit pas à pas, dans le quotidien. Aujourd’hui, choisis un domaine, ta façon de parler, ton usage du téléphone ou de l’argent, et demande-toi ce que signifie y marcher en nouveauté de vie. Un pas suffit pour commencer.",
+        "mg": "Ny tanora vao manambady dia tsy miaina toy ny tovolahy na tovovavy mbola tsy manambady intsony: miova ny fandaharam-potoanany, ny fitantanany vola, ny laharam-pahamehany, satria efa an’ olon-kafa izy ankehitriny. Mampahatsiahy i Paoly fa tamin’ ny batisa no niara-nalevina tamin’ i Kristy ho amin’ ny fahafatesana isika, mba ho tahaka ny nananganana an’ i Kristy tamin’ ny maty tamin’ ny voninahitry ny Ray no handehanantsika kosa amin’ ny fiainam-baovao. Tsy fahatsiarovana fahazazana fotsiny ny batisa: mariky ny fiovan’ ny tompo anana izany. Maty tamin’ ny fiainana taloha isika ary natsangana ho amin’ ny fiainana vaovao. Mariho ny teny hoe « mandeha »: hita isan-dingana, amin’ ny fiainana andavanandro, ny fiainam-baovao. Androany, misafidiana sehatra iray mazava, toy ny fomba firesakao, ny fampiasanao finday na vola, ary eritrereto izay dikan’ ny handeha amin’ ny fiainam-baovao ao. Ampy hanombohana ny dingana iray."
+      },
+      "vavaka": {
+        "fr": "Seigneur, puisque je suis mort et ressuscité avec Christ, conduis mes pas aujourd’hui pour que je marche réellement en nouveauté de vie. Amen.",
+        "mg": "Tompo ô, satria efa niara-maty sy niara-natsangana tamin’ i Kristy aho, tariho androany ny diako mba handehanako tokoa amin’ ny fiainam-baovao. Amena."
+      }
+    },
+    {
+      "date": "04-27",
+      "ref": {
+        "book": "EZE",
+        "chapter": 36,
+        "verseStart": 26
+      },
+      "title": {
+        "fr": "Un cœur nouveau",
+        "mg": "Fo vaovao"
+      },
+      "toriteny": {
+        "fr": "Un cœur de pierre, on le reconnaît : il ne s’émeut plus de la souffrance des autres, il ne pleure plus devant le péché, il reste froid devant Dieu. Par Ézéchiel, Dieu fait une promesse magnifique : « Je vous donnerai un cœur nouveau, et je mettrai en vous un esprit nouveau ; j’ôterai de votre corps le cœur de pierre, et je vous donnerai un cœur de chair. » La vie nouvelle ne se limite pas à quelques efforts extérieurs ; c’est Dieu qui opère une transplantation intérieure. Un cœur de chair est sensible, vivant, capable d’aimer. Aujourd’hui, demande à Dieu de toucher le domaine où ton cœur s’est endurci : envers un parent, un ancien ami, ou envers lui-même. Il sait rendre la tendresse à ceux qui la croyaient perdue.",
+        "mg": "Fantatra ny fo vato: tsy mihetsi-po amin’ ny fijalian’ ny hafa intsony izy, tsy mitomany noho ny ota intsony, mangatsiaka eo anatrehan’ Andriamanitra. Tamin’ ny alalan’ i Ezekiela, nanome fampanantenana mahafinaritra Andriamanitra: « Homeko fo vaovao ianareo, ary fanahy vaovao no hataoko ao anatinareo, ary hesoriko amin’ ny nofonareo ny fo vato, ka homeko fo nofo ianareo. » Tsy ezaka ivelany vitsivitsy ihany ny fiainana vaovao; Andriamanitra mihitsy no manova ny ao anatintsika. Ny fo nofo dia mora tohina, velona, mahay tia. Androany, angataho amin’ Andriamanitra ny hikasika ny sehatra nihamafy ny fonao: manoloana ray aman-dreny iray, namana taloha iray, na Izy mihitsy aza. Mahay mamerina ny halemem-po amin’ izay nihevitra fa very izany Izy."
+      },
+      "vavaka": {
+        "fr": "Père, ôte de moi tout cœur de pierre et donne-moi un cœur de chair, sensible à ta voix et ouvert à ceux que tu places sur mon chemin. Amen.",
+        "mg": "Ray ô, esory amiko ny fo vato rehetra, ary omeo fo nofo aho, mora mihaino ny feonao sady misokatra ho an’ ireo apetrakao eo amin’ ny lalako. Amena."
+      }
+    },
+    {
+      "date": "04-28",
+      "ref": {
+        "book": "EPH",
+        "chapter": 4,
+        "verseStart": 24,
+        "cut": {
+          "fr": {
+            "from": "revêtir l’homme nouveau"
+          }
+        }
+      },
+      "title": {
+        "fr": "Revêtir l’homme nouveau",
+        "mg": "Mitafy ny toetra vaovao"
+      },
+      "toriteny": {
+        "fr": "Le dimanche matin, on sort les beaux vêtements pour aller au culte : chemise repassée, lamba blanc, souliers cirés. On ne mettrait pas ces habits propres par-dessus des vêtements sales et déchirés. Paul utilise l’image du vêtement : il faut se dépouiller du vieil homme et revêtir l’homme nouveau, créé selon Dieu dans une justice et une sainteté que produit la vérité. La vie nouvelle est un don, mais elle se revêt aussi par des choix quotidiens. Chaque matin, nous choisissons ce que nous portons : la colère ou la douceur, le mensonge ou la vérité, l’égoïsme ou le service. Aujourd’hui, en t’habillant, fais une courte prière : « Seigneur, aide-moi à revêtir aujourd’hui le caractère de Christ. » Puis, au fil de la journée, vérifie ce que tu portes vraiment. Ce vêtement-là ne s’use jamais et plaît au Seigneur.",
+        "mg": "Amin’ ny alahady maraina, avoaka ny akanjo tsara hankanesana am-piangonana: lobaka voaotaota, lamba fotsy, kiraro voadio. Tsy hataontsika eo ambonin’ ny akanjo maloto sy rovitra ireo fitafiana madio ireo. Ny sarin’ ny akanjo no ampiasain’ i Paoly: tsy maintsy esorina ny toetra taloha, ary tafiana ny toetra vaovao, izay noforonina araka an’ Andriamanitra amin’ ny fahitsiana sy ny fahamasinana momba ny fahamarinana. Fanomezana ny fiainana vaovao, nefa tafiana koa amin’ ny safidy andavanandro. Isa-maraina isika no misafidy izay hotafintsika: ny hatezerana na ny halemem-panahy, ny lainga na ny marina, ny fitiavan-tena na ny fanompoana. Androany, rehefa miakanjo ianao, manaova vavaka fohy hoe: « Tompo ô, ampio aho hitafy ny toetran’ i Kristy androany. » Avy eo, mandritra ny andro, jereo izay tena tafinao. Tsy mety tonta mihitsy izany fitafiana izany, ary ankasitrahan’ ny Tompo."
+      },
+      "vavaka": {
+        "fr": "Seigneur, aide-moi à me dépouiller aujourd’hui de mes vieilles habitudes et à revêtir le caractère de Christ, dans la justice et la sainteté. Amen.",
+        "mg": "Tompo ô, ampio aho hanaisotra androany ny fahazarako taloha, ary hitafy ny toetran’ i Kristy amin’ ny fahitsiana sy ny fahamasinana. Amena."
+      }
+    },
+    {
+      "date": "04-29",
+      "ref": {
+        "book": "COL",
+        "chapter": 3,
+        "verseStart": 1
+      },
+      "title": {
+        "fr": "Chercher les choses d’en haut",
+        "mg": "Katsaho ny zavatra any ambony"
+      },
+      "toriteny": {
+        "fr": "Le paysan qui travaille la rizière garde le dos courbé toute la journée, les yeux sur la boue. C’est nécessaire, mais de temps en temps il se redresse et regarde le ciel pour voir si la pluie arrive. Paul écrit : si vous êtes ressuscités avec Christ, cherchez les choses d’en haut, où Christ est assis à la droite de Dieu. Il ne nous demande pas de négliger nos responsabilités terrestres, mais de les vivre avec le regard tourné vers le ciel. Ressuscités avec Christ, nous n’appartenons plus seulement à ce monde. Nos choix, nos dépenses, nos ambitions doivent refléter cette appartenance. Aujourd’hui, au milieu de ton travail et de tes soucis, redresse-toi un instant : prends une minute pour prier et te rappeler ce qui compte vraiment pour l’éternité. Celui qui regarde en haut marche plus droit ici-bas.",
+        "mg": "Ny tantsaha miasa amin’ ny tanimbary dia miondrika mandritra ny andro, mibanjina ny fotaka ny masony. Ilaina izany, nefa indraindray izy mitsangana ka mijery ny lanitra raha ho avy ny orana. Manoratra i Paoly hoe: raha niara-natsangana tamin’ i Kristy ianareo, dia katsaho ny zavatra any ambony, any amin’ ny itoeran’ i Kristy, Izay mipetraka eo an-tanana ankavanan’ Andriamanitra. Tsy hoe mangataka antsika hanao tsirambina ny andraikitsika eto an-tany izy, fa hiaina izany amin’ ny maso mitodika any an-danitra. Niara-natsangana tamin’ i Kristy isika, ka tsy an’ izao tontolo izao fotsiny intsony. Ny safidintsika, ny fandaniantsika, ny fanirian’ ny fontsika dia tokony haneho izany. Androany, eo afovoan’ ny asanao sy ny ahiahinao, mitsangàna kely: makà iray minitra hivavahana sy hahatsiarovana izay tena manan-danja ho an’ ny mandrakizay. Izay mijery ny any ambony no mandeha mahitsy kokoa eto ambany."
+      },
+      "vavaka": {
+        "fr": "Seigneur ressuscité, au milieu de mes occupations, élève mon regard vers toi et apprends-moi à chercher d’abord ce qui a de la valeur pour l’éternité. Amen.",
+        "mg": "Tompo nitsangana tamin’ ny maty ô, eo afovoan’ ny raharahako, asandrato any Aminao ny masoko, ary ampianaro aho hitady voalohany izay manan-danja ho an’ ny mandrakizay. Amena."
+      }
+    },
+    {
+      "date": "04-30",
+      "ref": {
+        "book": "GAL",
+        "chapter": 6,
+        "verseStart": 14
+      },
+      "title": {
+        "fr": "Ma seule fierté : la croix",
+        "mg": "Ny hazofijaliana no reharehako"
+      },
+      "toriteny": {
+        "fr": "Chacun a ses sujets de fierté : un diplôme, une maison construite, des enfants qui réussissent, une belle voiture. Mais Paul, qui pouvait se vanter, déclare : « Loin de moi la pensée de me glorifier d’autre chose que de la croix de notre Seigneur Jésus-Christ, par qui le monde est crucifié pour moi, comme je le suis pour le monde ! » Au terme de ce mois, c’est là que nous revenons : la croix, où Jésus nous a aimés, pardonnés et libérés, et d’où jaillit la vie nouvelle. Ce que le monde admire n’a plus de pouvoir sur celui qui a trouvé là son trésor. Aujourd’hui, fais le bilan de ce mois : qu’as-tu reçu au pied de la croix ? Remercie Dieu et partage-le avec quelqu’un. Que ta plus grande fierté soit d’appartenir au Crucifié ressuscité.",
+        "mg": "Samy manana ny zavatra ireharehany ny tsirairay: diplaoma, trano vita, zanaka mahomby, fiara tsara. Nefa i Paoly, izay nanana zavatra azo nireharehana, dia nanambara hoe: « Fa sanatria raha mba misy hataoko rehareha afa-tsy ny hazofijalian’ i Jesosy Kristy Tompontsika, Izay nahavoahombo izao tontolo izao, raha ny amiko, ary izaho kosa, raha ny amin’ izao tontolo izao. » Amin’ ny faran’ ity volana ity, dia eo indray isika no miverina: ny hazofijaliana, toerana nitiavan’ i Jesosy sy namelany ny helotsika ary nanafahany antsika, sady loharanon’ ny fiainana vaovao. Tsy manana hery intsony amin’ izay nahita ny harena ao ny zavatra ankafizin’ izao tontolo izao. Androany, jereo indray ity volana ity: inona no noraisinao teo am-pototry ny hazofijaliana? Misaora an’ Andriamanitra, ary zarao amin’ olona iray. Aoka ho reharehanao lehibe indrindra ny maha-an’ Ilay nohomboana sy nitsangana tamin’ ny maty anao."
+      },
+      "vavaka": {
+        "fr": "Seigneur Jésus, que ta croix soit ma seule fierté, et que la vie nouvelle que tu m’as donnée se voie dans chacun de mes jours. Amen.",
+        "mg": "Jesosy ô, aoka ny hazofijalianao ihany no ho reharehako, ary aoka hiseho isan’ andro amin’ ny fiainako ny fiainana vaovao nomenao ahy. Amena."
+      }
+    }
+  ]
+}

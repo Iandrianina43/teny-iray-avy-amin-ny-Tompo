@@ -1,26 +1,773 @@
 @import "tailwindcss";
 
+/* =====================================================================
+   Teny iray avy amin'ny Tompo — design « Tsihy » (la natte tressée)
+   Fond blanc, bleu nuit et prune du logo, bande de vannerie sous l'en-tête,
+   le jour en 3 étapes, la semaine en bas de l'écran.
+   ===================================================================== */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --page: #ffffff;
+  --surface: #ffffff;
+  --sunken: #eef0f5;
+  --ink: #16213b;
+  --ink-2: #4a556b;
+  --muted: #6b7690;
+  --line: #e3e6ef;
+  --heading: #1f2a63;
+  --accent: #1f2a63; /* boutons pleins, jour sélectionné */
+  --accent-ink: #ffffff;
+  --plum: #9c3d74; /* textes d'accent */
+  --plum-soft: #f3e6ee;
+  --plum-fill: #9c3d74; /* pastilles pleines */
+  --plum-fill-ink: #ffffff;
+  --logo-v: #1f2a63;
+  --logo-h: #9c3d74;
+  --focus: #2563eb;
+  --radius-lg: 18px;
+  --radius-md: 14px;
+}
+
+/* Mode clair par défaut. Le mode sombre s'active seulement par choix, dans Réglages (html[data-theme="dark"]). */
+:root {
+  color-scheme: light;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0e1430;
+  --surface: #151c42;
+  --sunken: #1b2350;
+  --ink: #eef1fa;
+  --ink-2: #b9c0d9;
+  --muted: #8c95b4;
+  --line: #2a3360;
+  --heading: #eef1fa;
+  --accent: #eef1fa;
+  --accent-ink: #0e1430;
+  --plum: #f2a7c3;
+  --plum-soft: rgba(242, 167, 195, 0.14);
+  --plum-fill: #f2a7c3;
+  --plum-fill-ink: #0e1430;
+  --logo-v: #ffffff;
+  --logo-h: #f2a7c3;
+  --focus: #7aa7ff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif);
+  --font-text: var(--font-text);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ---------- Langues ---------- */
+html[data-lang="mg"] .t-fr,
+html[data-lang="fr"] .t-mg {
+  display: none !important;
+}
+/* Mode MG+FR : contenu bilingue, interface en malagasy */
+html[data-lang="both"] .t-fr:not(.bi-content .t-fr) {
+  display: none !important;
+}
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-text), system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  color: var(--heading);
+}
+.logo-v {
+  fill: var(--logo-v);
+}
+.logo-h {
+  fill: var(--logo-h);
+}
+
+/* ---------- En-tête ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--page);
+}
+.site-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: calc(8px + env(safe-area-inset-top)) 10px 8px 18px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  text-decoration: none;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--heading);
+}
+.logo-mark {
+  flex-shrink: 0;
+}
+.head-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  color: var(--heading);
+}
+.icon-btn svg {
+  width: 22px;
+  height: 22px;
+}
+.icon-btn:hover {
+  background: var(--sunken);
+}
+.lang-switch {
+  min-width: 44px;
+  height: 36px;
+  margin-right: 4px;
+  padding: 0 10px;
+  border: 1.5px solid var(--heading);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--heading);
+  font: 700 0.8rem/1 var(--font-display), sans-serif;
+  cursor: pointer;
+}
+.weave-band {
+  display: block;
+}
+
+/* ---------- Mise en page ---------- */
+.site-main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 8px 20px 40px;
+}
+
+/* ---------- Page du jour ---------- */
+.day {
+  padding-bottom: calc(96px + env(safe-area-inset-bottom));
+}
+.day-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 14px 0 0;
+}
+.day-head-text {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+.day-date {
+  margin: 0;
+  font-size: clamp(1.8rem, 8vw, 2.2rem);
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+.day-dow {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--plum);
+  text-transform: capitalize;
+}
+.today-badge {
+  flex-shrink: 0;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--plum-soft);
+  color: var(--plum);
+  font: 600 0.82rem/1.3 var(--font-display), sans-serif;
+}
+.day-theme {
+  margin: 6px 0 0;
+  color: var(--ink-2);
+  font: 500 0.95rem/1.4 var(--font-display), sans-serif;
+}
+
+/* Le verset */
+.verse {
+  position: relative;
+  margin: 34px 0 0;
+}
+.verse-quote {
+  position: absolute;
+  left: -6px;
+  top: -34px;
+  font: 400 5.2rem/1 var(--font-serif), Georgia, serif;
+  color: var(--plum-soft);
+  pointer-events: none;
+}
+.verse-title {
+  position: relative;
+  margin: 0 0 10px;
+  font: 600 0.95rem/1.35 var(--font-display), sans-serif;
+  color: var(--plum);
+}
+html[data-lang="both"] .verse-title .t-fr::before {
+  content: " · ";
+}
+.verse-text {
+  position: relative;
+  margin: 0;
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-size: clamp(1.4rem, 6vw, 1.65rem);
+  line-height: 1.42;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.verse.is-long .verse-text {
+  font-size: clamp(1.2rem, 5vw, 1.4rem);
+}
+.verse-text + .verse-text {
+  margin-top: 14px;
+}
+html[data-lang="both"] .verse-text.t-fr {
+  font-size: 1.08rem;
+  color: var(--ink-2);
+}
+.verse-ref {
+  display: inline-block;
+  margin-top: 14px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid var(--plum);
+  font: 700 0.95rem/1.3 var(--font-display), sans-serif;
+  color: var(--heading);
+}
+html[data-lang="both"] .verse-ref .t-fr::before {
+  content: " / ";
+}
+
+/* Les 3 étapes */
+.steps {
+  margin: 26px 0 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+.step + .step {
+  border-top: 1px solid var(--line);
+}
+.step-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 64px;
+  padding: 14px 16px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  list-style: none;
+}
+.step-row::-webkit-details-marker {
+  display: none;
+}
+.step-mark {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: 700 0.95rem/1 var(--font-display), sans-serif;
+}
+.step-mark-2 {
+  background: var(--plum-fill);
+  color: var(--plum-fill-ink);
+}
+.step-mark-logo {
+  background: var(--sunken);
+}
+.step-label {
+  flex: 1;
+  min-width: 0;
+}
+.step-label b {
+  display: block;
+  font: 700 1rem/1.3 var(--font-display), sans-serif;
+  color: var(--heading);
+}
+.step-label small {
+  display: block;
+  overflow: hidden;
+  color: var(--ink-2);
+  font-size: 0.85rem;
+  line-height: 1.35;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.step-go {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+  color: var(--plum);
+  font: 600 0.85rem/1 var(--font-display), sans-serif;
+}
+.step-go svg {
+  width: 18px;
+  height: 18px;
+  transition: transform 0.2s ease;
+}
+.step[open] .step-go svg {
+  transform: rotate(90deg);
+}
+.step-body {
+  padding: 4px 20px 20px 64px;
+}
+.reading p {
+  margin: 0 0 14px;
+  max-width: 62ch;
+}
+html[data-lang="both"] .reading .t-fr {
+  margin-top: 6px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+html[data-lang="both"] .reading .t-fr p,
+html[data-lang="both"] .prayer .t-fr {
+  color: var(--ink-2);
+  font-size: 0.95em;
+}
+.prayer p {
+  margin: 0;
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-size: 1.08rem;
+  line-height: 1.55;
+}
+html[data-lang="both"] .prayer .t-fr {
+  margin-top: 10px;
+}
+
+/* Étape « Vita » */
+.step-check {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  color: transparent;
+}
+.step-check svg {
+  width: 18px;
+  height: 18px;
+}
+.step-done.is-done .step-check {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.step-done:not(.is-done) .step-mark-logo .logo-v,
+.step-done:not(.is-done) .step-mark-logo .logo-h {
+  fill: var(--muted);
+}
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 18px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--heading);
+  font: 600 0.95rem/1.2 var(--font-display), sans-serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.2s ease;
+}
+.btn:active {
+  transform: scale(0.97);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.btn-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.btn-icon {
+  width: 46px;
+  padding: 0;
+}
+.link {
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 0.95rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.share {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+.share-main {
+  flex: 1;
+}
+
+/* ---------- La semaine, en bas de l'écran ---------- */
+.week {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  padding: 8px max(10px, calc((100% - 660px) / 2)) calc(10px + env(safe-area-inset-bottom));
+  background: var(--page);
+  border-top: 1px solid var(--line);
+}
+.week-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 64px;
+  border-radius: 14px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.week-dow {
+  font: 600 0.7rem/1.2 var(--font-display), sans-serif;
+}
+.week-day b {
+  font: 700 1.1rem/1.1 var(--font-display), sans-serif;
+  color: var(--ink);
+}
+.week-day i {
+  display: block;
+  width: 18px;
+  height: 6px;
+}
+.week-day.is-read i {
+  background: linear-gradient(90deg, var(--logo-v) 0 7px, transparent 7px 11px, var(--logo-h) 11px 18px);
+}
+.week-day.is-today {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+.week-day.is-current {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.week-day.is-current b {
+  color: var(--accent-ink);
+}
+.week-day.is-current.is-read i {
+  opacity: 0.6;
+  background: linear-gradient(90deg, var(--accent-ink) 0 7px, transparent 7px 11px, var(--logo-h) 11px 18px);
+}
+
+/* ---------- Panneaux (réglages, messages) ---------- */
+.page-title {
+  margin: 18px 0 20px;
+  font-size: clamp(1.9rem, 8vw, 2.4rem);
+  letter-spacing: -0.02em;
+}
+.section-title {
+  margin: 26px 0 10px;
+  font-size: 1.1rem;
+}
+.panel,
+.notify {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  margin-bottom: 12px;
+}
+.notify .btn {
+  width: 100%;
+}
+.notify p {
+  margin: 0 0 8px;
+}
+.notify-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+}
+.hint {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.98rem;
+}
+.hint ol {
+  margin: 8px 0 0;
+  padding-left: 22px;
+}
+.footnote {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* ---------- Calendrier ---------- */
+.cal-month {
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  overflow: hidden;
+}
+.cal-month > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  cursor: pointer;
+}
+.cal-month > summary::-webkit-details-marker {
+  display: none;
+}
+/* Petit carré tressé : lanières verticales et horizontales en alternance */
+.cal-swatch {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: repeating-linear-gradient(90deg, var(--logo-v) 0 8px, transparent 8px 11px);
+}
+.cal-month:nth-of-type(even) .cal-swatch {
+  background: repeating-linear-gradient(0deg, var(--logo-h) 0 8px, transparent 8px 11px);
+}
+.cal-name {
+  display: block;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  color: var(--heading);
+}
+.cal-theme {
+  display: block;
+  color: var(--muted);
+  font: 500 0.92rem/1.3 var(--font-display), sans-serif;
+}
+/* Titre de chaque jour dans la liste */
+.day-list a > span:not(.day-num) {
+  font-family: var(--font-display), sans-serif;
+  font-weight: 600;
+  color: var(--heading);
+}
+.day-list a > span:not(.day-num) small {
+  font-family: var(--font-text), sans-serif;
+  font-weight: 400;
+}
+.cal-chevron {
+  width: 20px;
+  height: 20px;
+  margin-left: auto;
+  flex-shrink: 0;
+  color: var(--muted);
+  transition: transform 0.2s ease;
+}
+.cal-month[open] .cal-chevron {
+  transform: rotate(90deg);
+}
+.day-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px 8px 10px;
+  border-top: 1px solid var(--line);
+}
+.day-list a {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 12px;
+  text-decoration: none;
+  line-height: 1.3;
+}
+.day-list a:hover {
+  background: var(--sunken);
+}
+.day-num {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+.day-list a.is-today .day-num {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.day-list small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.day-check {
+  width: 20px;
+  height: 20px;
+  color: var(--plum);
+  visibility: hidden;
+}
+.day-list a.is-done .day-check {
+  visibility: visible;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .verse {
+    animation: verse-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+  @keyframes verse-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .step-go svg,
+  .cal-chevron {
+    transition: none;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* ---------- Interrupteur (mode sombre) ---------- */
+.theme-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 52px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--line);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.switch-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+}
+.switch.is-on {
+  background: var(--plum-fill);
+}
+.switch.is-on .switch-knob {
+  transform: translateX(20px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .switch,
+  .switch-knob {
+    transition: none;
+  }
+}
+
+/* Ligne d'état « notifications activées » : icône dessinée au lieu d'un emoji */
+.notify-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.notify-status svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--plum);
+}
+
+/* Petite icône dans une phrase (ex. bouton « Partager » de Safari) */
+.inline-icon {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  vertical-align: -0.15em;
+  color: var(--heading);
 }
